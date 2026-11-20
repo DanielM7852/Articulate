@@ -1,0 +1,53 @@
+{
+  "source": "Desktop 2026.10.24 - 22.42.05.02.DVR.mp4",
+  "videoSyncS": 0,
+  "trimStartS": 0.8,
+  "durationS": 34.276,
+  "width": 1920,
+  "height": 1200,
+  "fps": 30,
+  "events": [
+    {
+      "t": 1.2,
+      "kind": "lesson-start"
+    },
+    {
+      "t": 3.2,
+      "kind": "part-intro",
+      "part": "tr",
+      "status": "Part 1 of 3 · tr"
+    },
+    {
+      "t": 5.2,
+      "kind": "pronounce",
+      "text": "tra",
+      "part": "tr"
+    },
+    {
+      "t": 7.2,
+      "kind": "your-turn",
+      "text": "Your turn.",
+      "part": "tr"
+    },
+    {
+      "t": 8.2,
+      "kind": "attempt-live",
+      "part": "tr"
+    },
+    {
+      "t": 11.2,
+      "kind": "pass",
+      "part": "tr"
+    },
+    {
+      "t": 11.4,
+      "kind": "praise",
+      "text": "Great!",
+      "part": "tr"
+    },
+    {
+      "t": 17.2,
+      "kind": "word-complete"
+    }
+  ]
+}

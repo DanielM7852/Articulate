@@ -1,0 +1,24 @@
+{
+  "durationS": 12.008,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "events": [
+    {
+      "t": 0,
+      "kind": "start"
+    },
+    {
+      "t": 1.988,
+      "kind": "scroll-down"
+    },
+    {
+      "t": 6.997,
+      "kind": "scroll-up"
+    },
+    {
+      "t": 12.008,
+      "kind": "end"
+    }
+  ]
+}

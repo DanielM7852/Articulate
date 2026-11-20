@@ -1,0 +1,11 @@
+{"startedAtIso":"2026-01-01T00:00:00.000Z","syncT":2,"events":[
+{"t":1.5,"kind":"app-loaded"},
+{"t":2.5,"kind":"greeting"},
+{"t":4,"kind":"lesson-start"},
+{"t":6,"kind":"part-intro","part":"tr","status":"Part 1 of 3 · tr"},
+{"t":8,"kind":"pronounce","text":"tra","part":"tr"},
+{"t":10,"kind":"your-turn","text":"Your turn.","part":"tr"},
+{"t":11,"kind":"attempt-live","part":"tr"},
+{"t":14,"kind":"pass","part":"tr"},
+{"t":14.2,"kind":"praise","text":"Great!","part":"tr"},
+{"t":20,"kind":"word-complete"}]}

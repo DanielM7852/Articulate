@@ -1,0 +1,5 @@
+{"source":"dev-clip.mp4","videoSyncS":0,"trimStartS":0,"durationS":62,"width":1920,"height":1200,"fps":30,"events":[
+{"t":2,"kind":"app-loaded"},{"t":3,"kind":"greeting"},{"t":8,"kind":"survey-q"},{"t":14,"kind":"lesson-start"},
+{"t":16,"kind":"part-intro","part":"tr"},{"t":18,"kind":"pronounce","part":"tr"},{"t":22,"kind":"your-turn","part":"tr"},{"t":23,"kind":"attempt-live"},{"t":27,"kind":"praise"},{"t":27.5,"kind":"pass","part":"tr"},
+{"t":29,"kind":"part-intro","part":"a"},{"t":30,"kind":"pronounce","part":"a"},{"t":33,"kind":"your-turn","part":"a"},{"t":34,"kind":"attempt-live"},{"t":37,"kind":"pass","part":"a"},
+{"t":39,"kind":"part-intro","part":"ck"},{"t":40,"kind":"pronounce","part":"ck"},{"t":43,"kind":"your-turn","part":"ck"},{"t":44,"kind":"attempt-live"},{"t":47,"kind":"feedback"},{"t":49,"kind":"ready"},{"t":51,"kind":"feedback-toggle","text":"on"},{"t":55,"kind":"pass","part":"ck"},{"t":57,"kind":"word-complete"}]}

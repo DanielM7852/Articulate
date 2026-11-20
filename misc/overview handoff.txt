@@ -1,0 +1,69 @@
+Written for: another chat session, human or AI, brainstorming where Claude could add value in the product. Paste the block as is.
+
+````markdown
+# Articulate: project overview (as of 25 Oct 2026)
+
+## What it is
+Articulate is a visual speech coach for deaf and hard-of-hearing learners who choose spoken
+communication. They cannot hear their own pronunciation, so the product makes speech visible:
+a 2D "tongue board" shows where the voice sits and where it should go, and a 3D avatar ("Ava")
+demonstrates mouth and tongue positions in front and side-cutaway views. Built at a hackathon
+(Devpost deadline today); the team is keeping `main` demo-ready.
+
+## The learner flow
+1. Intro and a 3-step preferences quiz (pace, guidance style, goals).
+2. Word lesson on four practice words: track, sheep, rent, brain (zones: t r a ck, sh ee p, r e nt, b r ai n).
+   - One-time voice check (hold uh, ee, ah, oo; pick a voice group) to size the targets to the learner.
+   - Each word is taught part by part, then chained backwards (ck, ack, rack, track).
+   - For each part Ava turns to the side view and loops a 2D cutaway tongue/lip demo (the 3D face moves at
+     the same time), then the "ghost path" zig-zag plays across the board, then "Your turn".
+   - The learner says the part; a live cursor shows what was heard; verdicts per zone are hit / partial / miss;
+     Ava gives one short coaching line; "Watch again" replays the demo.
+3. Older screens still exist: a vowel tutorial, a practice studio (hold a vowel inside a target region), a
+   standalone tr/ck consonant coach, and a live telemetry dashboard for the system.
+
+## Architecture
+- web/ (React + Vite, TypeScript): all screens, the board, the lesson state machine, lip tracking via MediaPipe
+  (camera optional), WebRTC to OpenAI Realtime, telemetry sink.
+- vowel-mapper/: on-device F1/F2 formant tracker (AudioWorklet + Burg LPC). Runs fully in the browser.
+- mouth-demo/: three.js hologram head with ARKit-style blendshapes, lip sync from phoneme timelines, and the
+  2D SVG side cutaway (poses: neutral, oo, ee, ah, tongue tip, velar, r, lips closed, sh, eh; two-pose glides).
+- services/phones/: a phone recognizer service (KoelLabs xlsr English CTC model, GPU on RunPod or local).
+  POST /v1/phones/score does forced alignment and returns per-phone posterior + goodness of pronunciation;
+  a WebSocket streams per-frame posteriors that drive the live cursor. A fixed phone map places every phone on
+  the board by place of articulation and openness.
+- backend/ (FastAPI): coaching orchestration, decision gates, Azure Pronunciation Assessment, Praat/Parselmouth
+  acoustics, Cartesia TTS, SpacetimeDB telemetry, classroom join, consonant coach, insight lane.
+- spacetimedb/: shared tables for telemetry and session coordination; the dashboard reads them live.
+- Offline data: 10 recorded speakers saying "track brain sheep rent" (fixtures/voices). Median per-phone timing
+  from CTC alignment times the ghost paths for all four words; the same recordings calibrated the phone thresholds.
+
+## Where AI is used today
+- Ava's voice and conversation: OpenAI Realtime (text out) is the single speaking persona; Cartesia speaks the
+  words so captions and audio match. Ava has tools; the learner can talk to her between tries.
+- Claude: the reasoning service behind Ava's review tools (structured-output client in backend), and an
+  alternative provider for the live word coach (LIVE_COACH_PROVIDER = anthropic | openai). Claude never speaks
+  to the learner directly; its output is phrased by Ava.
+- GPT audio model: judges one recorded "tr" or "ck" in the consonant coach, alongside Azure evidence.
+- Azure Pronunciation Assessment: word-level evidence for whole-word attempts, 1.5 s cap.
+- Phone model (KoelLabs) + formant engine + Praat: the measurements that every verdict rests on.
+- Insight lane: one validated "compared with a clear ee" line, only when articulation evidence (SPARC + formants)
+  agrees; the only place the word "tongue" may describe the learner's own try.
+
+## Hard rules and constraints
+- Ava must never claim where the learner's tongue, lips or jaw were. Showing the target position is fine.
+  Every LLM output passes a validator (decision.py, consonant.py) before it reaches the learner.
+- Feedback must be visual-first and short; the learner may not hear it at all.
+- Latency matters: 50 ms audio chunks, verdict within about a second, cloud coach capped and skipped on a clean pass.
+- Accents shift vowels, so vowels are judged leniently; lone vowels even more so.
+- Runs without the backend (local fallbacks), and without the camera.
+
+## Known gaps and open threads
+- Only four words; adding a word means a zone spec, a phone map path, recorded timing, demo cues and backend tables.
+- The consonant coach and the phone thresholds were built around "track" only.
+- No learner progress model across sessions beyond a stored voice size and session telemetry.
+- Teacher/classroom side is a join gate plus a dashboard; no teacher-facing summaries yet.
+- Docs still to write: realtime persona, the tr/ck coach, phone service and map, telemetry.
+````
+
+The text above is also the shape of the product today, not a roadmap, so it is safe to reason from. If the other session needs more depth on one layer (for example the exact tool list Ava has, or the decision gate rules), tell me which and I'll pull the specifics.

@@ -1,0 +1,325 @@
+{
+  "source": "Desktop 2026.10.25 - 04.39.12.03.mp4",
+  "videoSyncS": 5.1,
+  "trimStartS": 5.9,
+  "durationS": 153.667,
+  "width": 1920,
+  "height": 1200,
+  "fps": 30,
+  "events": [
+    {
+      "t": 0.385,
+      "kind": "app-loaded"
+    },
+    {
+      "t": 3.016,
+      "kind": "greeting"
+    },
+    {
+      "t": 14.523,
+      "kind": "survey-q",
+      "text": "Q1: What would you like to feel more comfortable with?"
+    },
+    {
+      "t": 16.048,
+      "kind": "survey-q",
+      "text": "Q1 answer: Everyday conversations"
+    },
+    {
+      "t": 17.607,
+      "kind": "survey-q",
+      "text": "Q2: Which sounds most like your routine?"
+    },
+    {
+      "t": 19.121,
+      "kind": "survey-q",
+      "text": "Q2 answer: A regular routine"
+    },
+    {
+      "t": 20.65,
+      "kind": "survey-q",
+      "text": "Q2 pace: Unhurried"
+    },
+    {
+      "t": 22.213,
+      "kind": "survey-q",
+      "text": "Q3: When a sound feels new..."
+    },
+    {
+      "t": 23.739,
+      "kind": "survey-q",
+      "text": "Q3 answer: Watching the mouth"
+    },
+    {
+      "t": 25.265,
+      "kind": "survey-q",
+      "text": "Q3 guidance: A little guidance"
+    },
+    {
+      "t": 28.809,
+      "kind": "lesson-start"
+    },
+    {
+      "t": 28.814,
+      "kind": "part-intro",
+      "part": "tr",
+      "status": "Part 1 of 3 · tr"
+    },
+    {
+      "t": 28.816,
+      "kind": "caption",
+      "text": "Let's work on the tr in track. Watch the path.",
+      "part": "tr"
+    },
+    {
+      "t": 30.441,
+      "kind": "pronounce",
+      "text": "tra",
+      "part": "tr"
+    },
+    {
+      "t": 41.846,
+      "kind": "your-turn",
+      "text": "Your turn.",
+      "part": "tr"
+    },
+    {
+      "t": 43.062,
+      "kind": "attempt-live",
+      "part": "tr",
+      "status": "Your turn · Part 1 of 3 · tr"
+    },
+    {
+      "t": 45.507,
+      "kind": "pass",
+      "part": "tr"
+    },
+    {
+      "t": 45.508,
+      "kind": "praise",
+      "text": "Great!",
+      "part": "tr"
+    },
+    {
+      "t": 46.317,
+      "kind": "part-intro",
+      "part": "a",
+      "status": "Part 2 of 3 · a"
+    },
+    {
+      "t": 46.32,
+      "kind": "caption",
+      "text": "Let's work on the a in track. Watch the path.",
+      "part": "a"
+    },
+    {
+      "t": 49.173,
+      "kind": "pronounce",
+      "text": "a",
+      "part": "a"
+    },
+    {
+      "t": 61.38,
+      "kind": "your-turn",
+      "text": "Your turn.",
+      "part": "a"
+    },
+    {
+      "t": 62.593,
+      "kind": "attempt-live",
+      "part": "a",
+      "status": "Your turn · Part 2 of 3 · a"
+    },
+    {
+      "t": 64.223,
+      "kind": "feedback",
+      "text": "Let me look…",
+      "part": "a"
+    },
+    {
+      "t": 66.662,
+      "kind": "feedback",
+      "text": "Let me take a closer look at the notes on your try.",
+      "part": "a"
+    },
+    {
+      "t": 69.508,
+      "kind": "feedback",
+      "text": "Let me take a closer look at the notes on your try. Then I'll share them in my own words and we can decide what to do next.",
+      "part": "a"
+    },
+    {
+      "t": 72.766,
+      "kind": "feedback",
+      "text": "I didn't catch enough of that.",
+      "part": "a"
+    },
+    {
+      "t": 74.392,
+      "kind": "feedback",
+      "text": "I didn't catch enough of that. I'd like you to keep the a nice and clear, and think about opening up a bit before you release it.",
+      "part": "a"
+    },
+    {
+      "t": 79.296,
+      "kind": "feedback",
+      "text": "I didn't catch enough of that. I'd like you to keep the a nice and clear, and think about opening up a bit before you release it. When you're ready, you can try again, or ask me to show it again.",
+      "part": "a"
+    },
+    {
+      "t": 82.958,
+      "kind": "ready",
+      "part": "a",
+      "status": "Part 2 of 3 · a · ready when you are"
+    },
+    {
+      "t": 85.392,
+      "kind": "attempt-live",
+      "part": "a",
+      "status": "Your turn · Part 2 of 3 · a"
+    },
+    {
+      "t": 87.828,
+      "kind": "feedback",
+      "text": "Hmm, one second…",
+      "part": "a"
+    },
+    {
+      "t": 91.091,
+      "kind": "feedback",
+      "text": "One moment while I review the notes from your last try.",
+      "part": "a"
+    },
+    {
+      "t": 94.751,
+      "kind": "feedback",
+      "text": "One moment while I review the notes from your last try. Then I'll share them in my own words and we can plan the next step.",
+      "part": "a"
+    },
+    {
+      "t": 97.613,
+      "kind": "feedback",
+      "text": "That a was a bit off from the target.",
+      "part": "a"
+    },
+    {
+      "t": 100.467,
+      "kind": "feedback",
+      "text": "That a was a bit off from the target. It didn't reach the middle position we're aiming for, so it is still not fully aligned.",
+      "part": "a"
+    },
+    {
+      "t": 102.502,
+      "kind": "attempt-live",
+      "part": "a",
+      "status": "Your turn · Part 2 of 3 · a"
+    },
+    {
+      "t": 103.317,
+      "kind": "pass",
+      "part": "a"
+    },
+    {
+      "t": 103.318,
+      "kind": "praise",
+      "text": "Good job!",
+      "part": "a"
+    },
+    {
+      "t": 104.54,
+      "kind": "part-intro",
+      "part": "ck",
+      "status": "Part 3 of 3 · ck"
+    },
+    {
+      "t": 104.541,
+      "kind": "caption",
+      "text": "Let's work on the ck in track. Watch the path.",
+      "part": "ck"
+    },
+    {
+      "t": 107.398,
+      "kind": "pronounce",
+      "text": "ck",
+      "part": "ck"
+    },
+    {
+      "t": 120.053,
+      "kind": "your-turn",
+      "text": "Your turn.",
+      "part": "ck"
+    },
+    {
+      "t": 121.273,
+      "kind": "attempt-live",
+      "part": "ck",
+      "status": "Your turn · Part 3 of 3 · ck"
+    },
+    {
+      "t": 123.701,
+      "kind": "pass",
+      "part": "ck"
+    },
+    {
+      "t": 123.702,
+      "kind": "praise",
+      "text": "Nice!",
+      "part": "ck"
+    },
+    {
+      "t": 124.916,
+      "kind": "caption",
+      "text": "Now the whole word, slowly: track.",
+      "part": "ck"
+    },
+    {
+      "t": 129.803,
+      "kind": "your-turn",
+      "text": "Your turn.",
+      "part": "ck"
+    },
+    {
+      "t": 130.617,
+      "kind": "attempt-live",
+      "status": "Your turn · Whole word"
+    },
+    {
+      "t": 136.328,
+      "kind": "pass",
+      "part": "ck"
+    },
+    {
+      "t": 136.33,
+      "kind": "praise",
+      "text": "Well done!",
+      "part": "ck"
+    },
+    {
+      "t": 137.561,
+      "kind": "caption",
+      "text": "And at normal speed: track.",
+      "part": "ck"
+    },
+    {
+      "t": 141.219,
+      "kind": "your-turn",
+      "text": "Your turn.",
+      "part": "ck"
+    },
+    {
+      "t": 142.041,
+      "kind": "attempt-live",
+      "status": "Your turn · Whole word"
+    },
+    {
+      "t": 144.075,
+      "kind": "pass",
+      "part": "ck"
+    },
+    {
+      "t": 144.076,
+      "kind": "word-complete",
+      "text": "That's track. Nice work."
+    }
+  ]
+}

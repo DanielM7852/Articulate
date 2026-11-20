@@ -1,0 +1,81 @@
+Start your screen recording now - starting in 15 s
+Start your screen recording now - starting in 14 s
+Start your screen recording now - starting in 13 s
+Start your screen recording now - starting in 12 s
+Start your screen recording now - starting in 11 s
+Start your screen recording now - starting in 10 s
+Start your screen recording now - starting in 9 s
+Start your screen recording now - starting in 8 s
+Start your screen recording now - starting in 7 s
+Start your screen recording now - starting in 6 s
+Start your screen recording now - starting in 5 s
+Start your screen recording now - starting in 4 s
+Start your screen recording now - starting in 3 s
+Start your screen recording now - starting in 2 s
+Start your screen recording now - starting in 1 s
+[  15.5s] Voice check skipped: seeded articulate.voice = {"factor":0,"group":null}
+[  15.5s] SYNC FLASH white painted (syncT=15.499s)
+[  16.3s] Loading app
+[  19.3s] Ava intro: greeting playing (hands off)
+[  30.8s] Survey Q1
+[  32.3s] Q1: Everyday conversations
+[  33.9s] Survey Q2
+[  35.4s] Q2: A regular routine
+[  36.9s] Q2 pace: Unhurried
+[  38.5s] Survey Q3
+[  40.0s] Q3: Watching the mouth
+[  41.6s] Q3 guidance: A little guidance
+[  43.1s] Lesson: track
+[  45.1s] Reached lesson at 45.1s
+[  45.1s] Lesson running (hands off from here)
+[  45.1s] Ava intro / watch | status="Part 1 of 3 · tr" | prompt="Say “tr”"
+[  45.1s]   Ava: Let's work on the tr in track. Watch the path.Let's work on the tr in track. Watch the path.
+[  46.7s]   Ava: tratra
+[  58.1s]   Ava: Your turn.Your turn.
+[  59.4s] Your turn - speak now | status="Your turn · Part 1 of 3 · tr" | prompt="Say “tr”"
+[  61.8s] Ava intro / watch | status="Part 1 of 3 · tr" | prompt="Say “tr”"
+[  61.8s]   Ava: Great!Great!
+[  62.6s] Ava intro / watch | status="Part 2 of 3 · a" | prompt="Say the “a” in track, like in “cat”"
+[  62.6s]   Ava: Let's work on the a in track. Watch the path.Let's work on the a in track. Watch the path.
+[  65.5s]   Ava: aa
+[  77.7s]   Ava: Your turn.Your turn.
+[  78.9s] Your turn - speak now | status="Your turn · Part 2 of 3 · a" | prompt="Say the “a” in track, like in “cat”"
+[  80.5s] Retry | status="Part 2 of 3 · a · try 2 of 4" | prompt="Say the “a” in track, like in “cat”"
+[  80.5s]   Ava: Let me look…Let me look…
+[  83.0s]   Ava: Let me take a closer look at the notes on your try.Let me take a closer look at the notes on your try.
+[  85.8s]   Ava: Let me take a closer look at the notes on your try. Then I’ll share them in my own words and we can decide what to do next.Let me take a clo
+[  89.1s]   Ava: I didn’t catch enough of that.I didn’t catch enough of that.
+[  90.7s]   Ava: I didn’t catch enough of that. I’d like you to keep the a nice and clear, and think about opening up a bit before you release it.I didn’t ca
+[  95.6s]   Ava: I didn’t catch enough of that. I’d like you to keep the a nice and clear, and think about opening up a bit before you release it. When you’r
+[  99.3s] Ava intro / watch | status="Part 2 of 3 · a · ready when you are" | prompt="Say the “a” in track, like in “cat”"
+[ 101.7s] Your turn - speak now | status="Your turn · Part 2 of 3 · a" | prompt="Say the “a” in track, like in “cat”"
+[ 104.1s] Retry | status="Part 2 of 3 · a · try 3 of 4" | prompt="Say the “a” in track, like in “cat”"
+[ 104.1s]   Ava: Hmm, one second…Hmm, one second…
+[ 107.4s]   Ava: One moment while I review the notes from your last try.One moment while I review the notes from your last try.
+[ 111.0s]   Ava: One moment while I review the notes from your last try. Then I’ll share them in my own words and we can plan the next step.One moment while 
+[ 113.9s]   Ava: That a was a bit off from the target.That a was a bit off from the target.
+[ 116.8s]   Ava: That a was a bit off from the target. It didn’t reach the middle position we’re aiming for, so it is still not fully aligned.That a was a bi
+[ 118.8s] Your turn - speak now | status="Your turn · Part 2 of 3 · a" | prompt="Say the “a” in track, like in “cat”"
+[ 119.6s] Ava intro / watch | status="Part 2 of 3 · a" | prompt="Say the “a” in track, like in “cat”"
+[ 119.6s]   Ava: Good job!Good job!
+[ 120.8s] Ava intro / watch | status="Part 3 of 3 · ck" | prompt="Say “ck”"
+[ 120.8s]   Ava: Let's work on the ck in track. Watch the path.Let's work on the ck in track. Watch the path.
+[ 123.7s]   Ava: ckck
+[ 136.4s]   Ava: Your turn.Your turn.
+[ 137.6s] Your turn - speak now | status="Your turn · Part 3 of 3 · ck" | prompt="Say “ck”"
+[ 140.0s] Ava intro / watch | status="Part 3 of 3 · ck" | prompt="Say “ck”"
+[ 140.0s]   Ava: Nice!Nice!
+[ 141.2s] Ava intro / watch | status="Whole word" | prompt="Say “track”"
+[ 141.2s]   Ava: Now the whole word, slowly: track.Now the whole word, slowly: track.
+[ 146.1s]   Ava: Your turn.Your turn.
+[ 146.9s] Your turn - speak now | status="Your turn · Whole word" | prompt="Say “track”"
+[ 152.6s] Ava intro / watch | status="Whole word" | prompt="Say “track”"
+[ 152.6s]   Ava: Well done!Well done!
+[ 153.9s]   Ava: And at normal speed: track.And at normal speed: track.
+[ 157.5s]   Ava: Your turn.Your turn.
+[ 158.3s] Your turn - speak now | status="Your turn · Whole word" | prompt="Say “track”"
+[ 160.4s] Ava intro / watch | status="Whole word" | prompt="Say “track”"
+[ 160.4s]   Ava: That's track. Nice work.That's track. Nice work.
+[ 162.4s] Word complete | status="Track complete" | prompt="Say “track”"
+[ 162.4s] Word complete
+exit 0

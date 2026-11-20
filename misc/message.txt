@@ -1,0 +1,62 @@
+# Articulate handoff: sheep, brain and rent get the "track" treatment
+
+- **Written:** 2026-10-25, about 01:00 PDT, by a Claude Code session on Jordan's laptop
+- **For:** a Claude Code session on the laptop that runs the KoelLabs phone service
+- **Repo:** git@github.com:DanielM7852/Articulate.git
+- **On main:** commit `8af1ad1` is now `origin/main` (fast-forward push at about 01:10 PDT on top of `9d1583e` "Keep the live phone model reachable from any local port and flag outages"). PR #21 shows as merged. Checks re-run after the rebase: tsc clean, ghost 67/67, live 50/50, game 17/17, build OK. Just `git pull` on main.
+- **Devpost deadline:** 2026-10-25 09:00 PDT. Keep `main` demo-ready.
+
+## What was asked
+
+Apply the exact process used for "track" to sheep, then brain, then rent:
+
+1. 2D board targets timed from the mean of the recorded voices, the way track is.
+2. A 2D side-view tongue/lip demo for every part of each word, with the 3D face moving at the same time, the way tr, a and ck in track do.
+
+## What the commit does (14 files, +247 / -74)
+
+### Board models and judging (web/)
+
+- `web/src/game/ghost/models.ts`: new helpers `recordedPhones(word)`, `rStart()`, `recordedProvenance()`. `recordedTrack`, `recordedSheep`, `recordedRent`, `recordedBrain` all build their WordTimeline from `web/src/game/ghost/models/recorded-timing.json` (median per-phone timing of the 10 speakers in `fixtures/voices`, CTC forced alignment, produced earlier by `services/phones/scripts/build_word_timing.py`). The JSON already contained all four words, so it was NOT regenerated. Track's numbers are unchanged.
+  - sheep (405 ms): iy 127.5-275.5; markers sh 86.5, p 392.7; part edges 127.5, 275.5.
+  - rent (410 ms): r 0-97.6 (glide 40), eh 97.6-185.5; markers r 78.1, n 273.3, t 374.3; edges 97.6, 185.5.
+  - brain (520 ms): r 44.8-134.8 (glide 40), eh 134.8-212.5 (glide 115), iy 212.5-290.2; markers b 28.9, r 108.8, n 423.3; edges 134.8, 290.2. The ey glide is eh -> iy split at the eɪ midpoint; glide = min(140, span, 2*(ehLen-20)) so it stays clear of the r -> eh blend.
+- `web/src/live/phoneJudge.ts`: `ZONE_PHONES.brain = { b: 'b', r: 'ɹ', ai: 'eɪ', n: 'n' }`; `PHONE_JUDGED_WORDS` is now track, sheep, rent, brain.
+  - **This is the part that touches your machine.** Phone verdicts (POST /v1/phones/score) and the live phone cursor (the phone WebSocket) go to the phone service on :8020. Before, only track used it; now all four words do. Without the service the lesson falls back to formant verdicts and logs "scoring unavailable" once, and the live phone cursor is off. To keep sheep/rent/brain on formant-only judging, set the allow-list back to `new Set(['track'])`.
+  - Thresholds (`PHONE_HIT_POST` 0.4 etc.) were calibrated on track plus a "tack" near-miss only. The calibration table for all four words is in the report that `build_word_timing.py` writes; worth a look before trusting sheep/rent/brain verdicts.
+- Tests updated: `ghost.test.ts` (all four words are `source: 'recorded'`, timings match the JSON), `phoneMap.test.ts` (phoneMapModel loops over every phone-judged word), `phoneJudge.test.ts` (sheep now has phone zones).
+
+### Tongue demos (mouth-demo/ and web/)
+
+- `mouth-demo/src/cutaway.js`: new poses `lipsClosed`, `sh`, `eh` (same path command/number parity as neutral), blend keys `lips`, `sh`, `eh`, new marker `lips` at [70, 202].
+- `mouth-demo/src/cues.js`: new cues `tongue-tip-n`, `tongue-sh`, `lips-close` (p), `lips-close-voiced` (b), `lips-close-r` (two-pose lipsClosed -> r), `mid-jaw` (eh), `glide-ey` (two-pose eh -> ee). Optional `thenShapes` on a cue: the 3D face blends from `shapes` to `thenShapes` during the glide. `CUE_SHAPE_NAMES` gained mouthClose, mouthPressLeft, mouthPressRight.
+- `mouth-demo/src/mouth-demo.js`: `paint()` blends shapes -> thenShapes by S.ab; `release()` releases both sets.
+- `mouth-demo/src/lipsync.js`: speech uses the new poses (p b m -> lips, sh -> sh 0.8 + oo 0.2, eh/ey -> eh).
+- `web/src/game/ghost/demoCues.ts`: per part, sheep = tongue-sh, spread-lips, lips-close; brain = lips-close-r, glide-ey, tongue-tip-n; rent = tongue-r, mid-jaw, tongue-tip. Single-zone units go through `zoneDemoCue` first (so a lone n gets the nasal cue, nt still gets tongue-tip).
+- `web/src/types/mouth-demo.d.ts`: MouthCueId union extended. `web/src/realtime/screenState.ts`: CUE_NAME table extended (Ava's screen-state text). `mouth-demo/README.md` updated.
+
+## Verified on Jordan's laptop (no phone service there)
+
+- `npx tsc --noEmit` clean; `npm run build` OK.
+- Runners (from web/): ghost 67/67, live 47/47, game 17/17, audio 10/10, targets 5/5.
+- Cutaway parity: `node --input-type=module -e "import('./mouth-demo/src/cutaway.js').then(m=>console.log(m.POSES))"` prints 10 poses.
+- Poses rendered to PNG with headless Edge and checked by eye: lips meet at the marker, sh blade high behind the ridge without touching, eh between ee and ah.
+- Backend tests not run (backend untouched).
+
+## What to do on the phone-service laptop
+
+1. `git fetch origin && git switch feature/sheep-brain-rent-targets` (or main, once merged).
+2. Start the phone service on :8020 as usual, the backend on :8000, Vite on :5173.
+3. Open `http://127.0.0.1:5173/#/lesson`. On a fresh browser the quiz gate sends you to `/` first; do the quiz once. After Begin there is a one-time voice check (hold uh, ee, ah, oo; Skip is at the bottom).
+4. Check per word: the demos on every part intro and on "Watch again"; the live phone cursor and verdicts for sheep, rent and brain (these are the first real tests against the service for those words); whether the phone thresholds hold up for them.
+5. Optional: re-run `services/phones/scripts/build_word_timing.py` to refresh `recorded-timing.json` and read the calibration table for sheep/rent/brain.
+
+## Hard product rule (unchanged)
+
+Ava must never claim where the learner's tongue, lips or jaw were. Showing the target is fine. Gates: `validate_word_decision` in `backend/app/live/decision.py`, `validate_draft` in `backend/app/live/consonant.py`. All new demo labels and captions describe the target only.
+
+## Not done (not asked)
+
+- The backend tr/ck consonant coach (`backend/app/live/consonant.py`) is still track-only.
+- `mouth-demo/src/harness.js` number keys cover only the first three cues.
+- Jordan's dashboard branch (`feature/dashboard-integration`, PR #18) is still unmerged and is NOT part of this work.

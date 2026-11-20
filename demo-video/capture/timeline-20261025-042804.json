@@ -1,0 +1,89 @@
+{
+  "startedAtIso": "2026-10-25T11:28:04.164Z",
+  "syncT": 0.36,
+  "events": [
+    {
+      "t": 1.526,
+      "kind": "app-loaded"
+    },
+    {
+      "t": 2.992,
+      "kind": "greeting"
+    },
+    {
+      "t": 14.626,
+      "kind": "survey-q",
+      "text": "Q1: What would you like to feel more comfortable with?"
+    },
+    {
+      "t": 16.185,
+      "kind": "survey-q",
+      "text": "Q1 answer: Everyday conversations"
+    },
+    {
+      "t": 17.784,
+      "kind": "survey-q",
+      "text": "Q2: Which sounds most like your routine?"
+    },
+    {
+      "t": 19.35,
+      "kind": "survey-q",
+      "text": "Q2 answer: A regular routine"
+    },
+    {
+      "t": 20.877,
+      "kind": "survey-q",
+      "text": "Q2 pace: Unhurried"
+    },
+    {
+      "t": 22.473,
+      "kind": "survey-q",
+      "text": "Q3: When a sound feels new..."
+    },
+    {
+      "t": 24.042,
+      "kind": "survey-q",
+      "text": "Q3 answer: Watching the mouth"
+    },
+    {
+      "t": 25.568,
+      "kind": "survey-q",
+      "text": "Q3 guidance: A little guidance"
+    },
+    {
+      "t": 29.259,
+      "kind": "lesson-start"
+    },
+    {
+      "t": 29.263,
+      "kind": "part-intro",
+      "part": "tr",
+      "status": "Part 1 of 3 · tr",
+      "prompt": "Say “tr”"
+    },
+    {
+      "t": 29.379,
+      "kind": "caption",
+      "text": "Let's work on the tr in track. Watch the path.",
+      "part": "tr"
+    },
+    {
+      "t": 30.6,
+      "kind": "pronounce",
+      "text": "tra",
+      "part": "tr"
+    },
+    {
+      "t": 41.999,
+      "kind": "your-turn",
+      "text": "Your turn.",
+      "part": "tr"
+    },
+    {
+      "t": 43.225,
+      "kind": "attempt-live",
+      "status": "Your turn · Part 1 of 3 · tr",
+      "part": "tr"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "durationS": 40.164,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "events": [
+    {
+      "t": 0,
+      "kind": "start"
+    },
+    {
+      "t": 18.064,
+      "kind": "activity-open"
+    },
+    {
+      "t": 40.068,
+      "kind": "end"
+    }
+  ]
+}

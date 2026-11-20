@@ -1,0 +1,25 @@
+{
+  "durationS": 6.649,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "events": [
+    {
+      "t": 0.471,
+      "kind": "finish-click"
+    },
+    {
+      "t": 0.574,
+      "kind": "recap-pending"
+    },
+    {
+      "t": 4.64,
+      "kind": "recap-error",
+      "text": "Nothing to recap yet"
+    },
+    {
+      "t": 6.649,
+      "kind": "end"
+    }
+  ]
+}
