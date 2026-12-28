@@ -1,0 +1,17 @@
+op,context,sounds,n,detected,detected_worst_spk,shown,lat_med_ms_10
+balanced,"after s, before vowel",b d g,80,0.7125,0.5333,0.9875,5
+balanced,"after s, before vowel",p t k,829,0.8685,0.7438,0.9891,10
+balanced,before consonant,b d g,2945,0.4390,0.2507,0.4611,38
+balanced,before consonant,p t k,4525,0.8294,0.7414,0.8807,29
+balanced,before pause,b d g,556,0.7914,0.6609,0.8633,38
+balanced,before pause,p t k,815,0.8552,0.7727,0.9448,19
+balanced,before vowel,b d g,3786,0.5198,0.2163,0.5914,33
+balanced,before vowel,p t k,4909,0.8238,0.7464,0.8835,28
+budget,"after s, before vowel",b d g,80,0.2500,0.0000,0.2500,43
+budget,"after s, before vowel",p t k,829,0.1327,0.0000,0.1327,48
+budget,before consonant,b d g,2945,0.0268,0.0000,0.0268,60
+budget,before consonant,p t k,4525,0.0933,0.0000,0.0926,62
+budget,before pause,b d g,556,0.0126,0.0000,0.0126,28
+budget,before pause,p t k,815,0.1276,0.0000,0.1288,58
+budget,before vowel,b d g,3786,0.0631,0.0000,0.0615,38
+budget,before vowel,p t k,4909,0.1057,0.0000,0.1057,58

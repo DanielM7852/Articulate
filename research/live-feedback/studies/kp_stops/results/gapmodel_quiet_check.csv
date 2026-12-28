@@ -1,0 +1,9 @@
+model,op,stops,n,share_of_all,model_fires
+lr,10 per min,level fell < 15 dB in the label,3425,0.1756,0.0745
+lr,10 per min,level fell >= 15 dB,16085,0.8244,0.5791
+lr,3 per min,level fell < 15 dB in the label,3425,0.1756,0.0184
+lr,3 per min,level fell >= 15 dB,16085,0.8244,0.3148
+mlp,10 per min,level fell < 15 dB in the label,3425,0.1756,0.2053
+mlp,10 per min,level fell >= 15 dB,16085,0.8244,0.6399
+mlp,3 per min,level fell < 15 dB in the label,3425,0.1756,0.0803
+mlp,3 per min,level fell >= 15 dB,16085,0.8244,0.4366

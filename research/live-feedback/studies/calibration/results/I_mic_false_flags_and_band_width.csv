@@ -1,0 +1,8 @@
+,6 kHz band limit,shelf -12 dB,shelf -6 dB,tilt +6 dB/oct,s_band_half_width_gaps
+awb,False,False,False,False,0.691
+bdl,False,False,False,True,1.488
+clb,False,False,False,False,0.865
+jmk,False,False,False,False,0.928
+ksp,False,False,False,True,1.976
+rms,False,False,False,True,1.692
+slt,False,False,False,False,0.863

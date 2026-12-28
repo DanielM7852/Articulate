@@ -1,0 +1,13 @@
+mode,bucket,affricate,approximant,fricative,nasal,none,silence,stop,vowel
+live,affricate,0,12,132,1,0,1,67,3
+live,approximant,7,0,53,11,0,6,24,378
+live,fricative,35,64,0,4,0,12,34,66
+live,nasal,1,5,16,0,0,8,13,22
+live,stop,6,61,290,40,1,62,0,1299
+live,vowel,7,217,66,20,1,26,45,0
+offline,affricate,0,11,121,1,0,1,41,3
+offline,approximant,4,0,51,7,0,5,19,322
+offline,fricative,32,70,0,4,0,9,14,52
+offline,nasal,1,7,4,0,0,10,9,22
+offline,stop,5,44,227,47,1,55,0,1195
+offline,vowel,7,206,51,15,1,12,42,0

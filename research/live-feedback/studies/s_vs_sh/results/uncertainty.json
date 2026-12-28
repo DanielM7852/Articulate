@@ -1,0 +1,74 @@
+{
+ "gen_offline": {
+  "f1": 0.984,
+  "ci95": [
+   0.978,
+   0.99
+  ]
+ },
+ "gen_live": {
+  "f1": 0.96,
+  "ci95": [
+   0.946,
+   0.971
+  ]
+ },
+ "rule": {
+  "f1": 0.766,
+  "ci95": [
+   0.61,
+   0.871
+  ]
+ },
+ "rule_cal": {
+  "f1": 0.925,
+  "ci95": [
+   0.875,
+   0.965
+  ]
+ },
+ "lr": {
+  "f1": 0.749,
+  "ci95": [
+   0.578,
+   0.9
+  ]
+ },
+ "lr_bands": {
+  "f1": 0.818,
+  "ci95": [
+   0.68,
+   0.935
+  ]
+ },
+ "lr_cal": {
+  "f1": 0.924,
+  "ci95": [
+   0.888,
+   0.957
+  ]
+ },
+ "rule_cal_ema": {
+  "f1": 0.907,
+  "ci95": [
+   0.861,
+   0.946
+  ]
+ },
+ "gen_live_minus_rule_cal": {
+  "ci95": [
+   -0.007,
+   0.083
+  ],
+  "share_positive": 0.94
+ },
+ "lr_cal_minus_rule_cal": {
+  "ci95": [
+   -0.04,
+   0.027
+  ],
+  "share_positive": 0.482
+ },
+ "speakers_gen_live_beats_rule_cal": 5,
+ "method": "speaker-level bootstrap: resample the 7 speakers with replacement, 2000 reps, pooled macro F1"
+}

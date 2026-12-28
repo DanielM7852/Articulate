@@ -1,0 +1,373 @@
+[
+ {
+  "test": "awb",
+  "tune": "bdl",
+  "train": [
+   "clb",
+   "jmk",
+   "ksp",
+   "rms",
+   "slt"
+  ],
+  "gate": {
+   "level_min_db": -40.0,
+   "fric_frac_min": 0.37500000000000006
+  },
+  "population_anchors": {
+   "c_s": 5360.743431291775,
+   "c_sh": 4076.536300029367
+  },
+  "enrolment_anchors": {
+   "c_s": 3843.2086711054444,
+   "c_sh": 2668.849761883574
+  },
+  "enrolment_frames": {
+   "s": 186,
+   "sh": 250
+  },
+  "lr": {
+   "C": 0.01,
+   "tune_bal_acc": 0.9201,
+   "weights": {
+    "centroid": -2.265,
+    "spread": 1.113,
+    "hf_frac": -0.291,
+    "fric_frac": 0.322,
+    "level_db": 0.23
+   }
+  },
+  "lr_bands": {
+   "C": 10.0,
+   "tune_bal_acc": 0.9741
+  },
+  "lr_cal": {
+   "C": 0.01,
+   "tune_bal_acc": 0.9389,
+   "weights": {
+    "centroid_cal": -2.116,
+    "hf_frac_cal": -0.716,
+    "spread_cal": 1.658,
+    "fric_frac_cal": 0.449,
+    "level_db_cal": 1.009
+   }
+  }
+ },
+ {
+  "test": "bdl",
+  "tune": "clb",
+  "train": [
+   "awb",
+   "jmk",
+   "ksp",
+   "rms",
+   "slt"
+  ],
+  "gate": {
+   "level_min_db": -40.0,
+   "fric_frac_min": 0.37500000000000006
+  },
+  "population_anchors": {
+   "c_s": 4907.842005216093,
+   "c_sh": 3774.1670060462466
+  },
+  "enrolment_anchors": {
+   "c_s": 5395.986661998517,
+   "c_sh": 4283.229542379155
+  },
+  "enrolment_frames": {
+   "s": 166,
+   "sh": 226
+  },
+  "lr": {
+   "C": 0.01,
+   "tune_bal_acc": 0.8554,
+   "weights": {
+    "centroid": -2.882,
+    "spread": 1.317,
+    "hf_frac": 0.198,
+    "fric_frac": 0.339,
+    "level_db": 0.426
+   }
+  },
+  "lr_bands": {
+   "C": 0.01,
+   "tune_bal_acc": 0.9026
+  },
+  "lr_cal": {
+   "C": 0.01,
+   "tune_bal_acc": 0.979,
+   "weights": {
+    "centroid_cal": -2.261,
+    "hf_frac_cal": -1.01,
+    "spread_cal": 1.307,
+    "fric_frac_cal": 0.437,
+    "level_db_cal": 1.002
+   }
+  }
+ },
+ {
+  "test": "clb",
+  "tune": "jmk",
+  "train": [
+   "awb",
+   "bdl",
+   "ksp",
+   "rms",
+   "slt"
+  ],
+  "gate": {
+   "level_min_db": -40.0,
+   "fric_frac_min": 0.4500000000000001
+  },
+  "population_anchors": {
+   "c_s": 4944.403299442523,
+   "c_sh": 3961.125399320153
+  },
+  "enrolment_anchors": {
+   "c_s": 6321.069907322968,
+   "c_sh": 4440.903995959442
+  },
+  "enrolment_frames": {
+   "s": 194,
+   "sh": 255
+  },
+  "lr": {
+   "C": 0.1,
+   "tune_bal_acc": 0.955,
+   "weights": {
+    "centroid": -3.99,
+    "spread": 1.51,
+    "hf_frac": 1.098,
+    "fric_frac": 0.482,
+    "level_db": 0.293
+   }
+  },
+  "lr_bands": {
+   "C": 0.01,
+   "tune_bal_acc": 0.9907
+  },
+  "lr_cal": {
+   "C": 0.1,
+   "tune_bal_acc": 0.9532,
+   "weights": {
+    "centroid_cal": -2.649,
+    "hf_frac_cal": -0.757,
+    "spread_cal": 1.399,
+    "fric_frac_cal": 0.5,
+    "level_db_cal": 1.021
+   }
+  }
+ },
+ {
+  "test": "jmk",
+  "tune": "ksp",
+  "train": [
+   "awb",
+   "bdl",
+   "clb",
+   "rms",
+   "slt"
+  ],
+  "gate": {
+   "level_min_db": -40.0,
+   "fric_frac_min": 0.47500000000000014
+  },
+  "population_anchors": {
+   "c_s": 5299.990523433651,
+   "c_sh": 4030.714084096146
+  },
+  "enrolment_anchors": {
+   "c_s": 5240.243320372445,
+   "c_sh": 3420.9522239077514
+  },
+  "enrolment_frames": {
+   "s": 149,
+   "sh": 205
+  },
+  "lr": {
+   "C": 0.01,
+   "tune_bal_acc": 0.892,
+   "weights": {
+    "centroid": -2.602,
+    "spread": 1.345,
+    "hf_frac": 0.109,
+    "fric_frac": 0.377,
+    "level_db": 0.415
+   }
+  },
+  "lr_bands": {
+   "C": 0.01,
+   "tune_bal_acc": 0.855
+  },
+  "lr_cal": {
+   "C": 0.01,
+   "tune_bal_acc": 0.87,
+   "weights": {
+    "centroid_cal": -2.16,
+    "hf_frac_cal": -0.982,
+    "spread_cal": 1.323,
+    "fric_frac_cal": 0.44,
+    "level_db_cal": 1.056
+   }
+  }
+ },
+ {
+  "test": "ksp",
+  "tune": "rms",
+  "train": [
+   "awb",
+   "bdl",
+   "clb",
+   "jmk",
+   "slt"
+  ],
+  "gate": {
+   "level_min_db": -42.5,
+   "fric_frac_min": 0.4500000000000001
+  },
+  "population_anchors": {
+   "c_s": 5548.642732754263,
+   "c_sh": 3978.042001584426
+  },
+  "enrolment_anchors": {
+   "c_s": 5136.200746875696,
+   "c_sh": 4258.971757032763
+  },
+  "enrolment_frames": {
+   "s": 211,
+   "sh": 290
+  },
+  "lr": {
+   "C": 10.0,
+   "tune_bal_acc": 0.5862,
+   "weights": {
+    "centroid": -4.576,
+    "spread": 1.687,
+    "hf_frac": 1.273,
+    "fric_frac": 0.428,
+    "level_db": 0.35
+   }
+  },
+  "lr_bands": {
+   "C": 0.1,
+   "tune_bal_acc": 0.6461
+  },
+  "lr_cal": {
+   "C": 10.0,
+   "tune_bal_acc": 0.8099,
+   "weights": {
+    "centroid_cal": -3.959,
+    "hf_frac_cal": 0.192,
+    "spread_cal": 1.487,
+    "fric_frac_cal": 0.558,
+    "level_db_cal": 0.969
+   }
+  }
+ },
+ {
+  "test": "rms",
+  "tune": "slt",
+  "train": [
+   "awb",
+   "bdl",
+   "clb",
+   "jmk",
+   "ksp"
+  ],
+  "gate": {
+   "level_min_db": -40.0,
+   "fric_frac_min": 0.4250000000000001
+  },
+  "population_anchors": {
+   "c_s": 5185.943504884317,
+   "c_sh": 3908.604703522725
+  },
+  "enrolment_anchors": {
+   "c_s": 4532.399135384897,
+   "c_sh": 3398.193926103325
+  },
+  "enrolment_frames": {
+   "s": 201,
+   "sh": 275
+  },
+  "lr": {
+   "C": 0.01,
+   "tune_bal_acc": 0.7143,
+   "weights": {
+    "centroid": -2.166,
+    "spread": 1.559,
+    "hf_frac": -0.57,
+    "fric_frac": 0.496,
+    "level_db": 0.607
+   }
+  },
+  "lr_bands": {
+   "C": 10.0,
+   "tune_bal_acc": 0.745
+  },
+  "lr_cal": {
+   "C": 0.01,
+   "tune_bal_acc": 0.9255,
+   "weights": {
+    "centroid_cal": -1.785,
+    "hf_frac_cal": -1.903,
+    "spread_cal": 1.005,
+    "fric_frac_cal": 0.565,
+    "level_db_cal": 0.831
+   }
+  }
+ },
+ {
+  "test": "slt",
+  "tune": "awb",
+  "train": [
+   "bdl",
+   "clb",
+   "jmk",
+   "ksp",
+   "rms"
+  ],
+  "gate": {
+   "level_min_db": -37.5,
+   "fric_frac_min": 0.4250000000000001
+  },
+  "population_anchors": {
+   "c_s": 5216.595385987854,
+   "c_sh": 4023.5771962592853
+  },
+  "enrolment_anchors": {
+   "c_s": 6441.944742131069,
+   "c_sh": 4256.697348390528
+  },
+  "enrolment_frames": {
+   "s": 149,
+   "sh": 227
+  },
+  "lr": {
+   "C": 10.0,
+   "tune_bal_acc": 0.8001,
+   "weights": {
+    "centroid": -3.833,
+    "spread": 1.972,
+    "hf_frac": 0.307,
+    "fric_frac": 0.375,
+    "level_db": 0.683
+   }
+  },
+  "lr_bands": {
+   "C": 1.0,
+   "tune_bal_acc": 0.8798
+  },
+  "lr_cal": {
+   "C": 0.01,
+   "tune_bal_acc": 0.7889,
+   "weights": {
+    "centroid_cal": -2.032,
+    "hf_frac_cal": -1.167,
+    "spread_cal": 1.385,
+    "fric_frac_cal": 0.425,
+    "level_db_cal": 0.952
+   }
+  }
+ }
+]

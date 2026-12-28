@@ -1,0 +1,125 @@
+op,pauses,wait_ms,closures_still_on,pauses_still_on,n_closures_on,n_pauses_on,share_of_still_on_that_are_pauses
+balanced,mid-utterance,0,1.0000,1.0000,12301,1375,0.1005
+balanced,mid-utterance,20,0.8881,0.9964,10925,1370,0.1114
+balanced,mid-utterance,40,0.7081,0.9753,8710,1341,0.1334
+balanced,mid-utterance,60,0.4983,0.9331,6129,1283,0.1731
+balanced,mid-utterance,80,0.3152,0.8858,3876,1218,0.2391
+balanced,mid-utterance,100,0.1976,0.8395,2430,1151,0.3214
+balanced,mid-utterance,120,0.1156,0.7910,1421,1075,0.4307
+balanced,mid-utterance,140,0.0637,0.7515,783,998,0.5604
+balanced,mid-utterance,160,0.0371,0.7125,456,912,0.6667
+balanced,mid-utterance,180,0.0227,0.6738,279,824,0.7471
+balanced,mid-utterance,200,0.0140,0.6133,172,701,0.8030
+balanced,mid-utterance,220,0.0083,0.5689,102,619,0.8585
+balanced,mid-utterance,240,0.0057,0.5305,70,556,0.8882
+balanced,mid-utterance,260,0.0040,0.4862,49,494,0.9098
+balanced,mid-utterance,280,0.0033,0.4485,40,444,0.9174
+balanced,mid-utterance,300,0.0029,0.4081,35,395,0.9186
+balanced,mid-utterance,320,0.0025,0.3857,31,368,0.9223
+balanced,mid-utterance,340,0.0021,0.3570,26,337,0.9284
+balanced,mid-utterance,360,0.0021,0.3383,26,317,0.9242
+balanced,mid-utterance,380,0.0019,0.3258,23,304,0.9297
+balanced,mid-utterance,400,0.0017,0.3172,21,295,0.9335
+balanced,mid-utterance,420,0.0015,0.3100,19,288,0.9381
+balanced,mid-utterance,440,0.0013,0.3005,16,278,0.9456
+balanced,mid-utterance,460,0.0011,0.2933,13,271,0.9542
+balanced,mid-utterance,480,0.0007,0.2874,9,265,0.9672
+balanced,mid-utterance,500,0.0006,0.2852,7,263,0.9741
+balanced,mid-utterance,520,0.0004,0.2834,5,261,0.9812
+balanced,mid-utterance,540,0.0003,0.2767,4,254,0.9845
+balanced,mid-utterance,560,0.0002,0.2694,2,247,0.9920
+balanced,mid-utterance,580,0.0001,0.2659,1,243,0.9959
+balanced,mid-utterance,600,0.0001,0.2640,1,241,0.9959
+balanced,any non-leading,0,1.0000,1.0000,12301,3893,0.2404
+balanced,any non-leading,20,0.8881,0.9985,10925,3887,0.2624
+balanced,any non-leading,40,0.7081,0.9879,8710,3827,0.3053
+balanced,any non-leading,60,0.4983,0.9637,6129,3666,0.3743
+balanced,any non-leading,80,0.3152,0.9290,3876,3430,0.4695
+balanced,any non-leading,100,0.1976,0.8983,2430,3215,0.5695
+balanced,any non-leading,120,0.1156,0.8695,1421,3031,0.6808
+balanced,any non-leading,140,0.0637,0.8465,783,2845,0.7842
+balanced,any non-leading,160,0.0371,0.8207,456,2632,0.8523
+balanced,any non-leading,180,0.0227,0.7860,279,2318,0.8926
+balanced,any non-leading,200,0.0140,0.7377,172,1932,0.9183
+balanced,any non-leading,220,0.0083,0.6946,102,1665,0.9423
+balanced,any non-leading,240,0.0057,0.6488,70,1419,0.9530
+balanced,any non-leading,260,0.0040,0.5949,49,1188,0.9604
+balanced,any non-leading,280,0.0033,0.5467,40,1019,0.9622
+balanced,any non-leading,300,0.0029,0.5022,35,893,0.9623
+balanced,any non-leading,320,0.0025,0.4712,31,809,0.9631
+balanced,any non-leading,340,0.0021,0.4385,26,735,0.9658
+balanced,any non-leading,360,0.0021,0.4093,26,668,0.9625
+balanced,any non-leading,380,0.0019,0.3847,23,612,0.9638
+balanced,any non-leading,400,0.0017,0.3641,21,568,0.9643
+balanced,any non-leading,420,0.0015,0.3466,19,532,0.9655
+balanced,any non-leading,440,0.0013,0.3302,16,499,0.9689
+balanced,any non-leading,460,0.0011,0.3186,13,477,0.9735
+balanced,any non-leading,480,0.0007,0.3082,9,458,0.9807
+balanced,any non-leading,500,0.0006,0.3038,7,450,0.9847
+balanced,any non-leading,520,0.0004,0.2990,5,441,0.9888
+balanced,any non-leading,540,0.0003,0.2939,4,432,0.9908
+balanced,any non-leading,560,0.0002,0.2874,2,421,0.9953
+balanced,any non-leading,580,0.0001,0.2831,1,413,0.9976
+balanced,any non-leading,600,0.0001,0.2789,1,405,0.9975
+budget,mid-utterance,0,1.0000,1.0000,1453,126,0.0798
+budget,mid-utterance,20,0.3730,0.8880,542,111,0.1700
+budget,mid-utterance,40,0.1218,0.7339,177,91,0.3396
+budget,mid-utterance,60,0.0420,0.6532,61,81,0.5704
+budget,mid-utterance,80,0.0193,0.5000,28,62,0.6889
+budget,mid-utterance,100,0.0124,0.3952,18,49,0.7313
+budget,mid-utterance,120,0.0096,0.3629,14,45,0.7627
+budget,mid-utterance,140,0.0076,0.3145,11,39,0.7800
+budget,mid-utterance,160,0.0041,0.2276,6,28,0.8235
+budget,mid-utterance,180,0.0034,0.1667,5,20,0.8000
+budget,mid-utterance,200,0.0021,0.1271,3,15,0.8333
+budget,mid-utterance,220,0.0007,0.0870,1,10,0.9091
+budget,mid-utterance,240,0.0007,0.0442,1,5,0.8333
+budget,mid-utterance,260,0.0007,0.0354,1,4,0.8000
+budget,mid-utterance,280,0.0000,0.0354,0,4,1.0000
+budget,mid-utterance,300,0.0000,0.0265,0,3,1.0000
+budget,mid-utterance,320,0.0000,0.0088,0,1,1.0000
+budget,mid-utterance,340,0.0000,0.0088,0,1,1.0000
+budget,mid-utterance,360,0.0000,0.0000,0,0,
+budget,mid-utterance,380,0.0000,0.0000,0,0,
+budget,mid-utterance,400,0.0000,0.0000,0,0,
+budget,mid-utterance,420,0.0000,0.0000,0,0,
+budget,mid-utterance,440,0.0000,0.0000,0,0,
+budget,mid-utterance,460,0.0000,0.0000,0,0,
+budget,mid-utterance,480,0.0000,0.0000,0,0,
+budget,mid-utterance,500,0.0000,0.0000,0,0,
+budget,mid-utterance,520,0.0000,0.0000,0,0,
+budget,mid-utterance,540,0.0000,0.0000,0,0,
+budget,mid-utterance,560,0.0000,0.0000,0,0,
+budget,mid-utterance,580,0.0000,0.0000,0,0,
+budget,mid-utterance,600,0.0000,0.0000,0,0,
+budget,any non-leading,0,1.0000,1.0000,1453,850,0.3691
+budget,any non-leading,20,0.3730,0.9494,542,806,0.5979
+budget,any non-leading,40,0.1218,0.8626,177,546,0.7552
+budget,any non-leading,60,0.0420,0.8328,61,503,0.8918
+budget,any non-leading,80,0.0193,0.7909,28,469,0.9437
+budget,any non-leading,100,0.0124,0.7650,18,446,0.9612
+budget,any non-leading,120,0.0096,0.7442,14,416,0.9674
+budget,any non-leading,140,0.0076,0.7137,11,379,0.9718
+budget,any non-leading,160,0.0041,0.5726,6,217,0.9731
+budget,any non-leading,180,0.0034,0.3115,5,76,0.9383
+budget,any non-leading,200,0.0021,0.1535,3,31,0.9118
+budget,any non-leading,220,0.0007,0.0699,1,13,0.9286
+budget,any non-leading,240,0.0007,0.0276,1,5,0.8333
+budget,any non-leading,260,0.0007,0.0221,1,4,0.8000
+budget,any non-leading,280,0.0000,0.0221,0,4,1.0000
+budget,any non-leading,300,0.0000,0.0166,0,3,1.0000
+budget,any non-leading,320,0.0000,0.0055,0,1,1.0000
+budget,any non-leading,340,0.0000,0.0055,0,1,1.0000
+budget,any non-leading,360,0.0000,0.0000,0,0,
+budget,any non-leading,380,0.0000,0.0000,0,0,
+budget,any non-leading,400,0.0000,0.0000,0,0,
+budget,any non-leading,420,0.0000,0.0000,0,0,
+budget,any non-leading,440,0.0000,0.0000,0,0,
+budget,any non-leading,460,0.0000,0.0000,0,0,
+budget,any non-leading,480,0.0000,0.0000,0,0,
+budget,any non-leading,500,0.0000,0.0000,0,0,
+budget,any non-leading,520,0.0000,0.0000,0,0,
+budget,any non-leading,540,0.0000,0.0000,0,0,
+budget,any non-leading,560,0.0000,0.0000,0,0,
+budget,any non-leading,580,0.0000,0.0000,0,0,
+budget,any non-leading,600,0.0000,0.0000,0,0,

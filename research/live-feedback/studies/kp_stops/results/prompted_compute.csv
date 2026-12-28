@@ -1,0 +1,22 @@
+model,look_ms,median_ms,p95_ms
+centroid,5,0.371,0.405
+LR mel,5,0.376,0.387
+MLP mel,5,0.331,0.343
+centroid,10,0.359,0.367
+LR mel,10,0.38,0.393
+MLP mel,10,0.339,0.349
+centroid,20,0.371,0.385
+LR mel,20,0.375,0.385
+MLP mel,20,0.348,0.383
+centroid,30,0.37,0.404
+LR mel,30,0.379,0.39
+MLP mel,30,0.337,0.346
+centroid,40,0.369,0.386
+LR mel,40,0.378,0.388
+MLP mel,40,0.342,0.352
+centroid,60,0.37,0.379
+LR mel,60,0.387,0.399
+MLP mel,60,0.357,0.38
+centroid,80,0.383,0.432
+LR mel,80,0.391,0.406
+MLP mel,80,0.347,0.355

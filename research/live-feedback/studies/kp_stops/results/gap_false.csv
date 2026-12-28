@@ -1,0 +1,27 @@
+op,sound,false_gaps,minutes,per_min,per_min_median_spk,per_min_worst_spk,main_cmu
+balanced,vowel,2223,57.3533,38.7597,40.4009,48.1259,
+balanced,nasal,1104,14.8850,74.1684,78.0649,112.5674,
+balanced,approximant,986,16.6195,59.3278,60.6937,102.3620,
+balanced,fricative,9288,32.8757,282.5191,285.1201,338.8034,
+balanced,all four,13601,121.7335,111.7276,109.5675,132.5090,
+balanced,phone s,2687,9.9532,269.9646,,,s
+balanced,phone f,1618,3.9614,408.4385,,,f
+balanced,phone z,1233,4.8568,253.8732,,,z
+balanced,phone sh,1217,5.2761,230.6627,,,sh
+balanced,phone dh,813,3.0196,269.2389,,,dh
+balanced,phone v,710,1.8283,388.3354,,,v
+balanced,phone n,670,8.8617,75.6060,,,n
+balanced,phone hh,512,2.6875,190.5091,,,hh
+budget,vowel,183,57.3533,3.1907,0.5200,11.0669,
+budget,nasal,62,14.8850,4.1653,0.0000,23.1756,
+budget,approximant,45,16.6195,2.7077,0.4230,13.6384,
+budget,fricative,201,32.8757,6.1139,0.0000,14.8748,
+budget,all four,491,121.7335,4.0334,0.3031,13.6479,
+budget,phone dh,104,3.0196,34.4414,,,dh
+budget,phone ae,85,5.8827,14.4492,,,ae
+budget,phone th,38,1.0552,36.0124,,,th
+budget,phone n,37,8.8617,4.1753,,,n
+budget,phone z,25,4.8568,5.1475,,,z
+budget,phone l,23,6.3445,3.6252,,,l
+budget,phone er,22,4.9682,4.4282,,,er
+budget,phone w,18,3.8713,4.6496,,,w

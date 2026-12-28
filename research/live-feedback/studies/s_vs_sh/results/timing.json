@@ -1,0 +1,73 @@
+{
+ "hardware": {
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu": "Apple M4",
+  "ram_gb": 16.0,
+  "python": "3.12.15",
+  "torch": "2.16.0",
+  "mps": true
+ },
+ "clips": 40,
+ "acoustic_per_chunk_50ms": {
+  "n": 2783,
+  "median_ms": 0.124,
+  "p95_ms": 0.135,
+  "max_ms": 0.797
+ },
+ "acoustic_per_chunk_10ms": {
+  "n": 13849,
+  "median_ms": 0.101,
+  "p95_ms": 0.11,
+  "max_ms": 0.581
+ },
+ "generalist_mps_per_hop": {
+  "n": 88789,
+  "median_ms": 62.048,
+  "p95_ms": 80.501,
+  "max_ms": 433.069,
+  "engine": "torch-mps",
+  "note": "2 s window (shorter at stream start), measured during the full live replay"
+ },
+ "generalist_live_frame_delay_ms": {
+  "median": 123.6,
+  "p95": 383.1,
+  "includes": "50 ms chunking + waiting for the next 100 ms hop + inference; frames from the first 500 ms of a stream wait longer (the first decode happens at 500 ms)"
+ },
+ "generalist_gpu_per_hop_clean": {
+  "n": 351,
+  "median_ms": 51.907,
+  "p95_ms": 52.588,
+  "max_ms": 53.108,
+  "engine": "torch-mps"
+ },
+ "generalist_cpu_per_hop": {
+  "n": 103,
+  "median_ms": 110.09,
+  "p95_ms": 112.089,
+  "max_ms": 131.988,
+  "keeps_up_with_100ms_hop": false
+ },
+ "delay_budget_ms": {
+  "acoustic_50ms_chunks": {
+   "window_centre_lag": 12.5,
+   "chunk_wait_mean": 25.0,
+   "chunk_wait_max": 50.0,
+   "processing": 0.124,
+   "total_mean": 37.6,
+   "total_max": 62.6
+  },
+  "acoustic_10ms_chunks": {
+   "total_mean": 17.6,
+   "total_max": 23.1
+  },
+  "ema_smoothing_alpha_0.3": {
+   "extra_mean": 23.3
+  },
+  "generalist_live": {
+   "measured_median": 123.6,
+   "measured_p95": 383.1
+  },
+  "not_included": "browser capture (~3-10 ms), WebSocket transport, screen paint (~8-16 ms)"
+ }
+}

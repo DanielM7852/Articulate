@@ -1,0 +1,5 @@
+label,n,detector_found,causal_found,both,within_5ms,causal_more_than_10ms_early,causal_more_than_10ms_late,median_difference_ms,detected_after_release_median_ms,release_after_start_median_ms_detector,release_after_start_median_ms_causal
+kpt,11078,0.7728,0.7728,8561,0.9081,0.0838,0.0000,0.0000,11.5000,54.5000,52.4375
+k,2793,0.9187,0.9187,2566,0.8492,0.1348,0.0000,0.0000,10.5000,62.5000,58.5000
+p,1925,0.5803,0.5803,1117,0.9400,0.0564,0.0000,0.0000,12.5000,73.4375,71.5000
+t,6360,0.7670,0.7670,4878,0.9317,0.0631,0.0000,0.0000,11.5000,45.3437,43.5000

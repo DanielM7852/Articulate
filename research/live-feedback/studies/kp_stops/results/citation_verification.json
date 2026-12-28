@@ -1,0 +1,391 @@
+{
+ "10.1016/j.specom.2004.06.004": {
+  "ok": true,
+  "title": "Detection of auditory (cross-spectral) and auditory–visual (cross-modal) synchrony",
+  "authors": [
+   "Grant",
+   "Wassenhove",
+   "Poeppel"
+  ],
+  "year": 2004,
+  "container": "Speech Communication",
+  "volume": "44",
+  "issue": "1-4",
+  "page": "43-53"
+ },
+ "10.1016/j.neuropsychologia.2006.01.001": {
+  "ok": true,
+  "title": "Temporal window of integration in auditory-visual speech perception",
+  "authors": [
+   "van Wassenhove",
+   "Grant",
+   "Poeppel"
+  ],
+  "year": 2007,
+  "container": "Neuropsychologia",
+  "volume": "45",
+  "issue": "3",
+  "page": "598-607"
+ },
+ "10.1121/1.392336": {
+  "ok": true,
+  "title": "Intermodal timing relations and audio-visual speech recognition by normal-hearing adults",
+  "authors": [
+   "McGrath",
+   "Summerfield"
+  ],
+  "year": 1985,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "77",
+  "issue": "2",
+  "page": "678-685"
+ },
+ "10.1097/AUD.0b013e31820fca23": {
+  "ok": true,
+  "title": "Audiovisual Asynchrony Detection and Speech Intelligibility in Noise With Moderate to Severe Sensorineural Hearing Impairment",
+  "authors": [
+   "Başkent",
+   "Bazo"
+  ],
+  "year": 2011,
+  "container": "Ear &amp; Hearing",
+  "volume": "32",
+  "issue": "5",
+  "page": "582-592"
+ },
+ "10.1121/1.4906266": {
+  "ok": true,
+  "title": "The effects of delayed auditory and visual feedback on speech production",
+  "authors": [
+   "Chesters",
+   "Baghai-Ravary",
+   "Möttönen"
+  ],
+  "year": 2015,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "137",
+  "issue": "2",
+  "page": "873-883"
+ },
+ "10.3109/13682822.2010.490574": {
+  "ok": true,
+  "title": "Stuttering inhibition via visual feedback at normal and fast speech rates",
+  "authors": [
+   "Hudock",
+   "Dayalu",
+   "Saltuklaroglu",
+   "Stuart",
+   "Zhang",
+   "Kalinowski"
+  ],
+  "year": 2010,
+  "container": "International Journal of Language &amp; Communication Disorders",
+  "volume": null,
+  "issue": null,
+  "page": "100824014249025"
+ },
+ "10.1016/j.neulet.2015.02.012": {
+  "ok": true,
+  "title": "Feedback delays eliminate auditory-motor learning in speech production",
+  "authors": [
+   "Max",
+   "Maffett"
+  ],
+  "year": 2015,
+  "container": "Neuroscience Letters",
+  "volume": "591",
+  "issue": null,
+  "page": "25-29"
+ },
+ "10.1121/1.4981139": {
+  "ok": true,
+  "title": "Modulation of auditory-motor learning in response to formant perturbation as a function of delayed auditory feedback",
+  "authors": [
+   "Mitsuya",
+   "Munhall",
+   "Purcell"
+  ],
+  "year": 2017,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "141",
+  "issue": "4",
+  "page": "2758-2767"
+ },
+ "10.1523/JNEUROSCI.15-11-07644.1995": {
+  "ok": true,
+  "title": "Effects of delayed visual information on the rate and amount of prism adaptation in the human",
+  "authors": [
+   "Kitazawa",
+   "Kohno",
+   "Uka"
+  ],
+  "year": 1995,
+  "container": "The Journal of Neuroscience",
+  "volume": "15",
+  "issue": "11",
+  "page": "7644-7652"
+ },
+ "10.1038/s41598-025-98652-2": {
+  "ok": true,
+  "title": "Tiny visual latencies can profoundly impair implicit sensorimotor learning",
+  "authors": [
+   "Hadjiosif",
+   "Dajaj",
+   "Ranjan",
+   "Smith"
+  ],
+  "year": 2025,
+  "container": "Scientific Reports",
+  "volume": "15",
+  "issue": "1",
+  "page": null
+ },
+ "10.1152/jn.00066.2015": {
+  "ok": true,
+  "title": "Delayed feedback during sensorimotor learning selectively disrupts adaptation but not strategy use",
+  "authors": [
+   "Brudner",
+   "Kethidi",
+   "Graeupner",
+   "Ivry",
+   "Taylor"
+  ],
+  "year": 2016,
+  "container": "Journal of Neurophysiology",
+  "volume": "115",
+  "issue": "3",
+  "page": "1499-1511"
+ },
+ "10.1016/j.nlm.2017.02.015": {
+  "ok": true,
+  "title": "Feedback delay attenuates implicit but facilitates explicit adjustments to a visuomotor rotation",
+  "authors": [
+   "Schween",
+   "Hegele"
+  ],
+  "year": 2017,
+  "container": "Neurobiology of Learning and Memory",
+  "volume": "140",
+  "issue": null,
+  "page": "124-133"
+ },
+ "10.1037/0278-7393.16.4.706": {
+  "ok": true,
+  "title": "Information feedback for skill acquisition: Instantaneous knowledge of results degrades learning.",
+  "authors": [
+   "Swinnen",
+   "Schmidt",
+   "Nicholson",
+   "Shapiro"
+  ],
+  "year": 1990,
+  "container": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+  "volume": "16",
+  "issue": "4",
+  "page": "706-716"
+ },
+ "10.1044/1092-4388(2008/06-0042)": {
+  "ok": true,
+  "title": "Effects of Feedback Frequency and Timing on Acquisition, Retention, and Transfer of Speech Skills in Acquired Apraxia of Speech",
+  "authors": [
+   "Austermann Hula",
+   "Robin",
+   "Maas",
+   "Ballard",
+   "Schmidt"
+  ],
+  "year": 2008,
+  "container": "Journal of Speech, Language, and Hearing Research",
+  "volume": "51",
+  "issue": "5",
+  "page": "1088-1113"
+ },
+ "10.1121/1.388813": {
+  "ok": true,
+  "title": "Time-varying features as correlates of place of articulation in stop consonants",
+  "authors": [
+   "Kewley-Port"
+  ],
+  "year": 1983,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "73",
+  "issue": "1",
+  "page": "322-335"
+ },
+ "10.1121/1.389402": {
+  "ok": true,
+  "title": "Perception of static and dynamic acoustic cues to place of articulation in initial stop consonants",
+  "authors": [
+   "Kewley-Port",
+   "Pisoni",
+   "Studdert-Kennedy"
+  ],
+  "year": 1983,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "73",
+  "issue": "5",
+  "page": "1779-1793"
+ },
+ "10.1044/jshr.2201.103": {
+  "ok": true,
+  "title": "The Perception of Temporally Segmented Vowels and Consonant-Vowel Syllables",
+  "authors": [
+   "Tekieli",
+   "Cullinan"
+  ],
+  "year": 1979,
+  "container": "Journal of Speech, Language, and Hearing Research",
+  "volume": "22",
+  "issue": "1",
+  "page": "103-121"
+ },
+ "10.1121/1.1912976": {
+  "ok": true,
+  "title": "Identification of Stops and Vowels for the Burst Portion of /p, t, k/ Isolated from Conversational Speech",
+  "authors": [
+   "Winitz",
+   "Scheib",
+   "Reeds"
+  ],
+  "year": 1972,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "51",
+  "issue": "4B",
+  "page": "1309-1317"
+ },
+ "10.1121/1.417241": {
+  "ok": true,
+  "title": "Evaluation of various sets of acoustic cues for the perception of prevocalic stop consonants. I. Perception experiment",
+  "authors": [
+   "Smits",
+   "ten Bosch",
+   "Collier"
+  ],
+  "year": 1996,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "100",
+  "issue": "6",
+  "page": "3852-3864"
+ },
+ "10.1121/1.396977": {
+  "ok": true,
+  "title": "Statistical analysis of word-initial voiceless obstruents: Preliminary data",
+  "authors": [
+   "Forrest",
+   "Weismer",
+   "Milenkovic",
+   "Dougall"
+  ],
+  "year": 1988,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "84",
+  "issue": "1",
+  "page": "115-123"
+ },
+ "10.1121/1.1894648": {
+  "ok": true,
+  "title": "Method for the location of burst-onset spectra in the auditory-perceptual space: A study of place of articulation in voiceless stop consonants",
+  "authors": [
+   "Jongman",
+   "Miller"
+  ],
+  "year": 1991,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "89",
+  "issue": "2",
+  "page": "867-873"
+ },
+ "10.1121/1.400735": {
+  "ok": true,
+  "title": "Dynamic spectral shape features as acoustic correlates for initial stop consonants",
+  "authors": [
+   "Nossair",
+   "Zahorian"
+  ],
+  "year": 1991,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "89",
+  "issue": "6",
+  "page": "2978-2991"
+ },
+ "10.1109/89.966086": {
+  "ok": true,
+  "title": "Acoustic-phonetic features for the automatic classification of stop consonants",
+  "authors": [
+   "Ali",
+   "Van der Spiegel",
+   "Mueller"
+  ],
+  "year": 2001,
+  "container": "IEEE Transactions on Speech and Audio Processing",
+  "volume": "9",
+  "issue": "8",
+  "page": "833-841"
+ },
+ "10.21437/Interspeech.2005-131": {
+  "ok": true,
+  "title": "Factors in classification of stop consonant place of articulation",
+  "authors": [
+   "Suchato",
+   "Punyabukkana"
+  ],
+  "year": 2005,
+  "container": "Interspeech 2005",
+  "volume": null,
+  "issue": null,
+  "page": "2969-2972"
+ },
+ "10.1515/jisys-2013-0041": {
+  "ok": true,
+  "title": "Knowledge-Based Features for Place Classification of Unvoiced Stops",
+  "authors": [
+   "Karjigi",
+   "Rao"
+  ],
+  "year": 2013,
+  "container": "jisys",
+  "volume": "22",
+  "issue": "3",
+  "page": "215-228"
+ },
+ "10.1121/1.5049702": {
+  "ok": true,
+  "title": "Quantifying robustness of the /t/-/k/ contrast using a single, static spectral feature",
+  "authors": [
+   "Johnson",
+   "Reidy",
+   "Edwards"
+  ],
+  "year": 2018,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "144",
+  "issue": "2",
+  "page": "EL105-EL111"
+ },
+ "10.1121/1.4836055": {
+  "ok": true,
+  "title": "Detection of the closure-burst transitions of stops and affricates in continuous speech using the plosion index",
+  "authors": [
+   "Ananthapadmanabha",
+   "Prathosh",
+   "Ramakrishnan"
+  ],
+  "year": 2014,
+  "container": "The Journal of the Acoustical Society of America",
+  "volume": "135",
+  "issue": "1",
+  "page": "460-471"
+ },
+ "10.21437/ICSLP.1996-40": {
+  "ok": true,
+  "title": "Clinical applications of computer-based speech training for children with hearing impairment",
+  "authors": [
+   "Öster"
+  ],
+  "year": 1996,
+  "container": "4th International Conference on Spoken Language Processing (ICSLP 1996)",
+  "volume": null,
+  "issue": null,
+  "page": "157-160"
+ }
+}

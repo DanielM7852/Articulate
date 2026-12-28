@@ -1,0 +1,50 @@
+spk,learner,"band, no sizing","band, vowel-sized",contrast,contrast + sized band,self-cal
+awb,typical,True,True,False,True,False
+awb,same sound,True,True,True,True,True
+awb,swapped,True,True,True,True,False
+awb,half contrast,True,True,True,True,False
+awb,both half-gap low,True,True,False,True,False
+awb,both one gap low,True,True,False,True,False
+awb,"typical, dull mic",True,True,False,True,False
+bdl,typical,False,False,False,False,False
+bdl,same sound,False,False,True,True,True
+bdl,swapped,False,True,True,True,False
+bdl,half contrast,False,False,True,True,False
+bdl,both half-gap low,False,False,False,False,False
+bdl,both one gap low,False,False,False,False,False
+bdl,"typical, dull mic",False,False,False,False,False
+clb,typical,False,False,False,False,False
+clb,same sound,False,True,True,True,True
+clb,swapped,True,True,True,True,False
+clb,half contrast,False,False,True,True,False
+clb,both half-gap low,False,False,False,False,False
+clb,both one gap low,False,True,False,True,False
+clb,"typical, dull mic",False,False,False,False,False
+jmk,typical,False,False,False,False,False
+jmk,same sound,True,True,True,True,True
+jmk,swapped,True,True,True,True,False
+jmk,half contrast,False,False,False,False,False
+jmk,both half-gap low,False,False,False,False,False
+jmk,both one gap low,True,True,False,True,False
+jmk,"typical, dull mic",False,False,False,False,False
+ksp,typical,False,False,True,True,False
+ksp,same sound,False,False,True,True,True
+ksp,swapped,False,True,True,True,False
+ksp,half contrast,False,False,True,True,False
+ksp,both half-gap low,False,False,True,True,False
+ksp,both one gap low,False,False,True,True,False
+ksp,"typical, dull mic",False,False,False,False,False
+rms,typical,False,False,False,False,False
+rms,same sound,False,True,True,True,True
+rms,swapped,False,True,True,True,False
+rms,half contrast,False,False,True,True,False
+rms,both half-gap low,False,False,False,False,False
+rms,both one gap low,False,True,False,True,False
+rms,"typical, dull mic",False,True,False,True,False
+slt,typical,False,False,False,False,False
+slt,same sound,False,True,True,True,True
+slt,swapped,True,True,True,True,False
+slt,half contrast,False,False,True,True,False
+slt,both half-gap low,False,False,False,False,False
+slt,both one gap low,False,True,False,True,False
+slt,"typical, dull mic",False,False,False,False,False

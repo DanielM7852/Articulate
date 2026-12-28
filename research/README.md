@@ -6,6 +6,7 @@ Offline experiments on whether a compact, learned speech path can guide pronunci
 - [trajectory/](trajectory/README.md) holds the code, tests and reproduction commands.
 - [Articulate_Progress/](Articulate_Progress/) holds the reports, aggregate tables, slides and the scripts that build them.
 - [Roadmap](Articulate_Roadmap.md), [datasets](Articulate_Datasets.md) and [experiment plan](Articulate_Experiment_Plan.md) record the original planning.
+- [live-feedback/](live-feedback/README.md) is a separate set of studies on what can be shown while someone speaks. [How the two fit](live-feedback/BRIDGE.md).
 
 ## Not included
 

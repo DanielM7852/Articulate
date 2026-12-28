@@ -1,0 +1,289 @@
+{
+ "baseline": {
+  "awb": {
+   "s_hz": 3894.0425,
+   "sh_hz": 2715.1392,
+   "gap_octaves": 0.5202
+  },
+  "bdl": {
+   "s_hz": 5307.0888,
+   "sh_hz": 4141.8935,
+   "gap_octaves": 0.3576
+  },
+  "clb": {
+   "s_hz": 6280.3204,
+   "sh_hz": 4347.4344,
+   "gap_octaves": 0.5307
+  },
+  "jmk": {
+   "s_hz": 5182.2004,
+   "sh_hz": 3478.9457,
+   "gap_octaves": 0.5749
+  },
+  "ksp": {
+   "s_hz": 4989.0027,
+   "sh_hz": 4140.6632,
+   "gap_octaves": 0.2689
+  },
+  "rms": {
+   "s_hz": 4649.9456,
+   "sh_hz": 3768.8408,
+   "gap_octaves": 0.3031
+  },
+  "slt": {
+   "s_hz": 6307.6365,
+   "sh_hz": 4374.5656,
+   "gap_octaves": 0.528
+  }
+ },
+ "A": [
+  {
+   "curve": "6 kHz band limit",
+   "correction": "f/th equalizer",
+   "n_fth": 5,
+   "s_shift_median": -0.341,
+   "abs_s_shift_p90": 0.532,
+   "contrast_ratio_median": 0.917,
+   "contrast_ratio_min": -0.013,
+   "contrast_ratio_max": 1.648
+  },
+  {
+   "curve": "6 kHz band limit",
+   "correction": "f/th equalizer",
+   "n_fth": 10,
+   "s_shift_median": -0.332,
+   "abs_s_shift_p90": 0.512,
+   "contrast_ratio_median": 0.946,
+   "contrast_ratio_min": 0.038,
+   "contrast_ratio_max": 1.509
+  },
+  {
+   "curve": "6 kHz band limit",
+   "correction": "f/th equalizer",
+   "n_fth": 20,
+   "s_shift_median": -0.346,
+   "abs_s_shift_p90": 0.549,
+   "contrast_ratio_median": 0.916,
+   "contrast_ratio_min": 0.216,
+   "contrast_ratio_max": 1.573
+  },
+  {
+   "curve": "6 kHz band limit",
+   "correction": "none",
+   "n_fth": 0,
+   "s_shift_median": -0.463,
+   "abs_s_shift_p90": 0.619,
+   "contrast_ratio_median": 0.916,
+   "contrast_ratio_min": 0.67,
+   "contrast_ratio_max": 1.283
+  },
+  {
+   "curve": "shelf -12 dB",
+   "correction": "f/th equalizer",
+   "n_fth": 5,
+   "s_shift_median": -0.034,
+   "abs_s_shift_p90": 0.261,
+   "contrast_ratio_median": 1.06,
+   "contrast_ratio_min": 0.522,
+   "contrast_ratio_max": 1.862
+  },
+  {
+   "curve": "shelf -12 dB",
+   "correction": "f/th equalizer",
+   "n_fth": 10,
+   "s_shift_median": -0.022,
+   "abs_s_shift_p90": 0.211,
+   "contrast_ratio_median": 1.041,
+   "contrast_ratio_min": 0.296,
+   "contrast_ratio_max": 1.602
+  },
+  {
+   "curve": "shelf -12 dB",
+   "correction": "f/th equalizer",
+   "n_fth": 20,
+   "s_shift_median": -0.018,
+   "abs_s_shift_p90": 0.119,
+   "contrast_ratio_median": 1.053,
+   "contrast_ratio_min": 0.311,
+   "contrast_ratio_max": 1.79
+  },
+  {
+   "curve": "shelf -12 dB",
+   "correction": "none",
+   "n_fth": 0,
+   "s_shift_median": -0.322,
+   "abs_s_shift_p90": 1.0,
+   "contrast_ratio_median": 1.412,
+   "contrast_ratio_min": 0.818,
+   "contrast_ratio_max": 1.563
+  },
+  {
+   "curve": "shelf -6 dB",
+   "correction": "f/th equalizer",
+   "n_fth": 5,
+   "s_shift_median": 0.004,
+   "abs_s_shift_p90": 0.202,
+   "contrast_ratio_median": 0.976,
+   "contrast_ratio_min": 0.259,
+   "contrast_ratio_max": 1.656
+  },
+  {
+   "curve": "shelf -6 dB",
+   "correction": "f/th equalizer",
+   "n_fth": 10,
+   "s_shift_median": -0.002,
+   "abs_s_shift_p90": 0.204,
+   "contrast_ratio_median": 1.0,
+   "contrast_ratio_min": 0.119,
+   "contrast_ratio_max": 1.819
+  },
+  {
+   "curve": "shelf -6 dB",
+   "correction": "f/th equalizer",
+   "n_fth": 20,
+   "s_shift_median": -0.002,
+   "abs_s_shift_p90": 0.12,
+   "contrast_ratio_median": 1.002,
+   "contrast_ratio_min": 0.359,
+   "contrast_ratio_max": 1.811
+  },
+  {
+   "curve": "shelf -6 dB",
+   "correction": "none",
+   "n_fth": 0,
+   "s_shift_median": -0.178,
+   "abs_s_shift_p90": 0.455,
+   "contrast_ratio_median": 1.352,
+   "contrast_ratio_min": 0.905,
+   "contrast_ratio_max": 1.571
+  },
+  {
+   "curve": "tilt +6 dB/oct",
+   "correction": "f/th equalizer",
+   "n_fth": 5,
+   "s_shift_median": 0.154,
+   "abs_s_shift_p90": 0.407,
+   "contrast_ratio_median": 0.787,
+   "contrast_ratio_min": 0.054,
+   "contrast_ratio_max": 1.681
+  },
+  {
+   "curve": "tilt +6 dB/oct",
+   "correction": "f/th equalizer",
+   "n_fth": 10,
+   "s_shift_median": 0.157,
+   "abs_s_shift_p90": 0.417,
+   "contrast_ratio_median": 0.789,
+   "contrast_ratio_min": 0.04,
+   "contrast_ratio_max": 1.592
+  },
+  {
+   "curve": "tilt +6 dB/oct",
+   "correction": "f/th equalizer",
+   "n_fth": 20,
+   "s_shift_median": 0.159,
+   "abs_s_shift_p90": 0.41,
+   "contrast_ratio_median": 0.798,
+   "contrast_ratio_min": 0.247,
+   "contrast_ratio_max": 1.496
+  },
+  {
+   "curve": "tilt +6 dB/oct",
+   "correction": "none",
+   "n_fth": 0,
+   "s_shift_median": 0.278,
+   "abs_s_shift_p90": 0.518,
+   "contrast_ratio_median": 0.578,
+   "contrast_ratio_min": 0.249,
+   "contrast_ratio_max": 0.928
+  }
+ ],
+ "B_median": {
+  "5": {
+   "s_position_p95_gaps": 0.355,
+   "contrast_p95_gaps": 0.454
+  },
+  "10": {
+   "s_position_p95_gaps": 0.251,
+   "contrast_p95_gaps": 0.32
+  },
+  "20": {
+   "s_position_p95_gaps": 0.164,
+   "contrast_p95_gaps": 0.247
+  }
+ },
+ "C_mean_f1": {
+  "none": 0.75,
+  "voice group": 0.795,
+  "vowel formants": 0.833
+ },
+ "D_mean": {
+  "none": {
+   "share_with_verdict": 0.634,
+   "share_of_verdicts_wrong": 0.113
+  },
+  "voice group": {
+   "share_with_verdict": 0.751,
+   "share_of_verdicts_wrong": 0.108
+  },
+  "vowel formants": {
+   "share_with_verdict": 0.754,
+   "share_of_verdicts_wrong": 0.108
+  }
+ },
+ "E_max_abs": {
+  "F2 15% low": 0.214,
+  "squeezed 50%": 0.061
+ },
+ "F_flags_of_7": {
+  "typical": {
+   "band, no sizing": 1,
+   "band, vowel-sized": 1,
+   "contrast": 1,
+   "contrast + sized band": 2,
+   "self-cal": 0
+  },
+  "same sound": {
+   "band, no sizing": 2,
+   "band, vowel-sized": 5,
+   "contrast": 7,
+   "contrast + sized band": 7,
+   "self-cal": 7
+  },
+  "swapped": {
+   "band, no sizing": 4,
+   "band, vowel-sized": 7,
+   "contrast": 7,
+   "contrast + sized band": 7,
+   "self-cal": 0
+  },
+  "half contrast": {
+   "band, no sizing": 1,
+   "band, vowel-sized": 1,
+   "contrast": 6,
+   "contrast + sized band": 6,
+   "self-cal": 0
+  },
+  "both half-gap low": {
+   "band, no sizing": 1,
+   "band, vowel-sized": 1,
+   "contrast": 1,
+   "contrast + sized band": 2,
+   "self-cal": 0
+  },
+  "both one gap low": {
+   "band, no sizing": 2,
+   "band, vowel-sized": 5,
+   "contrast": 1,
+   "contrast + sized band": 6,
+   "self-cal": 0
+  },
+  "typical, dull mic": {
+   "band, no sizing": 1,
+   "band, vowel-sized": 2,
+   "contrast": 0,
+   "contrast + sized band": 2,
+   "self-cal": 0
+  }
+ }
+}

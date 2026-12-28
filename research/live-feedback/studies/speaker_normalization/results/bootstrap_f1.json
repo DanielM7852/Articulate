@@ -1,0 +1,425 @@
+{
+ "method": {
+  "per_speaker": "clip-cluster bootstrap within speaker (resample that speaker's clips with replacement), 2000 resamples, percentile 95% CI",
+  "pooled": "two-stage bootstrap: resample the 7 speakers with replacement, then clips within each chosen speaker; 2000 resamples; macro F1 over the pooled resampled segments",
+  "warning": "with 7 speakers the speaker-level interval is itself unreliable (it cannot reflect speakers unlike any of the 7); treat it as a lower bound on real uncertainty"
+ },
+ "per_speaker": {
+  "awb": {
+   "rule": {
+    "f1": 0.247,
+    "ci95": [
+     0.2306,
+     0.2628
+    ]
+   },
+   "rule_cal": {
+    "f1": 0.9657,
+    "ci95": [
+     0.954,
+     0.977
+    ]
+   },
+   "lr": {
+    "f1": 0.4462,
+    "ci95": [
+     0.4162,
+     0.4772
+    ]
+   },
+   "lr_bands": {
+    "f1": 0.7584,
+    "ci95": [
+     0.7283,
+     0.787
+    ]
+   },
+   "lr_cal": {
+    "f1": 0.8647,
+    "ci95": [
+     0.8414,
+     0.8876
+    ]
+   },
+   "rule_cal_minus_rule_ci95": [
+    0.6991,
+    0.7378
+   ],
+   "lr_cal_minus_lr_ci95": [
+    0.3851,
+    0.4527
+   ],
+   "n_clips": 409
+  },
+  "bdl": {
+   "rule": {
+    "f1": 0.8603,
+    "ci95": [
+     0.8356,
+     0.8841
+    ]
+   },
+   "rule_cal": {
+    "f1": 0.9109,
+    "ci95": [
+     0.8906,
+     0.9297
+    ]
+   },
+   "lr": {
+    "f1": 0.938,
+    "ci95": [
+     0.9224,
+     0.9534
+    ]
+   },
+   "lr_bands": {
+    "f1": 0.9723,
+    "ci95": [
+     0.9603,
+     0.9829
+    ]
+   },
+   "lr_cal": {
+    "f1": 0.9213,
+    "ci95": [
+     0.9025,
+     0.9388
+    ]
+   },
+   "rule_cal_minus_rule_ci95": [
+    0.0254,
+    0.0778
+   ],
+   "lr_cal_minus_lr_ci95": [
+    -0.0374,
+    0.0033
+   ],
+   "n_clips": 408
+  },
+  "clb": {
+   "rule": {
+    "f1": 0.8389,
+    "ci95": [
+     0.8109,
+     0.8664
+    ]
+   },
+   "rule_cal": {
+    "f1": 0.9877,
+    "ci95": [
+     0.9801,
+     0.9945
+    ]
+   },
+   "lr": {
+    "f1": 0.9228,
+    "ci95": [
+     0.903,
+     0.9411
+    ]
+   },
+   "lr_bands": {
+    "f1": 0.9599,
+    "ci95": [
+     0.9466,
+     0.9722
+    ]
+   },
+   "lr_cal": {
+    "f1": 0.9889,
+    "ci95": [
+     0.9816,
+     0.9952
+    ]
+   },
+   "rule_cal_minus_rule_ci95": [
+    0.1216,
+    0.1775
+   ],
+   "lr_cal_minus_lr_ci95": [
+    0.0472,
+    0.086
+   ],
+   "n_clips": 408
+  },
+  "jmk": {
+   "rule": {
+    "f1": 0.9104,
+    "ci95": [
+     0.8906,
+     0.9281
+    ]
+   },
+   "rule_cal": {
+    "f1": 0.9586,
+    "ci95": [
+     0.9455,
+     0.9711
+    ]
+   },
+   "lr": {
+    "f1": 0.9765,
+    "ci95": [
+     0.9657,
+     0.9861
+    ]
+   },
+   "lr_bands": {
+    "f1": 0.9826,
+    "ci95": [
+     0.9737,
+     0.9908
+    ]
+   },
+   "lr_cal": {
+    "f1": 0.9483,
+    "ci95": [
+     0.9333,
+     0.962
+    ]
+   },
+   "rule_cal_minus_rule_ci95": [
+    0.0333,
+    0.0648
+   ],
+   "lr_cal_minus_lr_ci95": [
+    -0.0413,
+    -0.0158
+   ],
+   "n_clips": 408
+  },
+  "ksp": {
+   "rule": {
+    "f1": 0.7808,
+    "ci95": [
+     0.7547,
+     0.8052
+    ]
+   },
+   "rule_cal": {
+    "f1": 0.8113,
+    "ci95": [
+     0.7856,
+     0.8355
+    ]
+   },
+   "lr": {
+    "f1": 0.8754,
+    "ci95": [
+     0.8522,
+     0.8965
+    ]
+   },
+   "lr_bands": {
+    "f1": 0.9167,
+    "ci95": [
+     0.8965,
+     0.9354
+    ]
+   },
+   "lr_cal": {
+    "f1": 0.8596,
+    "ci95": [
+     0.8359,
+     0.8822
+    ]
+   },
+   "rule_cal_minus_rule_ci95": [
+    0.0191,
+    0.0427
+   ],
+   "lr_cal_minus_lr_ci95": [
+    -0.0305,
+    0.0002
+   ],
+   "n_clips": 408
+  },
+  "rms": {
+   "rule": {
+    "f1": 0.7495,
+    "ci95": [
+     0.7207,
+     0.7778
+    ]
+   },
+   "rule_cal": {
+    "f1": 0.8673,
+    "ci95": [
+     0.8393,
+     0.8915
+    ]
+   },
+   "lr": {
+    "f1": 0.3466,
+    "ci95": [
+     0.3192,
+     0.3746
+    ]
+   },
+   "lr_bands": {
+    "f1": 0.4248,
+    "ci95": [
+     0.3934,
+     0.4559
+    ]
+   },
+   "lr_cal": {
+    "f1": 0.9058,
+    "ci95": [
+     0.883,
+     0.9263
+    ]
+   },
+   "rule_cal_minus_rule_ci95": [
+    0.0794,
+    0.1554
+   ],
+   "lr_cal_minus_lr_ci95": [
+    0.5215,
+    0.595
+   ],
+   "n_clips": 408
+  },
+  "slt": {
+   "rule": {
+    "f1": 0.9038,
+    "ci95": [
+     0.8831,
+     0.9233
+    ]
+   },
+   "rule_cal": {
+    "f1": 0.9745,
+    "ci95": [
+     0.964,
+     0.9838
+    ]
+   },
+   "lr": {
+    "f1": 0.5999,
+    "ci95": [
+     0.5609,
+     0.6357
+    ]
+   },
+   "lr_bands": {
+    "f1": 0.6581,
+    "ci95": [
+     0.6196,
+     0.6913
+    ]
+   },
+   "lr_cal": {
+    "f1": 0.9767,
+    "ci95": [
+     0.9665,
+     0.986
+    ]
+   },
+   "rule_cal_minus_rule_ci95": [
+    0.0488,
+    0.0934
+   ],
+   "lr_cal_minus_lr_ci95": [
+    0.3395,
+    0.4175
+   ],
+   "n_clips": 408
+  }
+ },
+ "pooled": {
+  "rule": {
+   "pooled_f1": 0.7658,
+   "ci95": [
+    0.6194,
+    0.8769
+   ],
+   "mean_of_speaker_f1": 0.7558
+  },
+  "rule_cal": {
+   "pooled_f1": 0.9252,
+   "ci95": [
+    0.8755,
+    0.9671
+   ],
+   "mean_of_speaker_f1": 0.9251
+  },
+  "lr": {
+   "pooled_f1": 0.7485,
+   "ci95": [
+    0.5981,
+    0.905
+   ],
+   "mean_of_speaker_f1": 0.7293
+  },
+  "lr_bands": {
+   "pooled_f1": 0.8182,
+   "ci95": [
+    0.679,
+    0.9384
+   ],
+   "mean_of_speaker_f1": 0.8104
+  },
+  "lr_cal": {
+   "pooled_f1": 0.9236,
+   "ci95": [
+    0.888,
+    0.9588
+   ],
+   "mean_of_speaker_f1": 0.9236
+  }
+ },
+ "paired_pooled": {
+  "rule_cal_minus_rule": {
+   "observed": 0.1594,
+   "ci95": [
+    0.0542,
+    0.3219
+   ],
+   "share_of_resamples_le_0": 0.0,
+   "speakers_where_first_better": "7/7",
+   "exact_sign_test_two_sided_p": 0.0156
+  },
+  "lr_cal_minus_lr": {
+   "observed": 0.1751,
+   "ci95": [
+    0.028,
+    0.3191
+   ],
+   "share_of_resamples_le_0": 0.009,
+   "speakers_where_first_better": "4/7",
+   "exact_sign_test_two_sided_p": 1.0
+  },
+  "lr_minus_rule": {
+   "observed": -0.0173,
+   "ci95": [
+    -0.1546,
+    0.0925
+   ],
+   "share_of_resamples_le_0": 0.5845,
+   "speakers_where_first_better": "5/7",
+   "exact_sign_test_two_sided_p": 0.4531
+  },
+  "lr_cal_minus_rule_cal": {
+   "observed": -0.0016,
+   "ci95": [
+    -0.038,
+    0.0276
+   ],
+   "share_of_resamples_le_0": 0.5035,
+   "speakers_where_first_better": "5/7",
+   "exact_sign_test_two_sided_p": 0.4531
+  },
+  "lr_bands_minus_lr": {
+   "observed": 0.0697,
+   "ci95": [
+    0.0255,
+    0.1447
+   ],
+   "share_of_resamples_le_0": 0.0,
+   "speakers_where_first_better": "7/7",
+   "exact_sign_test_two_sided_p": 0.0156
+  }
+ }
+}

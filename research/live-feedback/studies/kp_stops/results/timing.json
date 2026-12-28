@@ -1,0 +1,57 @@
+{
+  "machine": "macOS-26.6.2-arm64-arm-64bit",
+  "cpu_count": 10,
+  "threads": 1,
+  "clips": 40,
+  "target_ms_per_10ms_hop": 1.0,
+  "models": {
+    "lr": {
+      "n_params": 2884,
+      "macs_per_decision": 2400,
+      "chunk_10ms": {
+        "n_chunks": 13615,
+        "median_ms": 0.0564,
+        "p95_ms": 0.064,
+        "max_ms": 3.192,
+        "network_only_median_ms": 0.0082
+      },
+      "chunk_50ms": {
+        "n_chunks": 2711,
+        "median_ms": 0.2581,
+        "p95_ms": 0.3449,
+        "max_ms": 1.4441,
+        "network_only_median_ms": 0.0136
+      },
+      "meets_target": true
+    },
+    "mlp": {
+      "n_params": 32004,
+      "macs_per_decision": 31456,
+      "chunk_10ms": {
+        "n_chunks": 13615,
+        "median_ms": 0.0589,
+        "p95_ms": 0.0625,
+        "max_ms": 0.3281,
+        "network_only_median_ms": 0.0112
+      },
+      "chunk_50ms": {
+        "n_chunks": 2711,
+        "median_ms": 0.2578,
+        "p95_ms": 0.2684,
+        "max_ms": 0.5852,
+        "network_only_median_ms": 0.0142
+      },
+      "meets_target": true
+    }
+  },
+  "load_average_1_5_15_min_before": [
+    2.38,
+    3.75,
+    3.36
+  ],
+  "load_average_1_5_15_min_after": [
+    2.58,
+    3.77,
+    3.37
+  ]
+}

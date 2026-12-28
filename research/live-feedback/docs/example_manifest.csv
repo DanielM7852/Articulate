@@ -1,0 +1,12 @@
+speaker_id,clip_id,wav_path,start_s,end_s,label,prompt,take,source
+me,me_t1_sustained_s,../data/self/me_t1_sustained_s.wav,0.62,3.91,s,sustained_s,1,self
+me,me_t1_sustained_sh,../data/self/me_t1_sustained_sh.wav,0.55,3.88,sh,sustained_sh,1,self
+me,me_t1_glide_s_sh,../data/self/me_t1_glide_s_sh.wav,0.48,4.21,glide_s_sh,glide_s_sh,1,self
+me,me_t1_glide_sh_s,../data/self/me_t1_glide_sh_s.wav,0.51,4.30,glide_sh_s,glide_sh_s,1,self
+me,me_t1_word_sip,../data/self/me_t1_word_sip.wav,0.70,0.88,s,word_sip,1,self
+me,me_t1_word_sip,../data/self/me_t1_word_sip.wav,0.88,1.21,vowel,word_sip,1,self
+me,me_t1_word_ship,../data/self/me_t1_word_ship.wav,0.66,0.86,sh,word_ship,1,self
+me,me_t1_word_ship,../data/self/me_t1_word_ship.wav,0.86,1.19,vowel,word_ship,1,self
+me,me_t1_vowel_ah,../data/self/me_t1_vowel_ah.wav,0.40,2.95,vowel,vowel_ah,1,self
+me,me_t1_silence,../data/self/me_t1_silence.wav,0.20,2.80,silence,silence,1,self
+me,me_t1_noise,../data/self/me_t1_noise.wav,0.20,2.80,noise,noise,1,self
