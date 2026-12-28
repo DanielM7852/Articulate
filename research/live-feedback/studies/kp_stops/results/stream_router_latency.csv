@@ -1,0 +1,21 @@
+definition,label,n,median_ms,p90_ms,mean_ms,share_before_stop_ends,share_commit_after_clip,median_inference_ms
+"published (generalist_segments, lenient overlap)",kpt,8538,177.5611,243.1197,184.8665,,,62.0484
+"published (generalist_segments, lenient overlap)",k,2197,191.9200,245.6752,196.9366,,,62.0484
+"published (generalist_segments, lenient overlap)",p,1532,193.7176,247.2686,198.1987,,,62.0484
+"published (generalist_segments, lenient overlap)",t,4809,164.5626,234.1002,175.1050,,,62.0484
+"published timing, this study's matching (first decode: best case)",kpt,8465,178.0015,243.7544,185.3548,0.0072,,62.0484
+"published timing, this study's matching (first decode: best case), minus estimated release",kpt,6646,124.0590,172.0614,130.9576,,,62.0484
+"published timing, this study's matching (first decode: best case)",k,2191,192.1610,245.8611,197.2047,0.0046,,62.0484
+"published timing, this study's matching (first decode: best case), minus estimated release",k,2040,130.0493,176.1600,134.5465,,,62.0484
+"published timing, this study's matching (first decode: best case)",p,1529,193.7993,247.3855,198.4614,0.0046,,62.0484
+"published timing, this study's matching (first decode: best case), minus estimated release",p,905,119.3068,167.0042,123.7647,,,62.0484
+"published timing, this study's matching (first decode: best case)",t,4745,165.2966,237.0245,175.6597,0.0093,,62.0484
+"published timing, this study's matching (first decode: best case), minus estimated release",t,3701,122.2517,170.7487,130.7383,,,62.0484
+estimated commit (window end >= phone end + 300 ms) + median inference,kpt,10395,470.0484,522.0484,470.9791,0.0003,0.0507,62.0484
+"estimated commit (window end >= phone end + 300 ms) + median inference, minus estimated release",kpt,8156,416.5484,459.5484,416.5347,,0.0507,62.0484
+estimated commit (window end >= phone end + 300 ms) + median inference,k,2720,482.0484,531.2984,484.9388,0.0000,0.0500,62.0484
+"estimated commit (window end >= phone end + 300 ms) + median inference, minus estimated release",k,2531,422.0484,464.6109,421.5421,,0.0500,62.0484
+estimated commit (window end >= phone end + 300 ms) + median inference,p,1883,487.5484,537.0484,487.8546,0.0000,0.0425,62.0484
+"estimated commit (window end >= phone end + 300 ms) + median inference, minus estimated release",p,1103,413.5484,459.5484,413.8830,,0.0425,62.0484
+estimated commit (window end >= phone end + 300 ms) + median inference,t,5792,457.0484,506.2984,458.9371,0.0005,0.0537,62.0484
+"estimated commit (window end >= phone end + 300 ms) + median inference, minus estimated release",t,4522,414.5484,455.5484,414.3788,,0.0537,62.0484

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 398" role="img"><title>Grading error by number of training speakers, two alignment methods</title><rect width="1020" height="398" fill="white"/><g font-family="sans-serif" font-size="14" fill="#263953">
+<text x="30" y="29" text-anchor="start" font-size="19" font-weight="bold">Average error across six phone families · lower is better</text>
+<text x="70" y="79" text-anchor="start" font-weight="bold" font-size="16">Earlier alignments</text>
+<text x="60" y="314.0" text-anchor="end" >0.38</text>
+<path d="M70 309.0h400" stroke="#dbe1e5"/>
+<text x="60" y="281.0" text-anchor="end" >0.40</text>
+<path d="M70 276.0h400" stroke="#dbe1e5"/>
+<text x="60" y="248.00000000000003" text-anchor="end" >0.42</text>
+<path d="M70 243.00000000000003h400" stroke="#dbe1e5"/>
+<text x="60" y="215.0" text-anchor="end" >0.44</text>
+<path d="M70 210.0h400" stroke="#dbe1e5"/>
+<text x="60" y="181.99999999999997" text-anchor="end" >0.46</text>
+<path d="M70 176.99999999999997h400" stroke="#dbe1e5"/>
+<text x="60" y="149.00000000000003" text-anchor="end" >0.48</text>
+<path d="M70 144.00000000000003h400" stroke="#dbe1e5"/>
+<text x="60" y="116.0" text-anchor="end" >0.50</text>
+<path d="M70 111.0h400" stroke="#dbe1e5"/>
+<text x="70.0" y="333" text-anchor="middle" >7</text>
+<text x="136.66666666666669" y="333" text-anchor="middle" >17</text>
+<text x="250.0" y="333" text-anchor="middle" >34</text>
+<text x="356.6666666666667" y="333" text-anchor="middle" >50</text>
+<text x="470.0" y="333" text-anchor="middle" >67</text>
+<circle cx="528" cy="23" r="5" fill="#ac4f00"/>
+<text x="539" y="28" text-anchor="start" >Shared A</text>
+<polyline points="70.0,241.49591432015092 136.66666666666669,221.26981572310135 250.0,144.4992632269859 356.6666666666667,126.64815143744147 470.0,153.68770515918732" fill="none" stroke="#ac4f00" stroke-width="3"/>
+<circle cx="70.0" cy="241.49591432015092" r="4.5" fill="#ac4f00" stroke="white"/>
+<circle cx="136.66666666666669" cy="221.26981572310135" r="4.5" fill="#ac4f00" stroke="white"/>
+<circle cx="250.0" cy="144.4992632269859" r="4.5" fill="#ac4f00" stroke="white"/>
+<circle cx="356.6666666666667" cy="126.64815143744147" r="4.5" fill="#ac4f00" stroke="white"/>
+<circle cx="470.0" cy="153.68770515918732" r="4.5" fill="#ac4f00" stroke="white"/>
+<circle cx="660" cy="23" r="5" fill="#006e73"/>
+<text x="671" y="28" text-anchor="start" >Specialist D</text>
+<polyline points="70.0,152.05277632673574 136.66666666666669,236.18603379527724 250.0,146.4853697121143 356.6666666666667,161.6138029197852 470.0,175.1516620914142" fill="none" stroke="#006e73" stroke-width="3"/>
+<circle cx="70.0" cy="152.05277632673574" r="4.5" fill="#006e73" stroke="white"/>
+<circle cx="136.66666666666669" cy="236.18603379527724" r="4.5" fill="#006e73" stroke="white"/>
+<circle cx="250.0" cy="146.4853697121143" r="4.5" fill="#006e73" stroke="white"/>
+<circle cx="356.6666666666667" cy="161.6138029197852" r="4.5" fill="#006e73" stroke="white"/>
+<circle cx="470.0" cy="175.1516620914142" r="4.5" fill="#006e73" stroke="white"/>
+<circle cx="807" cy="23" r="5" fill="#6551ad"/>
+<text x="818" y="28" text-anchor="start" >Phone + confidence</text>
+<polyline points="70.0,200.63711175824923 136.66666666666669,272.64965647804365 250.0,261.69372564772675 356.6666666666667,278.53403532095416 470.0,282.16707039655716" fill="none" stroke="#6551ad" stroke-width="3"/>
+<circle cx="70.0" cy="200.63711175824923" r="4.5" fill="#6551ad" stroke="white"/>
+<circle cx="136.66666666666669" cy="272.64965647804365" r="4.5" fill="#6551ad" stroke="white"/>
+<circle cx="250.0" cy="261.69372564772675" r="4.5" fill="#6551ad" stroke="white"/>
+<circle cx="356.6666666666667" cy="278.53403532095416" r="4.5" fill="#6551ad" stroke="white"/>
+<circle cx="470.0" cy="282.16707039655716" r="4.5" fill="#6551ad" stroke="white"/>
+<text x="575" y="79" text-anchor="start" font-weight="bold" font-size="16">One aligner trained on 804 extra sentences</text>
+<text x="565" y="314.0" text-anchor="end" >0.38</text>
+<path d="M575 309.0h400" stroke="#dbe1e5"/>
+<text x="565" y="281.0" text-anchor="end" >0.40</text>
+<path d="M575 276.0h400" stroke="#dbe1e5"/>
+<text x="565" y="248.00000000000003" text-anchor="end" >0.42</text>
+<path d="M575 243.00000000000003h400" stroke="#dbe1e5"/>
+<text x="565" y="215.0" text-anchor="end" >0.44</text>
+<path d="M575 210.0h400" stroke="#dbe1e5"/>
+<text x="565" y="181.99999999999997" text-anchor="end" >0.46</text>
+<path d="M575 176.99999999999997h400" stroke="#dbe1e5"/>
+<text x="565" y="149.00000000000003" text-anchor="end" >0.48</text>
+<path d="M575 144.00000000000003h400" stroke="#dbe1e5"/>
+<text x="565" y="116.0" text-anchor="end" >0.50</text>
+<path d="M575 111.0h400" stroke="#dbe1e5"/>
+<text x="575.0" y="333" text-anchor="middle" >7</text>
+<text x="641.6666666666666" y="333" text-anchor="middle" >17</text>
+<text x="755.0" y="333" text-anchor="middle" >34</text>
+<text x="861.6666666666667" y="333" text-anchor="middle" >50</text>
+<text x="975.0" y="333" text-anchor="middle" >67</text>
+<polyline points="575.0,212.395146548748 641.6666666666666,232.92500556508702 755.0,211.51381761829066 861.6666666666667,209.32641258835798 975.0,200.7474666436513" fill="none" stroke="#ac4f00" stroke-width="3"/>
+<circle cx="575.0" cy="212.395146548748" r="4.5" fill="#ac4f00" stroke="white"/>
+<circle cx="641.6666666666666" cy="232.92500556508702" r="4.5" fill="#ac4f00" stroke="white"/>
+<circle cx="755.0" cy="211.51381761829066" r="4.5" fill="#ac4f00" stroke="white"/>
+<circle cx="861.6666666666667" cy="209.32641258835798" r="4.5" fill="#ac4f00" stroke="white"/>
+<circle cx="975.0" cy="200.7474666436513" r="4.5" fill="#ac4f00" stroke="white"/>
+<polyline points="575.0,231.7645823558172 641.6666666666666,268.0514527459939 755.0,253.62091914812726 861.6666666666667,267.71638771891594 975.0,279.30494701862335" fill="none" stroke="#006e73" stroke-width="3"/>
+<circle cx="575.0" cy="231.7645823558172" r="4.5" fill="#006e73" stroke="white"/>
+<circle cx="641.6666666666666" cy="268.0514527459939" r="4.5" fill="#006e73" stroke="white"/>
+<circle cx="755.0" cy="253.62091914812726" r="4.5" fill="#006e73" stroke="white"/>
+<circle cx="861.6666666666667" cy="267.71638771891594" r="4.5" fill="#006e73" stroke="white"/>
+<circle cx="975.0" cy="279.30494701862335" r="4.5" fill="#006e73" stroke="white"/>
+<polyline points="575.0,247.01245163477114 641.6666666666666,297.9655972843233 755.0,277.7190247518715 861.6666666666667,299.57646986905144 975.0,296.10690074505874" fill="none" stroke="#6551ad" stroke-width="3"/>
+<circle cx="575.0" cy="247.01245163477114" r="4.5" fill="#6551ad" stroke="white"/>
+<circle cx="641.6666666666666" cy="297.9655972843233" r="4.5" fill="#6551ad" stroke="white"/>
+<circle cx="755.0" cy="277.7190247518715" r="4.5" fill="#6551ad" stroke="white"/>
+<circle cx="861.6666666666667" cy="299.57646986905144" r="4.5" fill="#6551ad" stroke="white"/>
+<circle cx="975.0" cy="296.10690074505874" r="4.5" fill="#6551ad" stroke="white"/>
+<text x="510" y="372" text-anchor="middle" >Speakers with expert grades · mean of three runs per point</text>
+</g></svg>

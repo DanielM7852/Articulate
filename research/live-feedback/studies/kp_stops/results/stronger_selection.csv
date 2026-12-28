@@ -1,0 +1,8 @@
+test,chosen,tune_coverage_a,tune_coverage_b,tune_coverage_c,note
+awb,c,0.2587,0.2644,0.2888,test added after the 05 test-speaker results were seen; variant chosen on the tuning speaker
+bdl,c,0.2138,0.2367,0.2430,test added after the 05 test-speaker results were seen; variant chosen on the tuning speaker
+clb,b,0.1286,0.1970,0.1462,test added after the 05 test-speaker results were seen; variant chosen on the tuning speaker
+jmk,c,0.1951,0.2052,0.2317,test added after the 05 test-speaker results were seen; variant chosen on the tuning speaker
+ksp,b,0.3291,0.3361,0.3169,test added after the 05 test-speaker results were seen; variant chosen on the tuning speaker
+rms,c,0.1995,0.2122,0.2160,test added after the 05 test-speaker results were seen; variant chosen on the tuning speaker
+slt,b,0.1975,0.2095,0.1905,test added after the 05 test-speaker results were seen; variant chosen on the tuning speaker

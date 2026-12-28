@@ -1,0 +1,9 @@
+speaker,n,within_speaker_raw,loso_raw_no_normalization,loso_sex_group_shift_target_free,loso_log_mean_self_referenced,loso_lobanov_self_referenced
+awb,2520,0.669,0.495,0.52,0.541,0.532
+bdl,2150,0.66,0.583,0.552,0.604,0.598
+clb,2230,0.582,0.504,0.578,0.585,0.593
+jmk,2126,0.553,0.477,0.564,0.59,0.571
+ksp,2676,0.549,0.461,0.524,0.529,0.518
+rms,2648,0.649,0.537,0.646,0.634,0.619
+slt,2232,0.59,0.371,0.56,0.594,0.588
+pooled,16582,0.608,0.49,0.564,0.582,0.573

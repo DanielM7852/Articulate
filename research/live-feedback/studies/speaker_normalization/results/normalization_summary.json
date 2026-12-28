@@ -1,0 +1,221 @@
+{
+ "note": "EXPLORATORY. Methods were designed after seeing the per-speaker descriptive statistics in Phase 1, so this is hypothesis-generating, not confirmatory. 7 speakers only.",
+ "methods": {
+  "vtl_formants": {
+   "pooled_f1": 0.8295,
+   "pooled_f1_ci95_two_stage": [
+    0.6708,
+    0.9464
+   ],
+   "minus_none_ci95": [
+    0.0278,
+    0.1054
+   ],
+   "speakers_better_than_none": 6,
+   "worst_speaker_f1": 0.3208,
+   "median_abs_thr_error_contrast_units": 0.093,
+   "max_abs_thr_error_contrast_units": 0.88,
+   "per_speaker_f1": {
+    "awb": 0.3208,
+    "bdl": 0.846,
+    "clb": 0.9864,
+    "jmk": 0.9552,
+    "ksp": 0.8261,
+    "rms": 0.8867,
+    "slt": 0.9619
+   }
+  },
+  "sonorant_cent": {
+   "pooled_f1": 0.6651,
+   "pooled_f1_ci95_two_stage": [
+    0.5458,
+    0.7529
+   ],
+   "minus_none_ci95": [
+    -0.1884,
+    -0.0334
+   ],
+   "speakers_better_than_none": 1,
+   "worst_speaker_f1": 0.2615,
+   "median_abs_thr_error_contrast_units": 0.593,
+   "max_abs_thr_error_contrast_units": 1.03,
+   "per_speaker_f1": {
+    "awb": 0.2615,
+    "bdl": 0.849,
+    "clb": 0.4847,
+    "jmk": 0.6835,
+    "ksp": 0.6758,
+    "rms": 0.6941,
+    "slt": 0.6645
+   }
+  },
+  "hiss_median": {
+   "pooled_f1": 0.9023,
+   "pooled_f1_ci95_two_stage": [
+    0.8369,
+    0.9611
+   ],
+   "minus_none_ci95": [
+    0.0113,
+    0.3156
+   ],
+   "speakers_better_than_none": 5,
+   "worst_speaker_f1": 0.7359,
+   "median_abs_thr_error_contrast_units": 0.119,
+   "max_abs_thr_error_contrast_units": 0.329,
+   "per_speaker_f1": {
+    "awb": 0.9554,
+    "bdl": 0.8351,
+    "clb": 0.9889,
+    "jmk": 0.9586,
+    "ksp": 0.7359,
+    "rms": 0.9007,
+    "slt": 0.9626
+   }
+  },
+  "none": {
+   "pooled_f1": 0.7658,
+   "pooled_f1_ci95_two_stage": [
+    0.6111,
+    0.8723
+   ],
+   "minus_none_ci95": [
+    0.0,
+    0.0
+   ],
+   "speakers_better_than_none": 0,
+   "worst_speaker_f1": 0.247,
+   "median_abs_thr_error_contrast_units": 0.379,
+   "max_abs_thr_error_contrast_units": 1.202,
+   "per_speaker_f1": {
+    "awb": 0.247,
+    "bdl": 0.8603,
+    "clb": 0.8389,
+    "jmk": 0.9104,
+    "ksp": 0.7808,
+    "rms": 0.7495,
+    "slt": 0.9038
+   }
+  },
+  "eq_f_th": {
+   "pooled_f1": 0.8102,
+   "pooled_f1_ci95_two_stage": [
+    0.6576,
+    0.9122
+   ],
+   "minus_none_ci95": [
+    0.0157,
+    0.0746
+   ],
+   "speakers_better_than_none": 6,
+   "worst_speaker_f1": 0.3105,
+   "median_abs_thr_error_contrast_units": 0.197,
+   "max_abs_thr_error_contrast_units": 0.931,
+   "per_speaker_f1": {
+    "awb": 0.3105,
+    "bdl": 0.9419,
+    "clb": 0.912,
+    "jmk": 0.9136,
+    "ksp": 0.8707,
+    "rms": 0.8151,
+    "slt": 0.875
+   }
+  },
+  "eq_nonhiss": {
+   "pooled_f1": 0.7087,
+   "pooled_f1_ci95_two_stage": [
+    0.597,
+    0.8197
+   ],
+   "minus_none_ci95": [
+    -0.1961,
+    0.0824
+   ],
+   "speakers_better_than_none": 3,
+   "worst_speaker_f1": 0.4203,
+   "median_abs_thr_error_contrast_units": 0.532,
+   "max_abs_thr_error_contrast_units": 2.312,
+   "per_speaker_f1": {
+    "awb": 0.5544,
+    "bdl": 0.4263,
+    "clb": 0.9444,
+    "jmk": 0.8223,
+    "ksp": 0.4203,
+    "rms": 0.7917,
+    "slt": 0.7484
+   }
+  },
+  "eq_f_th+vtl": {
+   "pooled_f1": 0.8607,
+   "pooled_f1_ci95_two_stage": [
+    0.7572,
+    0.9517
+   ],
+   "minus_none_ci95": [
+    0.0467,
+    0.1554
+   ],
+   "speakers_better_than_none": 7,
+   "worst_speaker_f1": 0.5904,
+   "median_abs_thr_error_contrast_units": 0.068,
+   "max_abs_thr_error_contrast_units": 0.602,
+   "per_speaker_f1": {
+    "awb": 0.5904,
+    "bdl": 0.9463,
+    "clb": 0.9912,
+    "jmk": 0.9496,
+    "ksp": 0.8237,
+    "rms": 0.7559,
+    "slt": 0.9562
+   }
+  },
+  "otsu_2class": {
+   "pooled_f1": 0.6447,
+   "pooled_f1_ci95_two_stage": [
+    0.4227,
+    0.8153
+   ],
+   "minus_none_ci95": [
+    -0.422,
+    0.1901
+   ],
+   "speakers_better_than_none": 2,
+   "worst_speaker_f1": 0.4069,
+   "median_abs_thr_error_contrast_units": 1.015,
+   "max_abs_thr_error_contrast_units": 1.383,
+   "per_speaker_f1": {
+    "awb": 0.9681,
+    "bdl": 0.4088,
+    "clb": 0.4185,
+    "jmk": 0.9446,
+    "ksp": 0.4243,
+    "rms": 0.5175,
+    "slt": 0.4069
+   }
+  },
+  "enrolment_cal": {
+   "pooled_f1": 0.9252,
+   "pooled_f1_ci95_two_stage": [
+    0.8769,
+    0.9668
+   ],
+   "minus_none_ci95": [
+    0.0542,
+    0.3291
+   ],
+   "speakers_better_than_none": 7,
+   "worst_speaker_f1": 0.8113,
+   "median_abs_thr_error_contrast_units": 0.046,
+   "max_abs_thr_error_contrast_units": 0.287,
+   "per_speaker_f1": {
+    "awb": 0.9657,
+    "bdl": 0.9109,
+    "clb": 0.9877,
+    "jmk": 0.9586,
+    "ksp": 0.8113,
+    "rms": 0.8673,
+    "slt": 0.9745
+   }
+  }
+ }
+}

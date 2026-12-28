@@ -1,0 +1,25 @@
+cmu,context,awb,bdl,clb,jmk,ksp,rms,slt,all,released_share
+b,"after s, before vowel",7,7,8,8,0,6,11,47,0.447
+b,before consonant,53,41,44,40,43,50,44,315,0.305
+b,before pause,3,2,2,3,5,2,4,21,0.048
+b,before vowel,187,177,166,169,191,174,179,1243,0.173
+d,"after s, before vowel",5,3,6,4,2,3,4,27,0.889
+d,before consonant,326,341,349,315,287,283,329,2230,0.43
+d,before pause,60,59,52,73,106,115,58,523,0.646
+d,before vowel,276,285,289,282,259,269,272,1932,0.435
+g,"after s, before vowel",0,0,1,3,1,0,1,6,1.0
+g,before consonant,60,61,58,59,49,53,60,400,0.755
+g,before pause,0,1,0,2,4,3,2,12,0.75
+g,before vowel,95,82,85,92,91,79,87,611,0.684
+k,"after s, before vowel",17,19,18,18,16,19,20,127,0.992
+k,before consonant,177,188,166,161,177,165,185,1219,0.847
+k,before pause,21,13,18,27,40,40,19,178,0.955
+k,before vowel,194,178,186,192,171,169,179,1269,0.976
+p,"after s, before vowel",18,20,18,22,20,18,21,137,0.467
+p,before consonant,119,118,122,114,110,105,118,806,0.691
+p,before pause,17,8,7,11,21,20,15,99,0.434
+p,before vowel,120,128,128,125,120,127,135,883,0.513
+t,"after s, before vowel",78,88,85,82,78,73,81,565,0.936
+t,before consonant,361,402,369,385,305,312,366,2500,0.711
+t,before pause,54,45,44,58,137,144,56,538,0.762
+t,before vowel,404,393,415,399,389,373,384,2757,0.784

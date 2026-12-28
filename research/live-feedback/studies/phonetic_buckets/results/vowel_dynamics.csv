@@ -1,0 +1,17 @@
+cmu,n,traj_median,dur_ms,kind
+ih,5327,0.14,55.0,monophthong
+ax,5367,0.146,45.0,r-coloured/reduced
+ae,3243,0.151,105.0,monophthong
+eh,2479,0.153,75.0,monophthong
+iy,3245,0.155,93.75,monophthong
+aa,2184,0.161,90.0,monophthong
+ah,2014,0.173,68.75,monophthong
+er,2525,0.191,106.25,r-coloured/reduced
+uh,517,0.195,68.75,monophthong
+ao,1585,0.197,118.75,monophthong
+ey,1828,0.205,120.0,diphthong
+uw,1109,0.222,87.5,monophthong
+ow,1430,0.274,118.75,diphthong
+aw,621,0.375,156.25,diphthong
+ay,1804,0.429,137.5,diphthong
+oy,172,0.624,190.0,diphthong

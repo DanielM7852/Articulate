@@ -1,0 +1,24 @@
+[project]
+name = "fricatives"
+version = "0.1.0"
+description = "S / SH benchmark: pretrained phone recognizer vs acoustic measurements vs a small specialist"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch>=2.8", "transformers>=4.50", "numpy>=2", "scipy", "soundfile", "pandas", "pyarrow", "scikit-learn>=1.10",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = ["model: needs the KoelLabs weights (skipped automatically when missing)"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["fricatives"]

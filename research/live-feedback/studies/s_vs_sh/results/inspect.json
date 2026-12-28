@@ -1,0 +1,177 @@
+{
+ "dev_speakers": [
+  "bdl",
+  "clb"
+ ],
+ "dev_gate": {
+  "level_min_db": -40.0,
+  "fric_frac_min": 0.5750000000000002
+ },
+ "dev_anchors": {
+  "c_s": 5948.148605273726,
+  "c_sh": 4279.24321357878
+ },
+ "per_speaker": {
+  "awb": {
+   "centroid": {
+    "s_median": 3937.948,
+    "sh_median": 2710.04,
+    "cohens_d": 3.65
+   },
+   "spread": {
+    "s_median": 887.42,
+    "sh_median": 663.254,
+    "cohens_d": 1.25
+   },
+   "hf_frac": {
+    "s_median": 0.333,
+    "sh_median": 0.055,
+    "cohens_d": 2.05
+   },
+   "level_db": {
+    "s_median": -29.379,
+    "sh_median": -26.302,
+    "cohens_d": -0.8
+   },
+   "target_frames_known": 0.864
+  },
+  "bdl": {
+   "centroid": {
+    "s_median": 5341.552,
+    "sh_median": 4160.543,
+    "cohens_d": 2.41
+   },
+   "spread": {
+    "s_median": 915.344,
+    "sh_median": 1292.896,
+    "cohens_d": -1.69
+   },
+   "hf_frac": {
+    "s_median": 0.954,
+    "sh_median": 0.425,
+    "cohens_d": 2.94
+   },
+   "level_db": {
+    "s_median": -27.978,
+    "sh_median": -27.33,
+    "cohens_d": -0.17
+   },
+   "target_frames_known": 0.793
+  },
+  "clb": {
+   "centroid": {
+    "s_median": 6289.731,
+    "sh_median": 4343.727,
+    "cohens_d": 4.22
+   },
+   "spread": {
+    "s_median": 710.04,
+    "sh_median": 1333.046,
+    "cohens_d": -2.84
+   },
+   "hf_frac": {
+    "s_median": 0.992,
+    "sh_median": 0.417,
+    "cohens_d": 4.29
+   },
+   "level_db": {
+    "s_median": -28.643,
+    "sh_median": -22.945,
+    "cohens_d": -1.54
+   },
+   "target_frames_known": 0.854
+  },
+  "jmk": {
+   "centroid": {
+    "s_median": 5218.733,
+    "sh_median": 3467.799,
+    "cohens_d": 3.69
+   },
+   "spread": {
+    "s_median": 897.085,
+    "sh_median": 1106.387,
+    "cohens_d": -1.0
+   },
+   "hf_frac": {
+    "s_median": 0.966,
+    "sh_median": 0.292,
+    "cohens_d": 4.51
+   },
+   "level_db": {
+    "s_median": -27.794,
+    "sh_median": -29.264,
+    "cohens_d": 0.36
+   },
+   "target_frames_known": 0.82
+  },
+  "ksp": {
+   "centroid": {
+    "s_median": 5001.291,
+    "sh_median": 4166.394,
+    "cohens_d": 1.49
+   },
+   "spread": {
+    "s_median": 993.397,
+    "sh_median": 1401.761,
+    "cohens_d": -1.52
+   },
+   "hf_frac": {
+    "s_median": 0.92,
+    "sh_median": 0.454,
+    "cohens_d": 2.15
+   },
+   "level_db": {
+    "s_median": -25.55,
+    "sh_median": -23.17,
+    "cohens_d": -0.57
+   },
+   "target_frames_known": 0.914
+  },
+  "rms": {
+   "centroid": {
+    "s_median": 4658.018,
+    "sh_median": 3743.837,
+    "cohens_d": 1.57
+   },
+   "spread": {
+    "s_median": 1239.025,
+    "sh_median": 1551.542,
+    "cohens_d": -1.46
+   },
+   "hf_frac": {
+    "s_median": 0.576,
+    "sh_median": 0.339,
+    "cohens_d": 1.19
+   },
+   "level_db": {
+    "s_median": -23.736,
+    "sh_median": -23.953,
+    "cohens_d": 0.01
+   },
+   "target_frames_known": 0.943
+  },
+  "slt": {
+   "centroid": {
+    "s_median": 6355.935,
+    "sh_median": 4406.772,
+    "cohens_d": 3.99
+   },
+   "spread": {
+    "s_median": 658.639,
+    "sh_median": 1107.797,
+    "cohens_d": -1.4
+   },
+   "hf_frac": {
+    "s_median": 0.989,
+    "sh_median": 0.586,
+    "cohens_d": 2.47
+   },
+   "level_db": {
+    "s_median": -28.524,
+    "sh_median": -27.888,
+    "cohens_d": -0.18
+   },
+   "target_frames_known": 0.833
+  }
+ }
+}

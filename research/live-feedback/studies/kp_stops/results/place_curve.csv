@@ -1,0 +1,201 @@
+split,task,model,look_ms,n,median,worst,worst_speaker,auc_median,auc_worst,transfer_index
+strict,k vs p,centroid,5,3683,0.538,0.348,jmk,0.607,0.315,1.691
+strict,k vs t,centroid,5,7444,0.596,0.49,ksp,0.755,0.51,0.709
+strict,p vs t,centroid,5,5995,0.64,0.408,ksp,0.694,0.371,1.12
+strict,k / p / t,centroid,5,8561,0.392,0.326,jmk,,,
+strict,k vs p,centroid,10,3683,0.5,0.385,clb,0.477,0.375,14.539
+strict,k vs t,centroid,10,7444,0.734,0.497,ksp,0.803,0.597,0.418
+strict,p vs t,centroid,10,5995,0.744,0.546,ksp,0.832,0.64,0.4
+strict,k / p / t,centroid,10,8561,0.474,0.364,ksp,,,
+strict,k vs p,centroid,20,3683,0.556,0.453,awb,0.558,0.469,1.213
+strict,k vs t,centroid,20,7444,0.755,0.479,ksp,0.836,0.579,0.45
+strict,p vs t,centroid,20,5995,0.737,0.59,ksp,0.813,0.73,0.359
+strict,k / p / t,centroid,20,8561,0.564,0.368,ksp,,,
+strict,k vs p,centroid,30,3683,0.556,0.453,awb,0.558,0.469,1.209
+strict,k vs t,centroid,30,7444,0.755,0.479,ksp,0.835,0.579,0.45
+strict,p vs t,centroid,30,5995,0.737,0.59,ksp,0.813,0.73,0.36
+strict,k / p / t,centroid,30,8561,0.564,0.368,ksp,,,
+strict,k vs p,centroid,40,3683,0.556,0.453,awb,0.558,0.469,1.189
+strict,k vs t,centroid,40,7444,0.755,0.478,ksp,0.836,0.577,0.449
+strict,p vs t,centroid,40,5995,0.737,0.59,ksp,0.813,0.73,0.36
+strict,k / p / t,centroid,40,8561,0.564,0.368,ksp,,,
+strict,k vs p,centroid,60,3683,0.556,0.453,awb,0.558,0.469,1.23
+strict,k vs t,centroid,60,7444,0.755,0.478,ksp,0.836,0.577,0.449
+strict,p vs t,centroid,60,5995,0.737,0.587,ksp,0.813,0.73,0.359
+strict,k / p / t,centroid,60,8561,0.565,0.368,ksp,,,
+strict,k vs p,centroid,80,3683,0.555,0.453,awb,0.558,0.469,1.262
+strict,k vs t,centroid,80,7444,0.754,0.478,ksp,0.836,0.575,0.449
+strict,p vs t,centroid,80,5995,0.736,0.582,ksp,0.813,0.727,0.36
+strict,k / p / t,centroid,80,8561,0.565,0.368,ksp,,,
+strict,k vs p,class means,5,3683,0.762,0.377,jmk,0.823,0.337,0.444
+strict,k vs t,class means,5,7444,0.694,0.516,ksp,0.784,0.528,0.408
+strict,p vs t,class means,5,5995,0.757,0.619,jmk,0.807,0.654,0.274
+strict,k / p / t,class means,5,8561,0.545,0.346,jmk,,,
+strict,k vs p,class means,10,3683,0.736,0.442,jmk,0.801,0.406,0.346
+strict,k vs t,class means,10,7444,0.729,0.511,ksp,0.838,0.589,0.412
+strict,p vs t,class means,10,5995,0.771,0.661,awb,0.857,0.76,0.162
+strict,k / p / t,class means,10,8561,0.589,0.455,jmk,,,
+strict,k vs p,class means,20,3683,0.681,0.491,jmk,0.737,0.474,0.182
+strict,k vs t,class means,20,7444,0.758,0.518,ksp,0.847,0.595,0.395
+strict,p vs t,class means,20,5995,0.753,0.663,ksp,0.821,0.775,0.296
+strict,k / p / t,class means,20,8561,0.601,0.505,jmk,,,
+strict,k vs p,class means,30,3683,0.683,0.486,jmk,0.724,0.475,0.258
+strict,k vs t,class means,30,7444,0.766,0.543,ksp,0.848,0.622,0.345
+strict,p vs t,class means,30,5995,0.758,0.652,awb,0.821,0.771,0.318
+strict,k / p / t,class means,30,8561,0.63,0.486,jmk,,,
+strict,k vs p,class means,40,3683,0.657,0.441,jmk,0.71,0.444,0.195
+strict,k vs t,class means,40,7444,0.764,0.553,ksp,0.859,0.629,0.322
+strict,p vs t,class means,40,5995,0.756,0.652,awb,0.832,0.773,0.301
+strict,k / p / t,class means,40,8561,0.62,0.477,jmk,,,
+strict,k vs p,class means,60,3683,0.665,0.435,jmk,0.722,0.389,0.268
+strict,k vs t,class means,60,7444,0.766,0.539,ksp,0.866,0.611,0.343
+strict,p vs t,class means,60,5995,0.762,0.66,awb,0.843,0.785,0.286
+strict,k / p / t,class means,60,8561,0.624,0.472,jmk,,,
+strict,k vs p,class means,80,3683,0.663,0.357,jmk,0.712,0.327,0.298
+strict,k vs t,class means,80,7444,0.766,0.528,ksp,0.854,0.597,0.394
+strict,p vs t,class means,80,5995,0.766,0.666,awb,0.838,0.787,0.298
+strict,k / p / t,class means,80,8561,0.624,0.436,jmk,,,
+strict,k vs p,LR shape,5,3683,0.809,0.522,jmk,0.878,0.528,0.263
+strict,k vs t,LR shape,5,7444,0.712,0.697,slt,0.801,0.741,0.152
+strict,p vs t,LR shape,5,5995,0.784,0.677,jmk,0.826,0.712,0.233
+strict,k / p / t,LR shape,5,8561,0.642,0.494,jmk,,,
+strict,k vs p,LR shape,10,3683,0.795,0.672,jmk,0.867,0.647,0.165
+strict,k vs t,LR shape,10,7444,0.731,0.636,ksp,0.819,0.736,0.266
+strict,p vs t,LR shape,10,5995,0.829,0.681,awb,0.888,0.73,0.123
+strict,k / p / t,LR shape,10,8561,0.667,0.58,jmk,,,
+strict,k vs p,LR shape,20,3683,0.757,0.584,jmk,0.811,0.603,0.091
+strict,k vs t,LR shape,20,7444,0.745,0.594,ksp,0.847,0.702,0.323
+strict,p vs t,LR shape,20,5995,0.773,0.665,awb,0.899,0.737,0.203
+strict,k / p / t,LR shape,20,8561,0.621,0.522,awb,,,
+strict,k vs p,LR shape,30,3683,0.736,0.594,jmk,0.793,0.603,0.142
+strict,k vs t,LR shape,30,7444,0.751,0.669,ksp,0.851,0.753,0.234
+strict,p vs t,LR shape,30,5995,0.785,0.671,awb,0.899,0.756,0.186
+strict,k / p / t,LR shape,30,8561,0.651,0.525,awb,,,
+strict,k vs p,LR shape,40,3683,0.738,0.604,jmk,0.79,0.606,0.128
+strict,k vs t,LR shape,40,7444,0.758,0.65,ksp,0.848,0.752,0.246
+strict,p vs t,LR shape,40,5995,0.796,0.692,awb,0.907,0.768,0.172
+strict,k / p / t,LR shape,40,8561,0.657,0.55,awb,,,
+strict,k vs p,LR shape,60,3683,0.744,0.583,jmk,0.782,0.581,0.144
+strict,k vs t,LR shape,60,7444,0.746,0.601,ksp,0.84,0.699,0.316
+strict,p vs t,LR shape,60,5995,0.786,0.698,awb,0.907,0.784,0.187
+strict,k / p / t,LR shape,60,8561,0.62,0.54,awb,,,
+strict,k vs p,LR shape,80,3683,0.754,0.581,jmk,0.791,0.568,0.15
+strict,k vs t,LR shape,80,7444,0.74,0.585,ksp,0.84,0.687,0.335
+strict,p vs t,LR shape,80,5995,0.791,0.68,awb,0.907,0.788,0.201
+strict,k / p / t,LR shape,80,8561,0.61,0.53,jmk,,,
+strict,k vs p,LR mel,5,3683,0.77,0.672,slt,0.874,0.701,0.268
+strict,k vs t,LR mel,5,7444,0.771,0.653,slt,0.849,0.73,0.348
+strict,p vs t,LR mel,5,5995,0.787,0.632,slt,0.871,0.723,0.367
+strict,k / p / t,LR mel,5,8561,0.664,0.507,slt,,,
+strict,k vs p,LR mel,10,3683,0.782,0.666,slt,0.903,0.713,0.323
+strict,k vs t,LR mel,10,7444,0.827,0.66,slt,0.905,0.778,0.323
+strict,p vs t,LR mel,10,5995,0.831,0.73,slt,0.923,0.828,0.218
+strict,k / p / t,LR mel,10,8561,0.703,0.561,slt,,,
+strict,k vs p,LR mel,20,3683,0.81,0.72,slt,0.915,0.788,0.271
+strict,k vs t,LR mel,20,7444,0.856,0.681,ksp,0.93,0.784,0.284
+strict,p vs t,LR mel,20,5995,0.834,0.801,slt,0.917,0.897,0.201
+strict,k / p / t,LR mel,20,8561,0.74,0.628,slt,,,
+strict,k vs p,LR mel,30,3683,0.815,0.751,rms,0.921,0.822,0.253
+strict,k vs t,LR mel,30,7444,0.85,0.662,ksp,0.925,0.755,0.238
+strict,p vs t,LR mel,30,5995,0.833,0.798,ksp,0.914,0.894,0.193
+strict,k / p / t,LR mel,30,8561,0.746,0.64,slt,,,
+strict,k vs p,LR mel,40,3683,0.813,0.746,rms,0.926,0.812,0.241
+strict,k vs t,LR mel,40,7444,0.856,0.687,ksp,0.923,0.773,0.253
+strict,p vs t,LR mel,40,5995,0.848,0.796,ksp,0.917,0.891,0.19
+strict,k / p / t,LR mel,40,8561,0.734,0.63,slt,,,
+strict,k vs p,LR mel,60,3683,0.829,0.75,rms,0.926,0.818,0.232
+strict,k vs t,LR mel,60,7444,0.857,0.691,ksp,0.924,0.777,0.218
+strict,p vs t,LR mel,60,5995,0.84,0.791,ksp,0.918,0.892,0.181
+strict,k / p / t,LR mel,60,8561,0.751,0.64,slt,,,
+strict,k vs p,LR mel,80,3683,0.817,0.747,slt,0.922,0.808,0.279
+strict,k vs t,LR mel,80,7444,0.858,0.7,ksp,0.927,0.775,0.205
+strict,p vs t,LR mel,80,5995,0.863,0.786,slt,0.922,0.897,0.186
+strict,k / p / t,LR mel,80,8561,0.755,0.63,slt,,,
+strict,k vs p,MLP mel,5,3683,0.797,0.708,awb,0.904,0.813,0.214
+strict,k vs t,MLP mel,5,7444,0.787,0.604,awb,0.876,0.704,0.295
+strict,p vs t,MLP mel,5,5995,0.77,0.702,slt,0.879,0.79,0.207
+strict,k / p / t,MLP mel,5,8561,0.689,0.556,awb,,,
+strict,k vs p,MLP mel,10,3683,0.823,0.769,slt,0.938,0.85,0.189
+strict,k vs t,MLP mel,10,7444,0.839,0.64,awb,0.922,0.767,0.232
+strict,p vs t,MLP mel,10,5995,0.847,0.764,slt,0.931,0.861,0.116
+strict,k / p / t,MLP mel,10,8561,0.747,0.617,awb,,,
+strict,k vs p,MLP mel,20,3683,0.837,0.814,rms,0.94,0.898,0.206
+strict,k vs t,MLP mel,20,7444,0.872,0.678,ksp,0.936,0.807,0.181
+strict,p vs t,MLP mel,20,5995,0.868,0.79,awb,0.938,0.887,0.116
+strict,k / p / t,MLP mel,20,8561,0.776,0.653,awb,,,
+strict,k vs p,MLP mel,30,3683,0.848,0.727,awb,0.945,0.913,0.235
+strict,k vs t,MLP mel,30,7444,0.878,0.679,awb,0.94,0.817,0.193
+strict,p vs t,MLP mel,30,5995,0.871,0.807,ksp,0.938,0.894,0.11
+strict,k / p / t,MLP mel,30,8561,0.785,0.625,awb,,,
+strict,k vs p,MLP mel,40,3683,0.848,0.711,awb,0.943,0.922,0.262
+strict,k vs t,MLP mel,40,7444,0.868,0.678,awb,0.947,0.824,0.172
+strict,p vs t,MLP mel,40,5995,0.864,0.815,ksp,0.938,0.893,0.109
+strict,k / p / t,MLP mel,40,8561,0.8,0.613,awb,,,
+strict,k vs p,MLP mel,60,3683,0.863,0.716,awb,0.945,0.921,0.24
+strict,k vs t,MLP mel,60,7444,0.877,0.749,awb,0.951,0.86,0.176
+strict,p vs t,MLP mel,60,5995,0.878,0.801,awb,0.943,0.895,0.147
+strict,k / p / t,MLP mel,60,8561,0.806,0.634,awb,,,
+strict,k vs p,MLP mel,80,3683,0.858,0.775,awb,0.948,0.922,0.204
+strict,k vs t,MLP mel,80,7444,0.88,0.769,awb,0.95,0.865,0.169
+strict,p vs t,MLP mel,80,5995,0.88,0.809,awb,0.943,0.912,0.137
+strict,k / p / t,MLP mel,80,8561,0.799,0.671,awb,,,
+speaker,k vs p,centroid,30,3683,0.563,0.393,ksp,0.558,0.372,1.071
+speaker,k vs t,centroid,30,7444,0.756,0.479,ksp,0.835,0.579,0.448
+speaker,p vs t,centroid,30,5995,0.734,0.591,ksp,0.813,0.73,0.361
+speaker,k / p / t,centroid,30,8561,0.564,0.323,ksp,,,
+pooled,k vs p,centroid,30,3683,0.577,0.453,awb,0.57,0.468,0.674
+pooled,k vs t,centroid,30,7444,0.766,0.49,ksp,0.835,0.579,0.431
+pooled,p vs t,centroid,30,5995,0.74,0.6,awb,0.813,0.73,0.319
+pooled,k / p / t,centroid,30,8561,0.565,0.396,ksp,,,
+within,k vs p,centroid,30,3683,0.586,0.507,bdl,0.567,0.493,2.159
+within,k vs t,centroid,30,7444,0.756,0.534,ksp,0.835,0.577,0.042
+within,p vs t,centroid,30,5995,0.744,0.685,ksp,0.811,0.724,0.049
+within,k / p / t,centroid,30,8561,0.561,0.427,ksp,,,
+speaker,k vs p,class means,30,3683,0.685,0.463,jmk,0.726,0.468,0.258
+speaker,k vs t,class means,30,7444,0.767,0.541,ksp,0.848,0.622,0.34
+speaker,p vs t,class means,30,5995,0.758,0.645,awb,0.821,0.772,0.314
+speaker,k / p / t,class means,30,8561,0.625,0.483,jmk,,,
+pooled,k vs p,class means,30,3683,0.697,0.536,jmk,0.742,0.531,0.102
+pooled,k vs t,class means,30,7444,0.783,0.571,ksp,0.852,0.641,0.332
+pooled,p vs t,class means,30,5995,0.764,0.662,awb,0.823,0.774,0.268
+pooled,k / p / t,class means,30,8561,0.639,0.534,jmk,,,
+within,k vs p,class means,30,3683,0.732,0.637,bdl,0.791,0.7,0.115
+within,k vs t,class means,30,7444,0.783,0.73,rms,0.854,0.813,0.029
+within,p vs t,class means,30,5995,0.84,0.699,awb,0.885,0.755,0.027
+within,k / p / t,class means,30,8561,0.667,0.558,awb,,,
+speaker,k vs p,LR shape,30,3683,0.741,0.594,jmk,0.799,0.596,0.139
+speaker,k vs t,LR shape,30,7444,0.744,0.667,ksp,0.849,0.751,0.244
+speaker,p vs t,LR shape,30,5995,0.785,0.681,awb,0.899,0.757,0.186
+speaker,k / p / t,LR shape,30,8561,0.645,0.538,awb,,,
+pooled,k vs p,LR shape,30,3683,0.777,0.611,jmk,0.818,0.644,0.044
+pooled,k vs t,LR shape,30,7444,0.769,0.719,ksp,0.856,0.794,0.217
+pooled,p vs t,LR shape,30,5995,0.838,0.698,awb,0.902,0.757,0.136
+pooled,k / p / t,LR shape,30,8561,0.688,0.573,jmk,,,
+within,k vs p,LR shape,30,3683,0.79,0.696,bdl,0.86,0.759,0.054
+within,k vs t,LR shape,30,7444,0.804,0.768,rms,0.876,0.846,0.043
+within,p vs t,LR shape,30,5995,0.851,0.752,awb,0.909,0.791,0.014
+within,k / p / t,LR shape,30,8561,0.738,0.654,bdl,,,
+speaker,k vs p,LR mel,30,3683,0.835,0.724,slt,0.927,0.795,0.2
+speaker,k vs t,LR mel,30,7444,0.846,0.656,ksp,0.926,0.741,0.234
+speaker,p vs t,LR mel,30,5995,0.836,0.793,ksp,0.923,0.891,0.181
+speaker,k / p / t,LR mel,30,8561,0.747,0.622,slt,,,
+pooled,k vs p,LR mel,30,3683,0.899,0.851,slt,0.955,0.913,0.09
+pooled,k vs t,LR mel,30,7444,0.886,0.801,slt,0.94,0.883,0.068
+pooled,p vs t,LR mel,30,5995,0.869,0.826,awb,0.941,0.927,0.036
+pooled,k / p / t,LR mel,30,8561,0.816,0.759,slt,,,
+within,k vs p,LR mel,30,3683,0.91,0.887,slt,0.968,0.947,0.02
+within,k vs t,LR mel,30,7444,0.884,0.873,ksp,0.952,0.931,0.011
+within,p vs t,LR mel,30,5995,0.887,0.876,awb,0.958,0.933,0.009
+within,k / p / t,LR mel,30,8561,0.851,0.821,bdl,,,
+speaker,k vs p,MLP mel,30,3683,0.86,0.736,awb,0.954,0.93,0.233
+speaker,k vs t,MLP mel,30,7444,0.88,0.664,awb,0.951,0.806,0.201
+speaker,p vs t,MLP mel,30,5995,0.861,0.796,awb,0.945,0.89,0.118
+speaker,k / p / t,MLP mel,30,8561,0.797,0.614,awb,,,
+pooled,k vs p,MLP mel,30,3683,0.92,0.895,awb,0.977,0.969,0.049
+pooled,k vs t,MLP mel,30,7444,0.909,0.871,slt,0.965,0.948,0.047
+pooled,p vs t,MLP mel,30,5995,0.911,0.861,awb,0.966,0.932,0.033
+pooled,k / p / t,MLP mel,30,8561,0.87,0.818,slt,,,
+within,k vs p,MLP mel,30,3683,0.916,0.899,awb,0.97,0.95,0.024
+within,k vs t,MLP mel,30,7444,0.917,0.872,awb,0.971,0.946,0.026
+within,p vs t,MLP mel,30,5995,0.9,0.86,awb,0.962,0.931,0.03
+within,k / p / t,MLP mel,30,8561,0.857,0.813,awb,,,

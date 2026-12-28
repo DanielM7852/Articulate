@@ -1,0 +1,17 @@
+{
+ "unit": "segment median centroid (Hz) of gated frames; test speakers' non-enrolment clips",
+ "n_segments": 6770,
+ "share_of_variance": {
+  "class_only (S vs SH)": 0.3764211710710897,
+  "speaker_and_speaker_x_class, beyond class": 0.49836919225746124,
+  "context within speaker x class (6 coarse categories)": 0.013775519798332593,
+  "residual (token-to-token, alignment error, measurement noise)": 0.11143411687311644
+ },
+ "note": "sequential sums of squares (order: class, speaker, context); shares depend on order and on the unbalanced design; read them as rough magnitudes, not as causal attributions. Speaker here bundles anatomy, habitual articulation, dialect AND recording chain: with one session per speaker these cannot be separated.",
+ "within_s: between-speaker share": 0.8152838248544511,
+ "within_s: between-speaker SD of speaker means (Hz)": 839.6617030205673,
+ "within_s: median within-speaker SD (Hz)": 395.6135224213025,
+ "within_sh: between-speaker share": 0.7340843532848523,
+ "within_sh: between-speaker SD of speaker means (Hz)": 591.8290097798848,
+ "within_sh: median within-speaker SD (Hz)": 340.9030009167568
+}

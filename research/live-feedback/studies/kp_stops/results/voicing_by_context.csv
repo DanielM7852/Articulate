@@ -1,0 +1,136 @@
+split,context,t_ms,n,speakers,bal_acc_median,bal_acc_worst,voiced_recall_median,voiceless_recall_median
+context,"after s, before vowel",10,909,6,0.5000,0.5000,0.0000,1.0000
+context,before consonant,10,7470,7,0.6548,0.6122,0.7810,0.5410
+context,before pause,10,1371,7,0.6353,0.5357,0.5641,0.6771
+context,before vowel,10,8695,7,0.5673,0.5113,0.6636,0.3605
+before,after nasal/approximant,10,4179,7,0.5680,0.5412,0.8484,0.2381
+before,after pause,10,727,7,0.4802,0.3627,0.1034,0.8632
+before,after voiced obstruent,10,1301,7,0.5958,0.5756,0.4231,0.7579
+before,after voiceless sound,10,2805,7,0.5368,0.5114,0.1159,0.9749
+before,after vowel,10,9433,7,0.5781,0.5356,0.7480,0.3656
+context,"after s, before vowel",20,909,6,0.5000,0.4560,0.0312,1.0000
+context,before consonant,20,7470,7,0.6910,0.6530,0.6343,0.7684
+context,before pause,20,1371,7,0.6575,0.5665,0.5128,0.8111
+context,before vowel,20,8695,7,0.5846,0.5317,0.5239,0.6452
+before,after nasal/approximant,20,4179,7,0.6616,0.5738,0.8251,0.4982
+before,after pause,20,727,7,0.5291,0.4786,0.1176,0.9263
+before,after voiced obstruent,20,1301,7,0.6260,0.5603,0.3378,0.8696
+before,after voiceless sound,20,2805,7,0.5390,0.4860,0.1250,0.9632
+before,after vowel,20,9433,7,0.6297,0.5699,0.5081,0.6863
+context,"after s, before vowel",30,909,6,0.5188,0.4955,0.0813,0.9791
+context,before consonant,30,7470,7,0.7117,0.6658,0.5169,0.8833
+context,before pause,30,1371,7,0.6277,0.5095,0.4870,0.9000
+context,before vowel,30,8695,7,0.6872,0.5954,0.5064,0.8799
+before,after nasal/approximant,30,4179,7,0.7205,0.6459,0.7296,0.8132
+before,after pause,30,727,7,0.5479,0.4421,0.1765,0.9158
+before,after voiced obstruent,30,1301,7,0.6390,0.5808,0.3378,0.9271
+before,after voiceless sound,30,2805,7,0.5441,0.4847,0.1688,0.9320
+before,after vowel,30,9433,7,0.7072,0.6111,0.6453,0.9038
+context,"after s, before vowel",40,909,6,0.5011,0.4500,0.0750,0.9236
+context,before consonant,40,7470,7,0.7426,0.6598,0.5643,0.8386
+context,before pause,40,1371,7,0.6353,0.5497,0.3718,0.9000
+context,before vowel,40,8695,7,0.6881,0.6528,0.4835,0.8994
+before,after nasal/approximant,40,4179,7,0.7847,0.6256,0.6792,0.9058
+before,after pause,40,727,7,0.4995,0.4615,0.1042,0.9167
+before,after voiced obstruent,40,1301,7,0.6006,0.5234,0.2692,0.9072
+before,after voiceless sound,40,2805,7,0.5545,0.5178,0.1884,0.8903
+before,after vowel,40,9433,7,0.7538,0.7035,0.6553,0.8646
+context,"after s, before vowel",50,909,6,0.5779,0.4628,0.2562,0.9181
+context,before consonant,50,7470,7,0.7557,0.6291,0.5779,0.8804
+context,before pause,50,1371,7,0.6690,0.5400,0.4032,0.9293
+context,before vowel,50,8695,7,0.6778,0.5943,0.4743,0.8645
+before,after nasal/approximant,50,4179,7,0.6922,0.5959,0.4577,0.9267
+before,after pause,50,727,7,0.5033,0.4935,0.0833,0.9748
+before,after voiced obstruent,50,1301,7,0.5670,0.4827,0.2212,0.8854
+before,after voiceless sound,50,2805,7,0.5702,0.5046,0.2031,0.9212
+before,after vowel,50,9433,7,0.7977,0.6454,0.7016,0.8715
+context,"after s, before vowel",60,909,6,0.5871,0.5044,0.2562,0.9236
+context,before consonant,60,7470,7,0.7268,0.6026,0.5102,0.8935
+context,before pause,60,1371,7,0.6219,0.4383,0.2742,0.8939
+context,before vowel,60,8695,7,0.6284,0.6036,0.4406,0.8757
+before,after nasal/approximant,60,4179,7,0.6459,0.6249,0.4041,0.9286
+before,after pause,60,727,7,0.5622,0.4764,0.1628,0.9615
+before,after voiced obstruent,60,1301,7,0.5382,0.5037,0.1604,0.9032
+before,after voiceless sound,60,2805,7,0.5733,0.5153,0.2188,0.9279
+before,after vowel,60,9433,7,0.7615,0.5868,0.6008,0.8451
+context,"after s, before vowel",70,909,6,0.5400,0.4056,0.1292,0.9588
+context,before consonant,70,7470,7,0.6942,0.5823,0.4379,0.9072
+context,before pause,70,1371,7,0.5674,0.4579,0.2258,0.9141
+context,before vowel,70,8695,7,0.6257,0.5834,0.4215,0.8659
+before,after nasal/approximant,70,4179,7,0.6574,0.6118,0.4307,0.9160
+before,after pause,70,727,7,0.6014,0.5550,0.2979,0.9375
+before,after voiced obstruent,70,1301,7,0.5409,0.4931,0.1321,0.9140
+before,after voiceless sound,70,2805,7,0.5798,0.5246,0.1923,0.9280
+before,after vowel,70,9433,7,0.6831,0.5723,0.4758,0.8488
+context,"after s, before vowel",80,909,6,0.5393,0.4426,0.1771,0.8972
+context,before consonant,80,7470,7,0.6588,0.5758,0.3770,0.8965
+context,before pause,80,1371,7,0.5363,0.5016,0.1290,0.9242
+context,before vowel,80,8695,7,0.6602,0.5843,0.4319,0.8386
+before,after nasal/approximant,80,4179,7,0.6524,0.6204,0.4862,0.8718
+before,after pause,80,727,7,0.7241,0.6872,0.5833,0.9580
+before,after voiced obstruent,80,1301,7,0.5768,0.5245,0.2432,0.9565
+before,after voiceless sound,80,2805,7,0.6005,0.5641,0.2969,0.8963
+before,after vowel,80,9433,7,0.6295,0.5674,0.3770,0.8563
+context,"after s, before vowel",90,909,6,0.5012,0.4447,0.2250,0.6953
+context,before consonant,90,7470,7,0.6379,0.5910,0.3523,0.8919
+context,before pause,90,1371,7,0.5069,0.4720,0.1026,0.8971
+context,before vowel,90,8695,7,0.6678,0.5906,0.5000,0.7956
+before,after nasal/approximant,90,4179,7,0.6452,0.6209,0.5108,0.8089
+before,after pause,90,727,7,0.7816,0.7181,0.7021,0.9211
+before,after voiced obstruent,90,1301,7,0.6247,0.5525,0.3077,0.9271
+before,after voiceless sound,90,2805,7,0.5935,0.5440,0.3750,0.8012
+before,after vowel,90,9433,7,0.6099,0.5639,0.3589,0.8608
+context,"after s, before vowel",100,909,6,0.4845,0.4114,0.4688,0.4893
+context,before consonant,100,7470,7,0.6311,0.5978,0.3705,0.8721
+context,before pause,100,1371,7,0.5297,0.4928,0.1083,0.9510
+context,before vowel,100,8695,7,0.6542,0.6126,0.5893,0.7229
+before,after nasal/approximant,100,4179,7,0.6382,0.5937,0.5385,0.7122
+before,after pause,100,727,7,0.7752,0.6533,0.7647,0.7647
+before,after voiced obstruent,100,1301,7,0.6539,0.6014,0.4583,0.8842
+before,after voiceless sound,100,2805,7,0.5448,0.5088,0.5072,0.6715
+before,after vowel,100,9433,7,0.6282,0.5783,0.3894,0.8550
+context,"after s, before vowel",110,909,6,0.4645,0.4060,0.5694,0.3210
+context,before consonant,110,7470,7,0.6110,0.5932,0.3941,0.8219
+context,before pause,110,1371,7,0.5200,0.4988,0.1154,0.9130
+context,before vowel,110,8695,7,0.6478,0.6101,0.6740,0.6253
+before,after nasal/approximant,110,4179,7,0.5969,0.5800,0.5369,0.6475
+before,after pause,110,727,7,0.7111,0.5806,0.7021,0.6471
+before,after voiced obstruent,110,1301,7,0.7064,0.6381,0.5865,0.7938
+before,after voiceless sound,110,2805,7,0.5638,0.4712,0.6087,0.5215
+before,after vowel,110,9433,7,0.6322,0.6046,0.4775,0.7868
+context,"after s, before vowel",120,909,6,0.4375,0.3544,0.6667,0.2083
+context,before consonant,120,7470,7,0.6141,0.5761,0.4442,0.7808
+context,before pause,120,1371,7,0.5153,0.4939,0.1167,0.9239
+context,before vowel,120,8695,7,0.6323,0.6084,0.7311,0.5517
+before,after nasal/approximant,120,4179,7,0.5854,0.5449,0.5481,0.6187
+before,after pause,120,727,7,0.6056,0.5439,0.6667,0.5769
+before,after voiced obstruent,120,1301,7,0.6844,0.6382,0.7212,0.7184
+before,after voiceless sound,120,2805,7,0.5412,0.4800,0.7143,0.4169
+before,after vowel,120,9433,7,0.6276,0.5986,0.5271,0.7347
+context,"after s, before vowel",130,909,6,0.4656,0.3650,0.8042,0.1929
+context,before consonant,130,7470,7,0.6029,0.5670,0.4875,0.7184
+context,before pause,130,1371,7,0.5127,0.4754,0.1333,0.8922
+context,before vowel,130,8695,7,0.6112,0.5726,0.7587,0.4679
+before,after nasal/approximant,130,4179,7,0.5473,0.5058,0.5714,0.5396
+before,after pause,130,727,7,0.5520,0.4496,0.6596,0.4444
+before,after voiced obstruent,130,1301,7,0.6641,0.5437,0.7917,0.6042
+before,after voiceless sound,130,2805,7,0.5411,0.4557,0.7536,0.3534
+before,after vowel,130,9433,7,0.6308,0.5941,0.5949,0.6667
+context,"after s, before vowel",140,909,6,0.4821,0.4496,0.7750,0.2090
+context,before consonant,140,7470,7,0.5905,0.5597,0.5216,0.6560
+context,before pause,140,1371,7,0.5012,0.4495,0.1250,0.8696
+context,before vowel,140,8695,7,0.5931,0.5530,0.7903,0.4344
+before,after nasal/approximant,140,4179,7,0.5170,0.4632,0.5849,0.4604
+before,after pause,140,727,7,0.4997,0.3804,0.6429,0.3611
+before,after voiced obstruent,140,1301,7,0.6401,0.5485,0.8229,0.4792
+before,after voiceless sound,140,2805,7,0.5596,0.5103,0.7969,0.3354
+before,after vowel,140,9433,7,0.6248,0.5887,0.6360,0.6211
+context,"after s, before vowel",150,909,6,0.4477,0.4078,0.7639,0.2524
+context,before consonant,150,7470,7,0.5777,0.5442,0.5338,0.5830
+context,before pause,150,1371,7,0.4933,0.4253,0.1406,0.8480
+context,before vowel,150,8695,7,0.5527,0.5381,0.7509,0.3687
+before,after nasal/approximant,150,4179,7,0.5034,0.4769,0.5773,0.4460
+before,after pause,150,727,7,0.4758,0.2834,0.6837,0.2778
+before,after voiced obstruent,150,1301,7,0.6058,0.5292,0.7708,0.4272
+before,after voiceless sound,150,2805,7,0.5429,0.5012,0.7188,0.3292
+before,after vowel,150,9433,7,0.5896,0.5706,0.6145,0.5548

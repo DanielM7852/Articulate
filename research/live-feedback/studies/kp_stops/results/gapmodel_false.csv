@@ -1,0 +1,79 @@
+op,sound,false_gaps,minutes,per_min,per_min_median_spk,per_min_worst_spk,main_cmu,model
+balanced,vowel,2223,57.3533,38.7597,40.4009,48.1259,,rule
+balanced,nasal,1104,14.8850,74.1684,78.0649,112.5674,,rule
+balanced,approximant,986,16.6195,59.3278,60.6937,102.3620,,rule
+balanced,fricative,9288,32.8757,282.5191,285.1201,338.8034,,rule
+balanced,all four,13601,121.7335,111.7276,109.5675,132.5090,,rule
+balanced,phone s,2687,9.9532,269.9646,,,s,rule
+balanced,phone f,1618,3.9614,408.4385,,,f,rule
+balanced,phone z,1233,4.8568,253.8732,,,z,rule
+balanced,phone sh,1217,5.2761,230.6627,,,sh,rule
+balanced,phone dh,813,3.0196,269.2389,,,dh,rule
+balanced,phone v,710,1.8283,388.3354,,,v,rule
+balanced,phone n,670,8.8617,75.6060,,,n,rule
+balanced,phone hh,512,2.6875,190.5091,,,hh,rule
+budget,vowel,183,57.3533,3.1907,0.5200,11.0669,,rule
+budget,nasal,62,14.8850,4.1653,0.0000,23.1756,,rule
+budget,approximant,45,16.6195,2.7077,0.4230,13.6384,,rule
+budget,fricative,201,32.8757,6.1139,0.0000,14.8748,,rule
+budget,all four,491,121.7335,4.0334,0.3031,13.6479,,rule
+budget,phone dh,104,3.0196,34.4414,,,dh,rule
+budget,phone ae,85,5.8827,14.4492,,,ae,rule
+budget,phone th,38,1.0552,36.0124,,,th,rule
+budget,phone n,37,8.8617,4.1753,,,n,rule
+budget,phone z,25,4.8568,5.1475,,,z,rule
+budget,phone l,23,6.3445,3.6252,,,l,rule
+budget,phone er,22,4.9682,4.4282,,,er,rule
+budget,phone w,18,3.8713,4.6496,,,w,rule
+10 per min,vowel,370,57.3533,6.4512,5.1365,18.2671,,lr
+10 per min,nasal,262,14.8850,17.6016,4.2619,98.3782,,lr
+10 per min,approximant,181,16.6195,10.8908,6.9716,41.3551,,lr
+10 per min,fricative,675,32.8757,20.5319,23.8154,64.5002,,lr
+10 per min,all four,1488,121.7335,12.2234,10.1644,44.1697,,lr
+10 per min,phone dh,277,3.0196,91.7333,,,dh,lr
+10 per min,phone n,164,8.8617,18.5065,,,n,lr
+10 per min,phone th,149,1.0552,141.2065,,,th,lr
+10 per min,phone ae,110,5.8827,18.6990,,,ae,lr
+10 per min,phone z,102,4.8568,21.0017,,,z,lr
+10 per min,phone w,75,3.8713,19.3734,,,w,lr
+10 per min,phone l,68,6.3445,10.7179,,,l,lr
+10 per min,phone m,66,4.1196,16.0208,,,m,lr
+3 per min,vowel,136,57.3533,2.3713,0.9729,9.0995,,lr
+3 per min,nasal,48,14.8850,3.2247,0.4735,18.4459,,lr
+3 per min,approximant,52,16.6195,3.1288,0.0000,13.1124,,lr
+3 per min,fricative,261,32.8757,7.9390,3.6995,30.4781,,lr
+3 per min,all four,497,121.7335,4.0827,1.7841,14.1442,,lr
+3 per min,phone dh,111,3.0196,36.7596,,,dh,lr
+3 per min,phone th,57,1.0552,54.0186,,,th,lr
+3 per min,phone ae,47,5.8827,7.9896,,,ae,lr
+3 per min,phone z,43,4.8568,8.8536,,,z,lr
+3 per min,phone w,31,3.8713,8.0077,,,w,lr
+3 per min,phone n,30,8.8617,3.3853,,,n,lr
+3 per min,phone ih,28,5.8724,4.7680,,,ih,lr
+3 per min,phone s,24,9.9532,2.4113,,,s,lr
+10 per min,vowel,276,57.3533,4.8123,4.7357,8.9990,,mlp
+10 per min,nasal,151,14.8850,10.1444,5.6825,32.6351,,mlp
+10 per min,approximant,130,16.6195,7.8221,7.9191,23.9840,,mlp
+10 per min,fricative,701,32.8757,21.3228,30.8746,46.4748,,mlp
+10 per min,all four,1258,121.7335,10.3340,13.9546,18.2715,,mlp
+10 per min,phone dh,324,3.0196,107.2982,,,dh,mlp
+10 per min,phone th,161,1.0552,152.5788,,,th,mlp
+10 per min,phone n,92,8.8617,10.3817,,,n,mlp
+10 per min,phone ae,75,5.8827,12.7493,,,ae,mlp
+10 per min,phone v,66,1.8283,36.0988,,,v,mlp
+10 per min,phone z,56,4.8568,11.5303,,,z,mlp
+10 per min,phone r,50,5.2694,9.4887,,,r,mlp
+10 per min,phone w,48,3.8713,12.3990,,,w,mlp
+3 per min,vowel,108,57.3533,1.8831,1.6237,5.9797,,mlp
+3 per min,nasal,31,14.8850,2.0826,0.9471,5.6757,,mlp
+3 per min,approximant,39,16.6195,2.3466,2.6397,6.2815,,mlp
+3 per min,fricative,331,32.8757,10.0682,15.9540,20.3188,,mlp
+3 per min,all four,509,121.7335,4.1813,5.7214,9.2140,,mlp
+3 per min,phone dh,168,3.0196,55.6361,,,dh,mlp
+3 per min,phone th,100,1.0552,94.7694,,,th,mlp
+3 per min,phone ae,27,5.8827,4.5898,,,ae,mlp
+3 per min,phone ih,23,5.8724,3.9166,,,ih,mlp
+3 per min,phone w,17,3.8713,4.3913,,,w,mlp
+3 per min,phone m,17,4.1196,4.1266,,,m,mlp
+3 per min,phone s,17,9.9532,1.7080,,,s,mlp
+3 per min,phone z,17,4.8568,3.5003,,,z,mlp

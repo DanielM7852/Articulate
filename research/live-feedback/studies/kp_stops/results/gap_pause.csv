@@ -1,0 +1,21 @@
+op,what,n,censored_at_clip_end,p50_ms,p90_ms,p95_ms,p99_ms,latency_into_pause_med_ms,share
+balanced,marker run: affricate closure,812,0,50.0000,110.0000,140.0000,210.0000,,
+balanced,marker run: other,12745,99,40.0000,130.0000,160.0000,260.0000,,
+balanced,marker run: pause (leading),2732,0,50.0000,160.0000,170.0000,170.0000,0.0000,
+balanced,marker run: pause (mid),1375,697,150.0000,350.0000,431.0000,575.0000,-25.0000,
+balanced,marker run: pause (trailing),1535,1529,65.0000,170.0000,190.0000,206.0000,-32.0000,
+balanced,marker run: stop before a pause,983,613,150.0000,350.0000,411.0000,503.0000,-75.0000,
+balanced,marker run: stop closure,11489,31,70.0000,130.0000,150.0000,220.0000,,
+balanced,label: stop/affricate duration,19510,0,75.0000,130.0000,150.0000,190.0000,,
+balanced,label: mid-utterance pause duration,3565,0,50.0000,220.0000,439.0000,990.0000,,
+balanced,mid-utterance pauses where the marker newly comes on,3565,0,,,,,-5.0000,0.4376
+budget,marker run: affricate closure,51,0,20.0000,50.0000,65.0000,90.0000,,
+budget,marker run: other,1591,526,20.0000,60.0000,108.0000,220.0000,,
+budget,marker run: pause (leading),2356,0,30.0000,30.0000,30.0000,30.0000,0.0000,
+budget,marker run: pause (mid),126,13,80.0000,190.0000,240.0000,319.0000,92.0000,
+budget,marker run: pause (trailing),686,656,30.0000,83.0000,121.0000,166.0000,75.0000,
+budget,marker run: stop before a pause,38,0,30.0000,39.0000,113.0000,130.0000,0.0000,
+budget,marker run: stop closure,1402,0,20.0000,50.0000,60.0000,120.0000,,
+budget,label: stop/affricate duration,19510,0,75.0000,130.0000,150.0000,190.0000,,
+budget,label: mid-utterance pause duration,3565,0,50.0000,220.0000,439.0000,990.0000,,
+budget,mid-utterance pauses where the marker newly comes on,3565,0,,,,,28.0000,0.0687

@@ -1,0 +1,11 @@
+{
+ "rule_cal_rederivation_agreement": {
+  "awb": 1.0,
+  "bdl": 1.0,
+  "clb": 1.0,
+  "jmk": 1.0,
+  "ksp": 1.0,
+  "rms": 1.0,
+  "slt": 1.0
+ }
+}

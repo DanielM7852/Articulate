@@ -1,0 +1,457 @@
+system,speaker,group,value,count,of,share
+lr,all,stops where both answer,disagree,368,843,0.4365
+lr,all,when they disagree,classifier matches label,0,368,0.0000
+lr,all,when they disagree,router matches label,367,368,0.9973
+lr,all,when they disagree,neither,1,368,0.0027
+lr,all,marks on stops,confirmed by router,475,863,0.5504
+lr,all,marks on stops,overturned (router says another of k p t),368,863,0.4264
+lr,all,marks on stops,never confirmed (router says none of k p t),20,863,0.0232
+lr,all,correct marks on stops,confirmed by router,475,488,0.9734
+lr,all,correct marks on stops,overturned (router says another of k p t),0,488,0.0000
+lr,all,correct marks on stops,never confirmed (router says none of k p t),13,488,0.0266
+lr,all,wrong marks on stops,confirmed by router,0,375,0.0000
+lr,all,wrong marks on stops,overturned (router says another of k p t),368,375,0.9813
+lr,all,wrong marks on stops,never confirmed (router says none of k p t),7,375,0.0187
+lr,all,false-fire marks,router shows same letter within 100 ms,20,1247,0.0160
+lr,all,false-fire marks,router shows only another of k p t within 100 ms,15,1247,0.0120
+lr,all,false-fire marks,never confirmed (no router k p t within 100 ms),1212,1247,0.9719
+lr,all,all marks,flips to another letter by itself,2,2110,0.0009
+lr,all,marks on stops,flips to another letter by itself,2,863,0.0023
+lr,all,marks on stops,"flips, first letter was wrong and flip is the label",0,863,0.0000
+lr,awb,stops where both answer,disagree,1,1,1.0000
+lr,awb,when they disagree,classifier matches label,0,1,0.0000
+lr,awb,when they disagree,router matches label,1,1,1.0000
+lr,awb,when they disagree,neither,0,1,0.0000
+lr,awb,marks on stops,confirmed by router,0,1,0.0000
+lr,awb,marks on stops,overturned (router says another of k p t),1,1,1.0000
+lr,awb,marks on stops,never confirmed (router says none of k p t),0,1,0.0000
+lr,awb,correct marks on stops,confirmed by router,0,0,
+lr,awb,correct marks on stops,overturned (router says another of k p t),0,0,
+lr,awb,correct marks on stops,never confirmed (router says none of k p t),0,0,
+lr,awb,wrong marks on stops,confirmed by router,0,1,0.0000
+lr,awb,wrong marks on stops,overturned (router says another of k p t),1,1,1.0000
+lr,awb,wrong marks on stops,never confirmed (router says none of k p t),0,1,0.0000
+lr,awb,false-fire marks,router shows same letter within 100 ms,0,2,0.0000
+lr,awb,false-fire marks,router shows only another of k p t within 100 ms,0,2,0.0000
+lr,awb,false-fire marks,never confirmed (no router k p t within 100 ms),2,2,1.0000
+lr,awb,all marks,flips to another letter by itself,0,3,0.0000
+lr,awb,marks on stops,flips to another letter by itself,0,1,0.0000
+lr,awb,marks on stops,"flips, first letter was wrong and flip is the label",0,1,0.0000
+lr,bdl,stops where both answer,disagree,2,40,0.0500
+lr,bdl,when they disagree,classifier matches label,0,2,0.0000
+lr,bdl,when they disagree,router matches label,2,2,1.0000
+lr,bdl,when they disagree,neither,0,2,0.0000
+lr,bdl,marks on stops,confirmed by router,38,43,0.8837
+lr,bdl,marks on stops,overturned (router says another of k p t),2,43,0.0465
+lr,bdl,marks on stops,never confirmed (router says none of k p t),3,43,0.0698
+lr,bdl,correct marks on stops,confirmed by router,38,41,0.9268
+lr,bdl,correct marks on stops,overturned (router says another of k p t),0,41,0.0000
+lr,bdl,correct marks on stops,never confirmed (router says none of k p t),3,41,0.0732
+lr,bdl,wrong marks on stops,confirmed by router,0,2,0.0000
+lr,bdl,wrong marks on stops,overturned (router says another of k p t),2,2,1.0000
+lr,bdl,wrong marks on stops,never confirmed (router says none of k p t),0,2,0.0000
+lr,bdl,false-fire marks,router shows same letter within 100 ms,2,91,0.0220
+lr,bdl,false-fire marks,router shows only another of k p t within 100 ms,0,91,0.0000
+lr,bdl,false-fire marks,never confirmed (no router k p t within 100 ms),89,91,0.9780
+lr,bdl,all marks,flips to another letter by itself,0,134,0.0000
+lr,bdl,marks on stops,flips to another letter by itself,0,43,0.0000
+lr,bdl,marks on stops,"flips, first letter was wrong and flip is the label",0,43,0.0000
+lr,clb,stops where both answer,disagree,9,26,0.3462
+lr,clb,when they disagree,classifier matches label,0,9,0.0000
+lr,clb,when they disagree,router matches label,9,9,1.0000
+lr,clb,when they disagree,neither,0,9,0.0000
+lr,clb,marks on stops,confirmed by router,17,26,0.6538
+lr,clb,marks on stops,overturned (router says another of k p t),9,26,0.3462
+lr,clb,marks on stops,never confirmed (router says none of k p t),0,26,0.0000
+lr,clb,correct marks on stops,confirmed by router,17,17,1.0000
+lr,clb,correct marks on stops,overturned (router says another of k p t),0,17,0.0000
+lr,clb,correct marks on stops,never confirmed (router says none of k p t),0,17,0.0000
+lr,clb,wrong marks on stops,confirmed by router,0,9,0.0000
+lr,clb,wrong marks on stops,overturned (router says another of k p t),9,9,1.0000
+lr,clb,wrong marks on stops,never confirmed (router says none of k p t),0,9,0.0000
+lr,clb,false-fire marks,router shows same letter within 100 ms,0,57,0.0000
+lr,clb,false-fire marks,router shows only another of k p t within 100 ms,0,57,0.0000
+lr,clb,false-fire marks,never confirmed (no router k p t within 100 ms),57,57,1.0000
+lr,clb,all marks,flips to another letter by itself,0,83,0.0000
+lr,clb,marks on stops,flips to another letter by itself,0,26,0.0000
+lr,clb,marks on stops,"flips, first letter was wrong and flip is the label",0,26,0.0000
+lr,jmk,stops where both answer,disagree,192,400,0.4800
+lr,jmk,when they disagree,classifier matches label,0,192,0.0000
+lr,jmk,when they disagree,router matches label,191,192,0.9948
+lr,jmk,when they disagree,neither,1,192,0.0052
+lr,jmk,marks on stops,confirmed by router,208,409,0.5086
+lr,jmk,marks on stops,overturned (router says another of k p t),192,409,0.4694
+lr,jmk,marks on stops,never confirmed (router says none of k p t),9,409,0.0220
+lr,jmk,correct marks on stops,confirmed by router,208,213,0.9765
+lr,jmk,correct marks on stops,overturned (router says another of k p t),0,213,0.0000
+lr,jmk,correct marks on stops,never confirmed (router says none of k p t),5,213,0.0235
+lr,jmk,wrong marks on stops,confirmed by router,0,196,0.0000
+lr,jmk,wrong marks on stops,overturned (router says another of k p t),192,196,0.9796
+lr,jmk,wrong marks on stops,never confirmed (router says none of k p t),4,196,0.0204
+lr,jmk,false-fire marks,router shows same letter within 100 ms,13,680,0.0191
+lr,jmk,false-fire marks,router shows only another of k p t within 100 ms,11,680,0.0162
+lr,jmk,false-fire marks,never confirmed (no router k p t within 100 ms),656,680,0.9647
+lr,jmk,all marks,flips to another letter by itself,1,1089,0.0009
+lr,jmk,marks on stops,flips to another letter by itself,1,409,0.0024
+lr,jmk,marks on stops,"flips, first letter was wrong and flip is the label",0,409,0.0000
+lr,ksp,stops where both answer,disagree,4,15,0.2667
+lr,ksp,when they disagree,classifier matches label,0,4,0.0000
+lr,ksp,when they disagree,router matches label,4,4,1.0000
+lr,ksp,when they disagree,neither,0,4,0.0000
+lr,ksp,marks on stops,confirmed by router,11,15,0.7333
+lr,ksp,marks on stops,overturned (router says another of k p t),4,15,0.2667
+lr,ksp,marks on stops,never confirmed (router says none of k p t),0,15,0.0000
+lr,ksp,correct marks on stops,confirmed by router,11,11,1.0000
+lr,ksp,correct marks on stops,overturned (router says another of k p t),0,11,0.0000
+lr,ksp,correct marks on stops,never confirmed (router says none of k p t),0,11,0.0000
+lr,ksp,wrong marks on stops,confirmed by router,0,4,0.0000
+lr,ksp,wrong marks on stops,overturned (router says another of k p t),4,4,1.0000
+lr,ksp,wrong marks on stops,never confirmed (router says none of k p t),0,4,0.0000
+lr,ksp,false-fire marks,router shows same letter within 100 ms,0,12,0.0000
+lr,ksp,false-fire marks,router shows only another of k p t within 100 ms,0,12,0.0000
+lr,ksp,false-fire marks,never confirmed (no router k p t within 100 ms),12,12,1.0000
+lr,ksp,all marks,flips to another letter by itself,0,27,0.0000
+lr,ksp,marks on stops,flips to another letter by itself,0,15,0.0000
+lr,ksp,marks on stops,"flips, first letter was wrong and flip is the label",0,15,0.0000
+lr,rms,stops where both answer,disagree,19,52,0.3654
+lr,rms,when they disagree,classifier matches label,0,19,0.0000
+lr,rms,when they disagree,router matches label,19,19,1.0000
+lr,rms,when they disagree,neither,0,19,0.0000
+lr,rms,marks on stops,confirmed by router,33,54,0.6111
+lr,rms,marks on stops,overturned (router says another of k p t),19,54,0.3519
+lr,rms,marks on stops,never confirmed (router says none of k p t),2,54,0.0370
+lr,rms,correct marks on stops,confirmed by router,33,33,1.0000
+lr,rms,correct marks on stops,overturned (router says another of k p t),0,33,0.0000
+lr,rms,correct marks on stops,never confirmed (router says none of k p t),0,33,0.0000
+lr,rms,wrong marks on stops,confirmed by router,0,21,0.0000
+lr,rms,wrong marks on stops,overturned (router says another of k p t),19,21,0.9048
+lr,rms,wrong marks on stops,never confirmed (router says none of k p t),2,21,0.0952
+lr,rms,false-fire marks,router shows same letter within 100 ms,0,90,0.0000
+lr,rms,false-fire marks,router shows only another of k p t within 100 ms,1,90,0.0111
+lr,rms,false-fire marks,never confirmed (no router k p t within 100 ms),89,90,0.9889
+lr,rms,all marks,flips to another letter by itself,0,144,0.0000
+lr,rms,marks on stops,flips to another letter by itself,0,54,0.0000
+lr,rms,marks on stops,"flips, first letter was wrong and flip is the label",0,54,0.0000
+lr,slt,stops where both answer,disagree,141,309,0.4563
+lr,slt,when they disagree,classifier matches label,0,141,0.0000
+lr,slt,when they disagree,router matches label,141,141,1.0000
+lr,slt,when they disagree,neither,0,141,0.0000
+lr,slt,marks on stops,confirmed by router,168,315,0.5333
+lr,slt,marks on stops,overturned (router says another of k p t),141,315,0.4476
+lr,slt,marks on stops,never confirmed (router says none of k p t),6,315,0.0190
+lr,slt,correct marks on stops,confirmed by router,168,173,0.9711
+lr,slt,correct marks on stops,overturned (router says another of k p t),0,173,0.0000
+lr,slt,correct marks on stops,never confirmed (router says none of k p t),5,173,0.0289
+lr,slt,wrong marks on stops,confirmed by router,0,142,0.0000
+lr,slt,wrong marks on stops,overturned (router says another of k p t),141,142,0.9930
+lr,slt,wrong marks on stops,never confirmed (router says none of k p t),1,142,0.0070
+lr,slt,false-fire marks,router shows same letter within 100 ms,5,315,0.0159
+lr,slt,false-fire marks,router shows only another of k p t within 100 ms,3,315,0.0095
+lr,slt,false-fire marks,never confirmed (no router k p t within 100 ms),307,315,0.9746
+lr,slt,all marks,flips to another letter by itself,1,630,0.0016
+lr,slt,marks on stops,flips to another letter by itself,1,315,0.0032
+lr,slt,marks on stops,"flips, first letter was wrong and flip is the label",0,315,0.0000
+mlp,all,stops where both answer,disagree,240,2047,0.1172
+mlp,all,when they disagree,classifier matches label,5,240,0.0208
+mlp,all,when they disagree,router matches label,234,240,0.9750
+mlp,all,when they disagree,neither,1,240,0.0042
+mlp,all,marks on stops,confirmed by router,1807,2103,0.8592
+mlp,all,marks on stops,overturned (router says another of k p t),240,2103,0.1141
+mlp,all,marks on stops,never confirmed (router says none of k p t),56,2103,0.0266
+mlp,all,correct marks on stops,confirmed by router,1798,1853,0.9703
+mlp,all,correct marks on stops,overturned (router says another of k p t),5,1853,0.0027
+mlp,all,correct marks on stops,never confirmed (router says none of k p t),50,1853,0.0270
+mlp,all,wrong marks on stops,confirmed by router,9,250,0.0360
+mlp,all,wrong marks on stops,overturned (router says another of k p t),235,250,0.9400
+mlp,all,wrong marks on stops,never confirmed (router says none of k p t),6,250,0.0240
+mlp,all,false-fire marks,router shows same letter within 100 ms,97,610,0.1590
+mlp,all,false-fire marks,router shows only another of k p t within 100 ms,14,610,0.0230
+mlp,all,false-fire marks,never confirmed (no router k p t within 100 ms),499,610,0.8180
+mlp,all,all marks,flips to another letter by itself,12,2713,0.0044
+mlp,all,marks on stops,flips to another letter by itself,11,2103,0.0052
+mlp,all,marks on stops,"flips, first letter was wrong and flip is the label",4,2103,0.0019
+mlp,awb,stops where both answer,disagree,4,25,0.1600
+mlp,awb,when they disagree,classifier matches label,0,4,0.0000
+mlp,awb,when they disagree,router matches label,4,4,1.0000
+mlp,awb,when they disagree,neither,0,4,0.0000
+mlp,awb,marks on stops,confirmed by router,21,26,0.8077
+mlp,awb,marks on stops,overturned (router says another of k p t),4,26,0.1538
+mlp,awb,marks on stops,never confirmed (router says none of k p t),1,26,0.0385
+mlp,awb,correct marks on stops,confirmed by router,21,22,0.9545
+mlp,awb,correct marks on stops,overturned (router says another of k p t),0,22,0.0000
+mlp,awb,correct marks on stops,never confirmed (router says none of k p t),1,22,0.0455
+mlp,awb,wrong marks on stops,confirmed by router,0,4,0.0000
+mlp,awb,wrong marks on stops,overturned (router says another of k p t),4,4,1.0000
+mlp,awb,wrong marks on stops,never confirmed (router says none of k p t),0,4,0.0000
+mlp,awb,false-fire marks,router shows same letter within 100 ms,2,27,0.0741
+mlp,awb,false-fire marks,router shows only another of k p t within 100 ms,0,27,0.0000
+mlp,awb,false-fire marks,never confirmed (no router k p t within 100 ms),25,27,0.9259
+mlp,awb,all marks,flips to another letter by itself,0,53,0.0000
+mlp,awb,marks on stops,flips to another letter by itself,0,26,0.0000
+mlp,awb,marks on stops,"flips, first letter was wrong and flip is the label",0,26,0.0000
+mlp,bdl,stops where both answer,disagree,23,352,0.0653
+mlp,bdl,when they disagree,classifier matches label,0,23,0.0000
+mlp,bdl,when they disagree,router matches label,23,23,1.0000
+mlp,bdl,when they disagree,neither,0,23,0.0000
+mlp,bdl,marks on stops,confirmed by router,329,361,0.9114
+mlp,bdl,marks on stops,overturned (router says another of k p t),23,361,0.0637
+mlp,bdl,marks on stops,never confirmed (router says none of k p t),9,361,0.0249
+mlp,bdl,correct marks on stops,confirmed by router,327,336,0.9732
+mlp,bdl,correct marks on stops,overturned (router says another of k p t),0,336,0.0000
+mlp,bdl,correct marks on stops,never confirmed (router says none of k p t),9,336,0.0268
+mlp,bdl,wrong marks on stops,confirmed by router,2,25,0.0800
+mlp,bdl,wrong marks on stops,overturned (router says another of k p t),23,25,0.9200
+mlp,bdl,wrong marks on stops,never confirmed (router says none of k p t),0,25,0.0000
+mlp,bdl,false-fire marks,router shows same letter within 100 ms,12,83,0.1446
+mlp,bdl,false-fire marks,router shows only another of k p t within 100 ms,2,83,0.0241
+mlp,bdl,false-fire marks,never confirmed (no router k p t within 100 ms),69,83,0.8313
+mlp,bdl,all marks,flips to another letter by itself,0,444,0.0000
+mlp,bdl,marks on stops,flips to another letter by itself,0,361,0.0000
+mlp,bdl,marks on stops,"flips, first letter was wrong and flip is the label",0,361,0.0000
+mlp,clb,stops where both answer,disagree,6,83,0.0723
+mlp,clb,when they disagree,classifier matches label,0,6,0.0000
+mlp,clb,when they disagree,router matches label,6,6,1.0000
+mlp,clb,when they disagree,neither,0,6,0.0000
+mlp,clb,marks on stops,confirmed by router,77,85,0.9059
+mlp,clb,marks on stops,overturned (router says another of k p t),6,85,0.0706
+mlp,clb,marks on stops,never confirmed (router says none of k p t),2,85,0.0235
+mlp,clb,correct marks on stops,confirmed by router,77,79,0.9747
+mlp,clb,correct marks on stops,overturned (router says another of k p t),0,79,0.0000
+mlp,clb,correct marks on stops,never confirmed (router says none of k p t),2,79,0.0253
+mlp,clb,wrong marks on stops,confirmed by router,0,6,0.0000
+mlp,clb,wrong marks on stops,overturned (router says another of k p t),6,6,1.0000
+mlp,clb,wrong marks on stops,never confirmed (router says none of k p t),0,6,0.0000
+mlp,clb,false-fire marks,router shows same letter within 100 ms,2,19,0.1053
+mlp,clb,false-fire marks,router shows only another of k p t within 100 ms,0,19,0.0000
+mlp,clb,false-fire marks,never confirmed (no router k p t within 100 ms),17,19,0.8947
+mlp,clb,all marks,flips to another letter by itself,0,104,0.0000
+mlp,clb,marks on stops,flips to another letter by itself,0,85,0.0000
+mlp,clb,marks on stops,"flips, first letter was wrong and flip is the label",0,85,0.0000
+mlp,jmk,stops where both answer,disagree,61,599,0.1018
+mlp,jmk,when they disagree,classifier matches label,3,61,0.0492
+mlp,jmk,when they disagree,router matches label,57,61,0.9344
+mlp,jmk,when they disagree,neither,1,61,0.0164
+mlp,jmk,marks on stops,confirmed by router,538,615,0.8748
+mlp,jmk,marks on stops,overturned (router says another of k p t),61,615,0.0992
+mlp,jmk,marks on stops,never confirmed (router says none of k p t),16,615,0.0260
+mlp,jmk,correct marks on stops,confirmed by router,536,550,0.9745
+mlp,jmk,correct marks on stops,overturned (router says another of k p t),3,550,0.0055
+mlp,jmk,correct marks on stops,never confirmed (router says none of k p t),11,550,0.0200
+mlp,jmk,wrong marks on stops,confirmed by router,2,65,0.0308
+mlp,jmk,wrong marks on stops,overturned (router says another of k p t),58,65,0.8923
+mlp,jmk,wrong marks on stops,never confirmed (router says none of k p t),5,65,0.0769
+mlp,jmk,false-fire marks,router shows same letter within 100 ms,31,259,0.1197
+mlp,jmk,false-fire marks,router shows only another of k p t within 100 ms,6,259,0.0232
+mlp,jmk,false-fire marks,never confirmed (no router k p t within 100 ms),222,259,0.8571
+mlp,jmk,all marks,flips to another letter by itself,6,874,0.0069
+mlp,jmk,marks on stops,flips to another letter by itself,6,615,0.0098
+mlp,jmk,marks on stops,"flips, first letter was wrong and flip is the label",1,615,0.0016
+mlp,ksp,stops where both answer,disagree,25,275,0.0909
+mlp,ksp,when they disagree,classifier matches label,1,25,0.0400
+mlp,ksp,when they disagree,router matches label,24,25,0.9600
+mlp,ksp,when they disagree,neither,0,25,0.0000
+mlp,ksp,marks on stops,confirmed by router,250,279,0.8961
+mlp,ksp,marks on stops,overturned (router says another of k p t),25,279,0.0896
+mlp,ksp,marks on stops,never confirmed (router says none of k p t),4,279,0.0143
+mlp,ksp,correct marks on stops,confirmed by router,247,252,0.9802
+mlp,ksp,correct marks on stops,overturned (router says another of k p t),1,252,0.0040
+mlp,ksp,correct marks on stops,never confirmed (router says none of k p t),4,252,0.0159
+mlp,ksp,wrong marks on stops,confirmed by router,3,27,0.1111
+mlp,ksp,wrong marks on stops,overturned (router says another of k p t),24,27,0.8889
+mlp,ksp,wrong marks on stops,never confirmed (router says none of k p t),0,27,0.0000
+mlp,ksp,false-fire marks,router shows same letter within 100 ms,29,67,0.4328
+mlp,ksp,false-fire marks,router shows only another of k p t within 100 ms,4,67,0.0597
+mlp,ksp,false-fire marks,never confirmed (no router k p t within 100 ms),34,67,0.5075
+mlp,ksp,all marks,flips to another letter by itself,1,346,0.0029
+mlp,ksp,marks on stops,flips to another letter by itself,1,279,0.0036
+mlp,ksp,marks on stops,"flips, first letter was wrong and flip is the label",1,279,0.0036
+mlp,rms,stops where both answer,disagree,26,316,0.0823
+mlp,rms,when they disagree,classifier matches label,0,26,0.0000
+mlp,rms,when they disagree,router matches label,26,26,1.0000
+mlp,rms,when they disagree,neither,0,26,0.0000
+mlp,rms,marks on stops,confirmed by router,290,316,0.9177
+mlp,rms,marks on stops,overturned (router says another of k p t),26,316,0.0823
+mlp,rms,marks on stops,never confirmed (router says none of k p t),0,316,0.0000
+mlp,rms,correct marks on stops,confirmed by router,290,290,1.0000
+mlp,rms,correct marks on stops,overturned (router says another of k p t),0,290,0.0000
+mlp,rms,correct marks on stops,never confirmed (router says none of k p t),0,290,0.0000
+mlp,rms,wrong marks on stops,confirmed by router,0,26,0.0000
+mlp,rms,wrong marks on stops,overturned (router says another of k p t),26,26,1.0000
+mlp,rms,wrong marks on stops,never confirmed (router says none of k p t),0,26,0.0000
+mlp,rms,false-fire marks,router shows same letter within 100 ms,11,47,0.2340
+mlp,rms,false-fire marks,router shows only another of k p t within 100 ms,0,47,0.0000
+mlp,rms,false-fire marks,never confirmed (no router k p t within 100 ms),36,47,0.7660
+mlp,rms,all marks,flips to another letter by itself,1,363,0.0028
+mlp,rms,marks on stops,flips to another letter by itself,1,316,0.0032
+mlp,rms,marks on stops,"flips, first letter was wrong and flip is the label",1,316,0.0032
+mlp,slt,stops where both answer,disagree,95,397,0.2393
+mlp,slt,when they disagree,classifier matches label,1,95,0.0105
+mlp,slt,when they disagree,router matches label,94,95,0.9895
+mlp,slt,when they disagree,neither,0,95,0.0000
+mlp,slt,marks on stops,confirmed by router,302,421,0.7173
+mlp,slt,marks on stops,overturned (router says another of k p t),95,421,0.2257
+mlp,slt,marks on stops,never confirmed (router says none of k p t),24,421,0.0570
+mlp,slt,correct marks on stops,confirmed by router,300,324,0.9259
+mlp,slt,correct marks on stops,overturned (router says another of k p t),1,324,0.0031
+mlp,slt,correct marks on stops,never confirmed (router says none of k p t),23,324,0.0710
+mlp,slt,wrong marks on stops,confirmed by router,2,97,0.0206
+mlp,slt,wrong marks on stops,overturned (router says another of k p t),94,97,0.9691
+mlp,slt,wrong marks on stops,never confirmed (router says none of k p t),1,97,0.0103
+mlp,slt,false-fire marks,router shows same letter within 100 ms,10,108,0.0926
+mlp,slt,false-fire marks,router shows only another of k p t within 100 ms,2,108,0.0185
+mlp,slt,false-fire marks,never confirmed (no router k p t within 100 ms),96,108,0.8889
+mlp,slt,all marks,flips to another letter by itself,4,529,0.0076
+mlp,slt,marks on stops,flips to another letter by itself,3,421,0.0071
+mlp,slt,marks on stops,"flips, first letter was wrong and flip is the label",1,421,0.0024
+mlp_eq,all,stops where both answer,disagree,233,2088,0.1116
+mlp_eq,all,when they disagree,classifier matches label,6,233,0.0258
+mlp_eq,all,when they disagree,router matches label,227,233,0.9742
+mlp_eq,all,when they disagree,neither,0,233,0.0000
+mlp_eq,all,marks on stops,confirmed by router,1855,2145,0.8648
+mlp_eq,all,marks on stops,overturned (router says another of k p t),233,2145,0.1086
+mlp_eq,all,marks on stops,never confirmed (router says none of k p t),57,2145,0.0266
+mlp_eq,all,correct marks on stops,confirmed by router,1850,1907,0.9701
+mlp_eq,all,correct marks on stops,overturned (router says another of k p t),6,1907,0.0031
+mlp_eq,all,correct marks on stops,never confirmed (router says none of k p t),51,1907,0.0267
+mlp_eq,all,wrong marks on stops,confirmed by router,5,238,0.0210
+mlp_eq,all,wrong marks on stops,overturned (router says another of k p t),227,238,0.9538
+mlp_eq,all,wrong marks on stops,never confirmed (router says none of k p t),6,238,0.0252
+mlp_eq,all,false-fire marks,router shows same letter within 100 ms,122,611,0.1997
+mlp_eq,all,false-fire marks,router shows only another of k p t within 100 ms,16,611,0.0262
+mlp_eq,all,false-fire marks,never confirmed (no router k p t within 100 ms),473,611,0.7741
+mlp_eq,all,all marks,flips to another letter by itself,4,2756,0.0015
+mlp_eq,all,marks on stops,flips to another letter by itself,4,2145,0.0019
+mlp_eq,all,marks on stops,"flips, first letter was wrong and flip is the label",3,2145,0.0014
+mlp_eq,awb,stops where both answer,disagree,0,11,0.0000
+mlp_eq,awb,when they disagree,classifier matches label,0,0,
+mlp_eq,awb,when they disagree,router matches label,0,0,
+mlp_eq,awb,when they disagree,neither,0,0,
+mlp_eq,awb,marks on stops,confirmed by router,11,12,0.9167
+mlp_eq,awb,marks on stops,overturned (router says another of k p t),0,12,0.0000
+mlp_eq,awb,marks on stops,never confirmed (router says none of k p t),1,12,0.0833
+mlp_eq,awb,correct marks on stops,confirmed by router,11,12,0.9167
+mlp_eq,awb,correct marks on stops,overturned (router says another of k p t),0,12,0.0000
+mlp_eq,awb,correct marks on stops,never confirmed (router says none of k p t),1,12,0.0833
+mlp_eq,awb,wrong marks on stops,confirmed by router,0,0,
+mlp_eq,awb,wrong marks on stops,overturned (router says another of k p t),0,0,
+mlp_eq,awb,wrong marks on stops,never confirmed (router says none of k p t),0,0,
+mlp_eq,awb,false-fire marks,router shows same letter within 100 ms,2,10,0.2000
+mlp_eq,awb,false-fire marks,router shows only another of k p t within 100 ms,0,10,0.0000
+mlp_eq,awb,false-fire marks,never confirmed (no router k p t within 100 ms),8,10,0.8000
+mlp_eq,awb,all marks,flips to another letter by itself,0,22,0.0000
+mlp_eq,awb,marks on stops,flips to another letter by itself,0,12,0.0000
+mlp_eq,awb,marks on stops,"flips, first letter was wrong and flip is the label",0,12,0.0000
+mlp_eq,bdl,stops where both answer,disagree,18,277,0.0650
+mlp_eq,bdl,when they disagree,classifier matches label,0,18,0.0000
+mlp_eq,bdl,when they disagree,router matches label,18,18,1.0000
+mlp_eq,bdl,when they disagree,neither,0,18,0.0000
+mlp_eq,bdl,marks on stops,confirmed by router,259,282,0.9184
+mlp_eq,bdl,marks on stops,overturned (router says another of k p t),18,282,0.0638
+mlp_eq,bdl,marks on stops,never confirmed (router says none of k p t),5,282,0.0177
+mlp_eq,bdl,correct marks on stops,confirmed by router,259,264,0.9811
+mlp_eq,bdl,correct marks on stops,overturned (router says another of k p t),0,264,0.0000
+mlp_eq,bdl,correct marks on stops,never confirmed (router says none of k p t),5,264,0.0189
+mlp_eq,bdl,wrong marks on stops,confirmed by router,0,18,0.0000
+mlp_eq,bdl,wrong marks on stops,overturned (router says another of k p t),18,18,1.0000
+mlp_eq,bdl,wrong marks on stops,never confirmed (router says none of k p t),0,18,0.0000
+mlp_eq,bdl,false-fire marks,router shows same letter within 100 ms,8,51,0.1569
+mlp_eq,bdl,false-fire marks,router shows only another of k p t within 100 ms,1,51,0.0196
+mlp_eq,bdl,false-fire marks,never confirmed (no router k p t within 100 ms),42,51,0.8235
+mlp_eq,bdl,all marks,flips to another letter by itself,0,333,0.0000
+mlp_eq,bdl,marks on stops,flips to another letter by itself,0,282,0.0000
+mlp_eq,bdl,marks on stops,"flips, first letter was wrong and flip is the label",0,282,0.0000
+mlp_eq,clb,stops where both answer,disagree,5,90,0.0556
+mlp_eq,clb,when they disagree,classifier matches label,0,5,0.0000
+mlp_eq,clb,when they disagree,router matches label,5,5,1.0000
+mlp_eq,clb,when they disagree,neither,0,5,0.0000
+mlp_eq,clb,marks on stops,confirmed by router,85,91,0.9341
+mlp_eq,clb,marks on stops,overturned (router says another of k p t),5,91,0.0549
+mlp_eq,clb,marks on stops,never confirmed (router says none of k p t),1,91,0.0110
+mlp_eq,clb,correct marks on stops,confirmed by router,85,86,0.9884
+mlp_eq,clb,correct marks on stops,overturned (router says another of k p t),0,86,0.0000
+mlp_eq,clb,correct marks on stops,never confirmed (router says none of k p t),1,86,0.0116
+mlp_eq,clb,wrong marks on stops,confirmed by router,0,5,0.0000
+mlp_eq,clb,wrong marks on stops,overturned (router says another of k p t),5,5,1.0000
+mlp_eq,clb,wrong marks on stops,never confirmed (router says none of k p t),0,5,0.0000
+mlp_eq,clb,false-fire marks,router shows same letter within 100 ms,1,15,0.0667
+mlp_eq,clb,false-fire marks,router shows only another of k p t within 100 ms,1,15,0.0667
+mlp_eq,clb,false-fire marks,never confirmed (no router k p t within 100 ms),13,15,0.8667
+mlp_eq,clb,all marks,flips to another letter by itself,0,106,0.0000
+mlp_eq,clb,marks on stops,flips to another letter by itself,0,91,0.0000
+mlp_eq,clb,marks on stops,"flips, first letter was wrong and flip is the label",0,91,0.0000
+mlp_eq,jmk,stops where both answer,disagree,51,625,0.0816
+mlp_eq,jmk,when they disagree,classifier matches label,4,51,0.0784
+mlp_eq,jmk,when they disagree,router matches label,47,51,0.9216
+mlp_eq,jmk,when they disagree,neither,0,51,0.0000
+mlp_eq,jmk,marks on stops,confirmed by router,574,642,0.8941
+mlp_eq,jmk,marks on stops,overturned (router says another of k p t),51,642,0.0794
+mlp_eq,jmk,marks on stops,never confirmed (router says none of k p t),17,642,0.0265
+mlp_eq,jmk,correct marks on stops,confirmed by router,572,591,0.9679
+mlp_eq,jmk,correct marks on stops,overturned (router says another of k p t),4,591,0.0068
+mlp_eq,jmk,correct marks on stops,never confirmed (router says none of k p t),15,591,0.0254
+mlp_eq,jmk,wrong marks on stops,confirmed by router,2,51,0.0392
+mlp_eq,jmk,wrong marks on stops,overturned (router says another of k p t),47,51,0.9216
+mlp_eq,jmk,wrong marks on stops,never confirmed (router says none of k p t),2,51,0.0392
+mlp_eq,jmk,false-fire marks,router shows same letter within 100 ms,56,298,0.1879
+mlp_eq,jmk,false-fire marks,router shows only another of k p t within 100 ms,8,298,0.0268
+mlp_eq,jmk,false-fire marks,never confirmed (no router k p t within 100 ms),234,298,0.7852
+mlp_eq,jmk,all marks,flips to another letter by itself,0,940,0.0000
+mlp_eq,jmk,marks on stops,flips to another letter by itself,0,642,0.0000
+mlp_eq,jmk,marks on stops,"flips, first letter was wrong and flip is the label",0,642,0.0000
+mlp_eq,ksp,stops where both answer,disagree,37,308,0.1201
+mlp_eq,ksp,when they disagree,classifier matches label,1,37,0.0270
+mlp_eq,ksp,when they disagree,router matches label,36,37,0.9730
+mlp_eq,ksp,when they disagree,neither,0,37,0.0000
+mlp_eq,ksp,marks on stops,confirmed by router,271,314,0.8631
+mlp_eq,ksp,marks on stops,overturned (router says another of k p t),37,314,0.1178
+mlp_eq,ksp,marks on stops,never confirmed (router says none of k p t),6,314,0.0191
+mlp_eq,ksp,correct marks on stops,confirmed by router,269,275,0.9782
+mlp_eq,ksp,correct marks on stops,overturned (router says another of k p t),1,275,0.0036
+mlp_eq,ksp,correct marks on stops,never confirmed (router says none of k p t),5,275,0.0182
+mlp_eq,ksp,wrong marks on stops,confirmed by router,2,39,0.0513
+mlp_eq,ksp,wrong marks on stops,overturned (router says another of k p t),36,39,0.9231
+mlp_eq,ksp,wrong marks on stops,never confirmed (router says none of k p t),1,39,0.0256
+mlp_eq,ksp,false-fire marks,router shows same letter within 100 ms,35,83,0.4217
+mlp_eq,ksp,false-fire marks,router shows only another of k p t within 100 ms,4,83,0.0482
+mlp_eq,ksp,false-fire marks,never confirmed (no router k p t within 100 ms),44,83,0.5301
+mlp_eq,ksp,all marks,flips to another letter by itself,0,397,0.0000
+mlp_eq,ksp,marks on stops,flips to another letter by itself,0,314,0.0000
+mlp_eq,ksp,marks on stops,"flips, first letter was wrong and flip is the label",0,314,0.0000
+mlp_eq,rms,stops where both answer,disagree,25,356,0.0702
+mlp_eq,rms,when they disagree,classifier matches label,0,25,0.0000
+mlp_eq,rms,when they disagree,router matches label,25,25,1.0000
+mlp_eq,rms,when they disagree,neither,0,25,0.0000
+mlp_eq,rms,marks on stops,confirmed by router,331,361,0.9169
+mlp_eq,rms,marks on stops,overturned (router says another of k p t),25,361,0.0693
+mlp_eq,rms,marks on stops,never confirmed (router says none of k p t),5,361,0.0139
+mlp_eq,rms,correct marks on stops,confirmed by router,331,335,0.9881
+mlp_eq,rms,correct marks on stops,overturned (router says another of k p t),0,335,0.0000
+mlp_eq,rms,correct marks on stops,never confirmed (router says none of k p t),4,335,0.0119
+mlp_eq,rms,wrong marks on stops,confirmed by router,0,26,0.0000
+mlp_eq,rms,wrong marks on stops,overturned (router says another of k p t),25,26,0.9615
+mlp_eq,rms,wrong marks on stops,never confirmed (router says none of k p t),1,26,0.0385
+mlp_eq,rms,false-fire marks,router shows same letter within 100 ms,4,45,0.0889
+mlp_eq,rms,false-fire marks,router shows only another of k p t within 100 ms,0,45,0.0000
+mlp_eq,rms,false-fire marks,never confirmed (no router k p t within 100 ms),41,45,0.9111
+mlp_eq,rms,all marks,flips to another letter by itself,1,406,0.0025
+mlp_eq,rms,marks on stops,flips to another letter by itself,1,361,0.0028
+mlp_eq,rms,marks on stops,"flips, first letter was wrong and flip is the label",1,361,0.0028
+mlp_eq,slt,stops where both answer,disagree,97,421,0.2304
+mlp_eq,slt,when they disagree,classifier matches label,1,97,0.0103
+mlp_eq,slt,when they disagree,router matches label,96,97,0.9897
+mlp_eq,slt,when they disagree,neither,0,97,0.0000
+mlp_eq,slt,marks on stops,confirmed by router,324,443,0.7314
+mlp_eq,slt,marks on stops,overturned (router says another of k p t),97,443,0.2190
+mlp_eq,slt,marks on stops,never confirmed (router says none of k p t),22,443,0.0497
+mlp_eq,slt,correct marks on stops,confirmed by router,323,344,0.9390
+mlp_eq,slt,correct marks on stops,overturned (router says another of k p t),1,344,0.0029
+mlp_eq,slt,correct marks on stops,never confirmed (router says none of k p t),20,344,0.0581
+mlp_eq,slt,wrong marks on stops,confirmed by router,1,99,0.0101
+mlp_eq,slt,wrong marks on stops,overturned (router says another of k p t),96,99,0.9697
+mlp_eq,slt,wrong marks on stops,never confirmed (router says none of k p t),2,99,0.0202
+mlp_eq,slt,false-fire marks,router shows same letter within 100 ms,16,109,0.1468
+mlp_eq,slt,false-fire marks,router shows only another of k p t within 100 ms,2,109,0.0183
+mlp_eq,slt,false-fire marks,never confirmed (no router k p t within 100 ms),91,109,0.8349
+mlp_eq,slt,all marks,flips to another letter by itself,3,552,0.0054
+mlp_eq,slt,marks on stops,flips to another letter by itself,3,443,0.0068
+mlp_eq,slt,marks on stops,"flips, first letter was wrong and flip is the label",2,443,0.0045

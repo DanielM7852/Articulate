@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Speak · Articulate replay</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    :root {
+      font:
+        16px/1.45 system-ui,
+        sans-serif;
+      color: #1d233b;
+      background: #f5f6fa;
+      --ink: #171d36;
+      --purple: #5740c6;
+      --muted: #56617a;
+      --line: #dce0eb;
+    }
+    body {
+      margin: 0;
+    }
+    main {
+      max-width: 1120px;
+      margin: auto;
+      padding: 24px 32px 50px;
+    }
+    header,
+    .row,
+    .player,
+    .options,
+    .group,
+    .key,
+    .checks,
+    .brand,
+    .heading {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    header,
+    .row,
+    .heading {
+      justify-content: space-between;
+    }
+    header {
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .brand {
+      font-weight: 720;
+      color: var(--ink);
+      letter-spacing: -0.5px;
+      font-size: 20px;
+      gap: 9px;
+    }
+    .brand svg {
+      background: var(--purple);
+      padding: 5px;
+      border-radius: 10px;
+    }
+    .badge {
+      font:
+        600 11px/1.5 ui-monospace,
+        monospace;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--purple);
+    }
+    .heading {
+      margin: 24px 0 20px;
+      flex-wrap: wrap;
+    }
+    h1 {
+      font-size: clamp(40px, 5vw, 58px);
+      margin: 0;
+      line-height: 1.1;
+      letter-spacing: -2.6px;
+    }
+    h1 span {
+      font-size: 0.47em;
+      color: var(--muted);
+      margin-left: 12px;
+      letter-spacing: 0;
+      font-weight: 400;
+    }
+    p {
+      margin: 5px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    button,
+    select {
+      font: inherit;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      color: inherit;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 16px;
+    }
+    button:hover,
+    select:hover {
+      border-color: var(--purple);
+    }
+    :focus-visible {
+      outline: 3px solid #ee9b37;
+      outline-offset: 3px;
+    }
+    .group {
+      background: #e6e8f0;
+      padding: 4px;
+      gap: 2px;
+      border-radius: 12px;
+    }
+    .group button {
+      flex: 1;
+      white-space: nowrap;
+      background: transparent;
+      border: 0;
+      color: #49536e;
+      padding: 9px 20px;
+    }
+    .group button[aria-pressed="true"] {
+      background: white;
+      box-shadow: 0 1px 5px #242b481a;
+      color: var(--purple);
+    }
+    .options {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .options button {
+      display: grid;
+      gap: 3px;
+      text-align: left;
+      padding: 13px 16px;
+      border-radius: 13px;
+    }
+    .options small {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 450;
+    }
+    .options button[aria-pressed="true"] {
+      background: #f0edff;
+      border-color: var(--purple);
+      box-shadow: inset 0 0 0 1px var(--purple);
+      color: #4531ae;
+    }
+    .options button[aria-pressed="true"] b:after {
+      content: "✓";
+      float: right;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 3px 15px #12153308;
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+    .stage {
+      background: var(--ink);
+      color: white;
+      padding: 20px 24px 12px;
+    }
+    .stage .row {
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13px;
+    }
+    .key {
+      gap: 18px;
+      flex-wrap: wrap;
+      color: #e5e7fa;
+    }
+    .key span,
+    .key label {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .key i {
+      display: inline-block;
+      width: 21px;
+      border-top: 2px dashed #88d9ca;
+    }
+    .key i.trace {
+      border: 0;
+      height: 5px;
+      border-radius: 5px;
+      background: linear-gradient(90deg, #a899ff, #ffda82);
+    }
+    .key i.band {
+      height: 11px;
+      border: 1px solid #86c5ba77;
+      background: #78ccbe38;
+      border-radius: 3px;
+    }
+    input {
+      accent-color: var(--purple);
+      cursor: pointer;
+    }
+    .stage input {
+      accent-color: #b8a8ff;
+      margin: 0;
+      width: 16px;
+      height: 16px;
+    }
+    #chart {
+      display: block;
+      width: 100%;
+      height: 286px;
+      touch-action: pan-y;
+      cursor: crosshair;
+    }
+    #hint {
+      color: #c4cae4;
+      font-size: 13px;
+      margin: 0 0 5px;
+    }
+    .player {
+      padding: 16px 22px;
+      gap: 16px;
+    }
+    #play {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      background: var(--purple);
+      border: none;
+      min-width: 105px;
+    }
+    #play:hover {
+      background: #432dae;
+    }
+    #scrub {
+      min-width: 30px;
+      flex: 1;
+    }
+    #timer,
+    .mono {
+      font:
+        13px ui-monospace,
+        monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    #timer {
+      white-space: nowrap;
+    }
+    .checks {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      align-items: stretch;
+      gap: 0;
+      border-top: 1px solid var(--line);
+      padding: 20px 0;
+    }
+    .checks section {
+      padding: 0 22px;
+    }
+    .checks section + section {
+      border-left: 1px solid var(--line);
+    }
+    h2 {
+      font-size: 17px;
+      margin: 6px 0 0;
+      font-weight: 660;
+      letter-spacing: -0.35px;
+    }
+    .checks .badge {
+      letter-spacing: 1px;
+      color: var(--muted);
+    }
+    #cue[data-state="gap"] {
+      color: #126856;
+    }
+    #cue[data-state="continuous"] {
+      color: #a23b21;
+    }
+    details {
+      margin: 18px 4px 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: #424c69;
+      padding: 5px 0;
+    }
+    a {
+      color: #4c38ac;
+    }
+    details p {
+      margin: 12px 0;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 13px;
+    }
+    td,
+    th {
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      padding: 6px 12px 6px 0;
+    }
+    .scroll {
+      overflow-x: auto;
+    }
+    @media (max-width: 720px) {
+      main {
+        padding: 15px 13px 36px;
+      }
+      header {
+        padding-bottom: 12px;
+      }
+      .heading {
+        margin: 18px 0 12px;
+        gap: 14px;
+      }
+      .heading > div,
+      .group {
+        width: 100%;
+      }
+      .options {
+        grid-template-columns: 1fr 1fr;
+        gap: 7px;
+      }
+      .options button {
+        padding: 9px 12px;
+      }
+      .stage {
+        padding: 16px 12px 10px;
+      }
+      .key {
+        gap: 10px;
+        font-size: 12px;
+      }
+      .player {
+        padding: 12px;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      #play {
+        min-width: 85px;
+        padding: 9px;
+      }
+      #scrub {
+        order: 4;
+        flex-basis: 100%;
+      }
+      #timer {
+        margin-right: auto;
+        font-size: 12px;
+      }
+      select {
+        padding: 7px;
+      }
+      #chart {
+        height: 245px;
+      }
+      .checks {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 16px 0;
+      }
+      .checks section {
+        padding: 0 16px;
+      }
+      .checks section + section {
+        border: 0;
+      }
+      .checks h2 {
+        margin-top: 1px;
+      }
+      .checks p {
+        margin-top: 1px;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M3 11v3m4-7v11m5-15v18m5-14v9m4-6v3"
+            stroke="white"
+            stroke-width="2.4"
+            stroke-linecap="round"
+          /></svg
+        >Articulate
+      </div>
+      <span class="badge">Replay lab &nbsp; / &nbsp; 01</span>
+    </header>
+    <div class="heading">
+      <div>
+        <h1>Speak<span>/spiːk/</span></h1>
+        <p>Compare a change in pace with a missing sound.</p>
+      </div>
+      <div class="group" role="group" aria-label="Horizontal axis">
+        <button data-mode="time" aria-pressed="true">Time</button
+        ><button data-mode="progress" aria-pressed="false">Progress</button>
+      </div>
+    </div>
+    <div class="options" role="group" aria-label="Choose a recording">
+      <button data-id="us"><b>Reference A</b><small>US · speak</small></button>
+      <button data-id="uk"><b>Reference B</b><small>UK · speak</small></button>
+      <button data-id="slow"><b>Slower reading</b><small>A · digitally slowed</small></button>
+      <button data-id="seek"><b>Without /p/</b><small>US · seek</small></button>
+    </div>
+    <div class="card">
+      <div class="stage">
+        <div class="row">
+          <div class="key">
+            <span><i class="trace"></i>Selected trace</span><span><i></i>Reference A</span
+            ><span><i class="band"></i>A–B range</span>
+          </div>
+          <div class="key">
+            <label><input type="checkbox" id="all" />Overlay all four</label>
+          </div>
+        </div>
+        <svg id="chart" role="img" aria-labelledby="chartTitle chartDesc"></svg>
+        <p id="hint"></p>
+      </div>
+      <div class="player">
+        <button id="play">▶ &nbsp;Play</button>
+        <input
+          type="range"
+          id="scrub"
+          aria-label="Recording position in milliseconds"
+          min="0"
+          value="0"
+          step="1"
+        />
+        <output id="timer" for="scrub"></output>
+        <select id="rate" aria-label="Playback speed">
+          <option value="1">1×</option>
+          <option value="0.5">0.5×</option>
+          <option value="0.25">0.25×</option>
+        </select>
+        <audio id="sound" preload="auto"></audio>
+      </div>
+      <div class="checks" aria-live="polite">
+        <section>
+          <div class="badge">/p/ checkpoint</div>
+          <h2 id="cue"></h2>
+          <p id="why"></p>
+        </section>
+        <section>
+          <div class="badge">Pace</div>
+          <h2 id="pace"></h2>
+          <p id="duration"></p>
+        </section>
+        <section>
+          <div class="badge">Final /k/</div>
+          <h2 id="ending"></h2>
+          <p id="release"></p>
+        </section>
+      </div>
+    </div>
+    <p id="error" role="alert"></p>
+    <details>
+      <summary>How to read the traces and checkpoints</summary>
+      <p>
+        Play a recording or drag the time slider. The labels above the plot mark approximate regions in
+        reference A. The shaded area spans the two reference heights where they overlap. It shows observed
+        variation across just two examples. It is not a pass range.
+      </p>
+      <p>
+        Height, dot size and the violet-to-gold scale show three principal components of speech features. The
+        cursor also has a numeric readout below. They do not measure tongue position or pronunciation quality.
+      </p>
+      <p>
+        Time keeps pauses and duration differences visible. Progress places each frame at its estimated
+        position in A, using all speech features. A vertical run means several frames matched the same
+        position. The cue checks use the original audio in either mode.
+      </p>
+      <p>
+        We look for a quiet interval between /s/ and the vowel and for a noisy release after the vowel. These
+        are experimental acoustic cues. Other sounds can produce a gap and a final stop can be unreleased.
+        “Seek” illustrates an omission using a different word. No learner was assessed.
+      </p>
+      <div id="values" class="mono"></div>
+      <p id="comparison"></p>
+    </details>
+    <details>
+      <summary>Replay measurements and audio credits</summary>
+      <p id="method"></p>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Example</th>
+              <th>Cosine</th>
+              <th>Buffer (ms)</th>
+              <th>Encoder (ms)</th>
+              <th>Alignment MAE (ms)</th>
+            </tr>
+          </thead>
+          <tbody id="measure"></tbody>
+        </table>
+      </div>
+      <p>
+        Cosine compares prefix and whole-clip embeddings at the same frame. Buffer and encoder columns give
+        median / p95 for frame wait and batch inference respectively. Alignment error compares online and
+        offline paths on the same prefix features. These local replay measurements exclude capture, transport
+        and drawing. They cannot establish live latency.
+      </p>
+      <p>
+        Recordings cropped, filtered and resampled to 16 kHz. Reference A and its slowed version use
+        Dvortygirl’s <a href="https://commons.wikimedia.org/wiki/File:En-us-speak.ogg">speak</a> (public
+        domain). Reference B uses an excerpt from Judith Franck and Association Shtooka’s
+        <a href="https://commons.wikimedia.org/wiki/File:En-uk-to_speak.ogg">to speak</a> (© 2009,
+        <a href="https://creativecommons.org/licenses/by/3.0/us/">CC BY 3.0 US</a>). The edited
+        <a href="https://commons.wikimedia.org/wiki/File:En-us-seek.ogg">seek</a> recording by Dvortygirl
+        remains under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.
+      </p>
+    </details>
+  </main>
+  <script>
+    "use strict";
+    const data = /*REPLAY_DATA*/ null;
+    if (!data)
+      document.querySelector("main").innerHTML =
+        "<p>Build this template with speak_replay.py, then open the generated Speak.html.</p>";
+    else start(data);
+    function start({ clips, hop, offset, width, layer }) {
+      const $ = (id) => document.getElementById(id),
+        chart = $("chart"),
+        audio = $("sound"),
+        scrub = $("scrub");
+      const ref = clips.us,
+        names = { us: "Reference A", uk: "Reference B", slow: "Slower reading", seek: "Without /p/" };
+      let selected = "slow",
+        mode = "time",
+        points = [],
+        chartWidth,
+        axisMax,
+        animation;
+      const clip = () => clips[selected],
+        ms = (i) => offset + hop * i;
+      const coord = (c, i) => (mode === "time" ? ms(i) : ms(c.progress[i]));
+      const mix = (a, b, t) => a + (b - a) * t;
+      const color = (z) =>
+        "rgb(" + [mix(165, 255, z), mix(149, 214, z), mix(255, 119, z)].map(Math.round).join(",") + ")";
+      const path = (arr) =>
+        arr.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+      const label = (x, y, t, fill = "#b9c3e1", size = 12) =>
+        `<text x="${x}" y="${y}" text-anchor="middle" fill="${fill}" font-size="${size}">${t}</text>`;
+      const line = (x, y, end, stroke, dash = "") =>
+        `<path d="M${x} ${y}V${end}" stroke="${stroke}" stroke-dasharray="${dash}"/>`;
+      const x = (t) =>
+        22 + (chartWidth - 44) * (mode === "progress" ? (t - offset) / (axisMax - offset) : t / axisMax);
+      const trace = (arr, stroke, w = 2, dash = "") =>
+        `<path d="${path(arr)}" fill="none" stroke="${stroke}" stroke-width="${w}" stroke-dasharray="${dash}" stroke-linejoin="round" stroke-linecap="round"/>`;
+      function draw() {
+        chartWidth = chart.clientWidth;
+        const h = chart.clientHeight,
+          bottom = h - 36,
+          progress = mode === "progress";
+        axisMax = progress
+          ? ms(ref.xyz.length - 1)
+          : Math.ceil(Math.max(...Object.values(clips).map((c) => c.duration)) / 100) * 100;
+        chart.setAttribute("viewBox", `0 0 ${chartWidth} ${h}`);
+        const pts = (c) => c.xyz.map(([v, r, z], i) => [x(coord(c, i)), mix(bottom - 14, 59, v), r, z]);
+        const a = pts(ref),
+          b = pts(clips.uk);
+        points = pts(clip());
+        let svg = `<title id="chartTitle">${names[selected]} by ${mode}</title><desc id="chartDesc">Height compared with two references. ${$("why").textContent} ${$("duration").textContent}</desc>`;
+        const ticks = chartWidth < 510 ? 4 : progress ? 5 : 8;
+        for (let i = 0; i <= ticks; i++) {
+          const t = (axisMax * i) / ticks,
+            at = 22 + ((chartWidth - 44) * i) / ticks;
+          svg +=
+            line(at, 37, bottom, "#353d59", "3 5") +
+            label(
+              at,
+              h - 11,
+              progress ? Math.round((100 * t) / axisMax) + "%" : Math.round(t) + (i === ticks ? " ms" : ""),
+            );
+        }
+        for (let i = 0; i < 4; i++)
+          svg += `<path d="M22 ${mix(46, bottom, i / 3)}H${chartWidth - 22}" stroke="#2c3450"/>`;
+        const { sEnd, vowel, k } = ref.cues,
+          missing = clip().cues.status === "continuous";
+        for (const [t, title, event] of [
+          [sEnd / 2, "s", false],
+          [(sEnd + vowel) / 2, "p", true],
+          [(vowel + k) / 2, "iː", false],
+          [k, "k", true],
+        ]) {
+          const ink = title === "p" && missing ? "#ff977f" : event ? "#ffdb99" : "#d6defa";
+          if (event)
+            svg +=
+              line(x(t), 32, bottom, ink, "4 5") +
+              `<rect x="${x(t) - 14}" y="6" width="28" height="24" rx="7" fill="${ink}" fill-opacity=".13"/>`;
+          svg += label(x(t), 23, title, ink, 16);
+        }
+        // Preserve all heights at repeated positions. Interpolate both bounds
+        // where alignment skips a reference position.
+        const ranges = [];
+        for (const [px, py] of b) {
+          const last = ranges.at(-1);
+          if (!last || last.x !== px) ranges.push({ x: px, min: py, max: py });
+          else {
+            last.min = Math.min(last.min, py);
+            last.max = Math.max(last.max, py);
+          }
+        }
+        const top = [],
+          bottomEdge = [];
+        for (const [px, py] of a) {
+          const right = ranges.findIndex((v) => v.x >= px);
+          if (right < 0 || px < ranges[0].x) continue;
+          const r = ranges[right],
+            l = ranges[right - 1];
+          const bound = (key) => (r.x === px ? r[key] : mix(l[key], r[key], (px - l.x) / (r.x - l.x)));
+          top.push([px, Math.min(py, bound("min"))]);
+          bottomEdge.push([px, Math.max(py, bound("max"))]);
+        }
+        svg += `<path id="band" d="${path([...top, ...bottomEdge.reverse()])}Z" fill="#6fe1c3" fill-opacity=".22"/>`;
+        svg += trace(b, "#8ccebf", 1.3) + trace(a, "#85e4d3", 2.2, "6 5");
+        if ($("all").checked) {
+          for (const id of ["slow", "seek"])
+            if (id !== selected)
+              svg += trace(
+                pts(clips[id]),
+                id === "slow" ? "#d9cdfa" : "#ff977f",
+                2,
+                id === "slow" ? "8 3" : "2 4",
+              );
+        }
+        if (missing) svg += label(x((sEnd + vowel) / 2), bottom - 12, "×", "#ff977f", 22);
+        for (let i = 1; i < points.length; i++)
+          svg += trace(points.slice(i - 1, i + 1), color(points[i][3]), 3);
+        for (const [px, py, r, z] of points)
+          svg += `<circle cx="${px}" cy="${py}" r="${2.6 + 4.6 * r}" fill="${color(z)}" stroke="#171d36" stroke-width="1"/>`;
+        svg += `<g id="cursor"><path id="needle" stroke="#fff" stroke-opacity=".65"/><circle id="halo" fill="none" stroke="white" stroke-width="2.5"/><circle id="dot"/></g>`;
+        chart.innerHTML = svg;
+        $("hint").textContent =
+          (progress
+            ? "Matched position in A. The timer keeps the original pace."
+            : "Elapsed milliseconds. Switch to Progress to line up similar sounds.") +
+          ($("all").checked
+            ? "  A is dashed, B is solid, slower uses long dashes and seek uses dots. The selected trace has coloured markers."
+            : "");
+        move(+scrub.value);
+      }
+      function move(t) {
+        const c = clip(),
+          f = Math.max(0, Math.min(points.length - 1, (t - offset) / hop)),
+          i = Math.floor(f);
+        const blend = (arr) => arr[i].map((v, j) => mix(v, arr[Math.ceil(f)][j], f - i));
+        const [px, py, r, z] = blend(points);
+        $("cursor").setAttribute("transform", `translate(${px} ${py})`);
+        $("needle").setAttribute("d", `M0 ${36 - py}V${chart.clientHeight - 36 - py}`);
+        $("halo").setAttribute("r", 9 + 5 * r);
+        $("dot").setAttribute("r", 5 + 5 * r);
+        $("dot").setAttribute("fill", color(z));
+        $("values").textContent = ["Height", "Size", "Colour"]
+          .map((key, j) => key + " " + blend(c.xyz)[j].toFixed(2))
+          .join(" · ");
+        scrub.value = Math.round(t);
+        $("timer").value = (t / 1000).toFixed(3) + " / " + (c.duration / 1000).toFixed(3) + " s";
+      }
+      function choose(id) {
+        audio.pause();
+        cancelAnimationFrame(animation);
+        selected = id;
+        const c = clip(),
+          q = c.cues,
+          diff = c.duration - ref.duration;
+        $("play").textContent = "▶  Play";
+        const errors = c.metrics.display;
+        const fmt = (vs) => vs.map((v) => v.toFixed(3)).join(" / ");
+        $("comparison").textContent =
+          `For ${names[id]}, the mean absolute differences from A in height, size and colour are ${fmt(errors.time)} in Time and ${fmt(errors.progress)} in Progress. Both calculations use the first ${errors.count} overlapping frames on a 0–1 scale. They exclude any extra duration and are descriptive only.`;
+        audio.src = c.audio;
+        audio.playbackRate = +$("rate").value;
+        $("error").textContent = "";
+        scrub.max = c.duration;
+        scrub.value = 0;
+        document
+          .querySelectorAll("[data-id]")
+          .forEach((b) => b.setAttribute("aria-pressed", b.dataset.id === id));
+        $("cue").dataset.state = q.status;
+        $("cue").textContent = {
+          gap: "Brief closure cue",
+          continuous: "Possible missing /p/",
+          uncertain: "Unclear transition",
+        }[q.status];
+        $("why").textContent =
+          q.status === "gap"
+            ? `A ${q.gap} ms quiet gap separates /s/ and the vowel.`
+            : q.status === "continuous"
+              ? "The /s/ runs into the vowel without a clear break."
+              : "The audio gives too little evidence to judge.";
+        $("pace").textContent = diff
+          ? Math.abs(diff) + " ms " + (diff > 0 ? "longer" : "shorter")
+          : "Reference pace";
+        $("duration").textContent =
+          c.duration + " ms total" + (id === "us" ? "." : " against " + ref.duration + " ms for A.");
+        $("ending").textContent = q.k === null ? "Release unclear" : "Release cue";
+        $("release").textContent =
+          q.k === null
+            ? "An unreleased ending can be acceptable."
+            : "A burst of noise starts near " + q.k + " ms.";
+        draw();
+      }
+      document.querySelectorAll("[data-id]").forEach((b) => (b.onclick = () => choose(b.dataset.id)));
+      document.querySelectorAll("[data-mode]").forEach(
+        (b) =>
+          (b.onclick = () => {
+            mode = b.dataset.mode;
+            document.querySelectorAll("[data-mode]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+            draw();
+          }),
+      );
+      $("all").onchange = draw;
+      $("rate").onchange = () => (audio.playbackRate = +$("rate").value);
+      function seek(t) {
+        audio.currentTime = t / 1000;
+        move(t);
+      }
+      scrub.oninput = () => seek(+scrub.value);
+      chart.onclick = (e) => {
+        const bounds = chart.getBoundingClientRect();
+        const mx = e.clientX - bounds.left,
+          my = e.clientY - bounds.top;
+        const nearest = points.reduce((idx, p, i) => {
+          const dx = Math.abs(p[0] - mx),
+            best = Math.abs(points[idx][0] - mx);
+          if (dx === best) return Math.abs(p[1] - my) < Math.abs(points[idx][1] - my) ? i : idx;
+          return dx < best ? i : idx;
+        }, 0);
+        seek(ms(nearest));
+      };
+      $("play").onclick = async () => {
+        if (!audio.paused) {
+          audio.pause();
+          return;
+        }
+        if (audio.ended || +scrub.value >= clip().duration) seek(0);
+        audio.playbackRate = +$("rate").value;
+        try {
+          await audio.play();
+        } catch (e) {
+          if (e.name !== "AbortError")
+            $("error").textContent = "Audio playback failed. You can still scrub through the trace.";
+        }
+      };
+      function update() {
+        move(Math.min(clip().duration, audio.currentTime * 1000));
+        if (!audio.paused) animation = requestAnimationFrame(update);
+      }
+      audio.onplay = () => {
+        $("play").textContent = "Ⅱ  Pause";
+        cancelAnimationFrame(animation);
+        update();
+      };
+      audio.onpause = () => {
+        $("play").textContent = "▶  Play";
+        cancelAnimationFrame(animation);
+      };
+      audio.onended = () => {
+        move(clip().duration);
+        $("play").textContent = "↻  Replay";
+      };
+      $("method").textContent =
+        `Frozen WavLM layer ${layer} supplies ${width.toLocaleString("en-US")} values per frame. This replay processes four frames at a time with up to 80 ms of additional audio. The display uses PCA fitted on A and B. Alignment uses the full features.`;
+      for (const [id, c] of Object.entries(clips)) {
+        const m = c.metrics;
+        $("measure").innerHTML +=
+          "<tr>" +
+          [names[id], m.cosine, m.bufferMs.join(" / "), m.encoderMs.join(" / "), m.alignmentMaeMs]
+            .map((v) => "<td>" + v + "</td>")
+            .join("") +
+          "</tr>";
+      }
+      choose("slow");
+      new ResizeObserver(draw).observe(chart);
+    }
+  </script>
+</html>

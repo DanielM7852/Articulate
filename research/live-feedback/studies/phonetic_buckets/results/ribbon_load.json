@@ -1,0 +1,22 @@
+{
+ "speech_seconds": 8838.0,
+ "phones_per_second_of_speech": 11.45,
+ "bucket_switches_per_second_of_speech": 10.19,
+ "share_of_speaking_time": {
+  "vowel": 0.389,
+  "fricative": 0.223,
+  "stop": 0.159,
+  "affricate": 0.015,
+  "nasal": 0.101,
+  "approximant": 0.113
+ },
+ "segments_per_second": {
+  "vowel": 4.45,
+  "fricative": 2.24,
+  "stop": 2.09,
+  "affricate": 0.12,
+  "nasal": 1.22,
+  "approximant": 1.32
+ },
+ "note": "ARCTIC is read, fluent adult speech; learners practising single words will be far slower."
+}

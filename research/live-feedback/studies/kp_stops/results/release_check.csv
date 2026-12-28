@@ -1,0 +1,19 @@
+ctx3,cmu,n,here,release_detected
+before consonant,b,315,0.305,0.314
+before consonant,d,2230,0.43,0.421
+before consonant,g,400,0.755,0.762
+before consonant,k,1219,0.847,0.847
+before consonant,p,806,0.691,0.691
+before consonant,t,2500,0.711,0.709
+before pause,b,21,0.048,0.048
+before pause,d,523,0.646,0.642
+before pause,g,12,0.75,0.75
+before pause,k,178,0.955,0.955
+before pause,p,99,0.434,0.434
+before pause,t,538,0.762,0.768
+before vowel,b,1290,0.183,0.182
+before vowel,d,1959,0.442,0.438
+before vowel,g,617,0.687,0.687
+before vowel,k,1396,0.977,0.976
+before vowel,p,1020,0.507,0.506
+before vowel,t,3322,0.81,0.816

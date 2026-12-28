@@ -1,0 +1,23 @@
+# Audio, and anything derived from it at full resolution, stays local. Never commit recordings.
+data/
+cache/
+*.wav
+*.flac
+*.m4a
+*.mp3
+*.parquet
+*.npz
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+# Results computed from anyone's own recordings
+**/results/*_self*
+# One row per sound, frame or random draw
+studies/s_vs_sh/results/segments*.csv
+studies/s_vs_sh/results/frames_sample*.csv
+studies/speaker_normalization/results/segments_verified.csv
+studies/speaker_normalization/results/segments_with_context.csv
+studies/speaker_normalization/results/formants_raw.csv
+studies/speaker_normalization/results/enrolment_size_draws.csv
+studies/kp_stops/results/stream_stops.csv
