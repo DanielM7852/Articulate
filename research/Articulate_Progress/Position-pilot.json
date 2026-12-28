@@ -1,0 +1,83 @@
+{
+  "paired_shift": {
+    "masked": {
+      "increased": 3,
+      "decreased": 3,
+      "tied": 0
+    },
+    "masked_display": {
+      "increased": 3,
+      "decreased": 3,
+      "tied": 0
+    }
+  },
+  "protocol": {
+    "speakers": 6,
+    "segment_ms": 160.0,
+    "position_seconds": [
+      0.2,
+      0.4
+    ],
+    "canvas_seconds": 0.8,
+    "limitations": [
+      "High-energy 160 ms segment is not independently verified stable",
+      "Elapsed and relative positions are confounded at fixed length",
+      "Each position probe trains on other voices using the same fold checkpoint",
+      "Noise is synthetic, not a controlled comparison of surrounding speech",
+      "WavLM normalizes each complete canvas",
+      "One utterance and one seed per speaker"
+    ]
+  },
+  "results": {
+    "wavlm": {
+      "mean_normalized_shift_rms": 0.2855372230211894,
+      "mean_normalized_context_rms": 1.1297487715880077,
+      "motion": {
+        "drift": 0.9158188104629517,
+        "speed_per_frame": 0.8127306997776031,
+        "acceleration_per_frame2": 1.2998387416203816
+      },
+      "held_speaker_position_probe_r2": 0.9790036009699764
+    },
+    "ranking": {
+      "mean_normalized_shift_rms": 0.14295934007673322,
+      "mean_normalized_context_rms": 0.49399127380945024,
+      "motion": {
+        "drift": 0.28271370438382076,
+        "speed_per_frame": 0.24753120453640023,
+        "acceleration_per_frame2": 0.39403190748089784
+      },
+      "held_speaker_position_probe_r2": 0.3510082578606336
+    },
+    "masked": {
+      "mean_normalized_shift_rms": 0.13530651597655077,
+      "mean_normalized_context_rms": 0.3736335111248706,
+      "motion": {
+        "drift": 0.3279369598771479,
+        "speed_per_frame": 0.2214577201784016,
+        "acceleration_per_frame2": 0.32758161252828155
+      },
+      "held_speaker_position_probe_r2": 0.20814206904841415
+    },
+    "ranking_display": {
+      "mean_normalized_shift_rms": 0.28215017460169317,
+      "mean_normalized_context_rms": 0.7492027123617663,
+      "motion": {
+        "drift": 0.3480770355135192,
+        "speed_per_frame": 0.4137589536529033,
+        "acceleration_per_frame2": 0.6769904441616289
+      },
+      "held_speaker_position_probe_r2": 0.3318257472539563
+    },
+    "masked_display": {
+      "mean_normalized_shift_rms": 0.2664288931105841,
+      "mean_normalized_context_rms": 0.7188868925044556,
+      "motion": {
+        "drift": 0.4052851106497422,
+        "speed_per_frame": 0.34983252319898095,
+        "acceleration_per_frame2": 0.5519813517555042
+      },
+      "held_speaker_position_probe_r2": 0.10824360251639165
+    }
+  }
+}

@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 432" width="1100" height="432" font-family="Arial, sans-serif" fill="#1d3147" role="img" aria-labelledby="title desc">
+<title id="title">Change from ranking alone in percentage points</title>
+<desc id="desc">Each circle is one training fold averaged over three seeds. Diamonds are the average across the six folds.</desc>
+<rect width="1100" height="432" fill="#f8fafc" rx="12"/>
+<text x="24" y="35" font-size="23" font-weight="bold">Change from ranking alone</text>
+<text x="24" y="62" font-size="16">Percentage points  ·  800 extra clips  ·  Each circle represents a training fold. Diamonds mark the mean.</text>
+<text x="24" y="140" font-size="17">Longer ranking</text>
+<text x="24" y="184" font-size="17">B   Reconstruction</text>
+<text x="24" y="228" font-size="17">C   Reconstruction continued</text>
+<text x="24" y="272" font-size="17">D   Masking</text>
+<text x="24" y="316" font-size="17">E   Masking continued</text>
+<text x="24" y="360" font-size="17">F   Combined pretraining</text>
+<text x="440" y="101" text-anchor="middle" font-weight="bold" font-size="19">10 digits</text>
+<path d="M290,112v267" stroke="#dce3ea"/>
+<text x="290" y="405" text-anchor="middle" font-size="15">-15</text>
+<path d="M340,112v267" stroke="#dce3ea"/>
+<text x="340" y="405" text-anchor="middle" font-size="15">-10</text>
+<path d="M390,112v267" stroke="#dce3ea"/>
+<text x="390" y="405" text-anchor="middle" font-size="15">-5</text>
+<path d="M440,112v267" stroke="#748295"/>
+<text x="440" y="405" text-anchor="middle" font-size="15">0</text>
+<path d="M490,112v267" stroke="#dce3ea"/>
+<text x="490" y="405" text-anchor="middle" font-size="15">+5</text>
+<path d="M540,112v267" stroke="#dce3ea"/>
+<text x="540" y="405" text-anchor="middle" font-size="15">+10</text>
+<path d="M590,112v267" stroke="#dce3ea"/>
+<text x="590" y="405" text-anchor="middle" font-size="15">+15</text>
+<path d="M409.33333333333326,134H460.0" stroke="#23629c" opacity=".4" stroke-width="2"/>
+<circle cx="448.0" cy="134" r="5" fill="#23629c" opacity=".62"><title>Held out george (+0.8 points)</title></circle>
+<circle cx="460.0" cy="134" r="5" fill="#23629c" opacity=".62"><title>Held out jackson (+2.0 points)</title></circle>
+<circle cx="456.0" cy="134" r="5" fill="#23629c" opacity=".62"><title>Held out lucas (+1.6 points)</title></circle>
+<circle cx="409.33333333333326" cy="134" r="5" fill="#23629c" opacity=".62"><title>Held out nicolas (-3.1 points)</title></circle>
+<circle cx="445.3333333333333" cy="134" r="5" fill="#23629c" opacity=".62"><title>Held out theo (+0.5 points)</title></circle>
+<circle cx="454.66666666666674" cy="134" r="5" fill="#23629c" opacity=".62"><title>Held out yweweler (+1.5 points)</title></circle>
+<path d="M445.55555555555554,125l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="651" y="140" text-anchor="end" font-weight="bold" font-size="17" fill="#23629c">+0.6</text>
+<path d="M402.6666666666666,178H472.0" stroke="#23629c" opacity=".4" stroke-width="2"/>
+<circle cx="460.0" cy="178" r="5" fill="#23629c" opacity=".62"><title>Held out george (+2.0 points)</title></circle>
+<circle cx="469.3333333333334" cy="178" r="5" fill="#23629c" opacity=".62"><title>Held out jackson (+2.9 points)</title></circle>
+<circle cx="412.0" cy="178" r="5" fill="#23629c" opacity=".62"><title>Held out lucas (-2.8 points)</title></circle>
+<circle cx="445.3333333333333" cy="178" r="5" fill="#23629c" opacity=".62"><title>Held out nicolas (+0.5 points)</title></circle>
+<circle cx="402.6666666666666" cy="178" r="5" fill="#23629c" opacity=".62"><title>Held out theo (-3.7 points)</title></circle>
+<circle cx="472.0" cy="178" r="5" fill="#23629c" opacity=".62"><title>Held out yweweler (+3.2 points)</title></circle>
+<path d="M443.55555555555554,169l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="651" y="184" text-anchor="end" font-weight="bold" font-size="17" fill="#23629c">+0.4</text>
+<path d="M322.66666666666663,222H434.6666666666667" stroke="#23629c" opacity=".4" stroke-width="2"/>
+<circle cx="385.33333333333337" cy="222" r="5" fill="#23629c" opacity=".62"><title>Held out george (-5.5 points)</title></circle>
+<circle cx="434.6666666666667" cy="222" r="5" fill="#23629c" opacity=".62"><title>Held out jackson (-0.5 points)</title></circle>
+<circle cx="322.66666666666663" cy="222" r="5" fill="#23629c" opacity=".62"><title>Held out lucas (-11.7 points)</title></circle>
+<circle cx="415.9999999999999" cy="222" r="5" fill="#23629c" opacity=".62"><title>Held out nicolas (-2.4 points)</title></circle>
+<circle cx="383.99999999999994" cy="222" r="5" fill="#23629c" opacity=".62"><title>Held out theo (-5.6 points)</title></circle>
+<circle cx="432.0000000000001" cy="222" r="5" fill="#23629c" opacity=".62"><title>Held out yweweler (-0.8 points)</title></circle>
+<path d="M395.77777777777777,213l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="651" y="228" text-anchor="end" font-weight="bold" font-size="17" fill="#23629c">-4.4</text>
+<path d="M404.0,266H498.66666666666674" stroke="#23629c" opacity=".4" stroke-width="2"/>
+<circle cx="454.66666666666674" cy="266" r="5" fill="#23629c" opacity=".62"><title>Held out george (+1.5 points)</title></circle>
+<circle cx="492.00000000000006" cy="266" r="5" fill="#23629c" opacity=".62"><title>Held out jackson (+5.2 points)</title></circle>
+<circle cx="429.33333333333326" cy="266" r="5" fill="#23629c" opacity=".62"><title>Held out lucas (-1.1 points)</title></circle>
+<circle cx="495.99999999999994" cy="266" r="5" fill="#23629c" opacity=".62"><title>Held out nicolas (+5.6 points)</title></circle>
+<circle cx="404.0" cy="266" r="5" fill="#23629c" opacity=".62"><title>Held out theo (-3.6 points)</title></circle>
+<circle cx="498.66666666666674" cy="266" r="5" fill="#23629c" opacity=".62"><title>Held out yweweler (+5.9 points)</title></circle>
+<path d="M462.44444444444446,257l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="651" y="272" text-anchor="end" font-weight="bold" font-size="17" fill="#23629c">+2.2</text>
+<path d="M344.0,310H454.66666666666674" stroke="#23629c" opacity=".4" stroke-width="2"/>
+<circle cx="416.0000000000001" cy="310" r="5" fill="#23629c" opacity=".62"><title>Held out george (-2.4 points)</title></circle>
+<circle cx="454.66666666666674" cy="310" r="5" fill="#23629c" opacity=".62"><title>Held out jackson (+1.5 points)</title></circle>
+<circle cx="344.0" cy="310" r="5" fill="#23629c" opacity=".62"><title>Held out lucas (-9.6 points)</title></circle>
+<circle cx="441.3333333333333" cy="310" r="5" fill="#23629c" opacity=".62"><title>Held out nicolas (+0.1 points)</title></circle>
+<circle cx="386.66666666666663" cy="310" r="5" fill="#23629c" opacity=".62"><title>Held out theo (-5.3 points)</title></circle>
+<circle cx="452.0" cy="310" r="5" fill="#23629c" opacity=".62"><title>Held out yweweler (+1.2 points)</title></circle>
+<path d="M415.7777777777778,301l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="651" y="316" text-anchor="end" font-weight="bold" font-size="17" fill="#23629c">-2.4</text>
+<path d="M414.6666666666666,354H504.00000000000006" stroke="#23629c" opacity=".4" stroke-width="2"/>
+<circle cx="470.66666666666674" cy="354" r="5" fill="#23629c" opacity=".62"><title>Held out george (+3.1 points)</title></circle>
+<circle cx="474.66666666666674" cy="354" r="5" fill="#23629c" opacity=".62"><title>Held out jackson (+3.5 points)</title></circle>
+<circle cx="448.0" cy="354" r="5" fill="#23629c" opacity=".62"><title>Held out lucas (+0.8 points)</title></circle>
+<circle cx="482.66666666666663" cy="354" r="5" fill="#23629c" opacity=".62"><title>Held out nicolas (+4.3 points)</title></circle>
+<circle cx="414.6666666666666" cy="354" r="5" fill="#23629c" opacity=".62"><title>Held out theo (-2.5 points)</title></circle>
+<circle cx="504.00000000000006" cy="354" r="5" fill="#23629c" opacity=".62"><title>Held out yweweler (+6.4 points)</title></circle>
+<path d="M465.77777777777777,345l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="651" y="360" text-anchor="end" font-weight="bold" font-size="17" fill="#23629c">+2.6</text>
+<text x="840" y="101" text-anchor="middle" font-weight="bold" font-size="19">36 syllables</text>
+<path d="M690,112v267" stroke="#dce3ea"/>
+<text x="690" y="405" text-anchor="middle" font-size="15">-15</text>
+<path d="M740,112v267" stroke="#dce3ea"/>
+<text x="740" y="405" text-anchor="middle" font-size="15">-10</text>
+<path d="M790,112v267" stroke="#dce3ea"/>
+<text x="790" y="405" text-anchor="middle" font-size="15">-5</text>
+<path d="M840,112v267" stroke="#748295"/>
+<text x="840" y="405" text-anchor="middle" font-size="15">0</text>
+<path d="M890,112v267" stroke="#dce3ea"/>
+<text x="890" y="405" text-anchor="middle" font-size="15">+5</text>
+<path d="M940,112v267" stroke="#dce3ea"/>
+<text x="940" y="405" text-anchor="middle" font-size="15">+10</text>
+<path d="M990,112v267" stroke="#dce3ea"/>
+<text x="990" y="405" text-anchor="middle" font-size="15">+15</text>
+<path d="M796.0185185185185,134H900.1851851851852" stroke="#007665" opacity=".4" stroke-width="2"/>
+<circle cx="900.1851851851852" cy="134" r="5" fill="#007665" opacity=".62"><title>Held out george (+6.0 points)</title></circle>
+<circle cx="796.0185185185185" cy="134" r="5" fill="#007665" opacity=".62"><title>Held out jackson (-4.4 points)</title></circle>
+<circle cx="881.6666666666666" cy="134" r="5" fill="#007665" opacity=".62"><title>Held out lucas (+4.2 points)</title></circle>
+<circle cx="853.8888888888889" cy="134" r="5" fill="#007665" opacity=".62"><title>Held out nicolas (+1.4 points)</title></circle>
+<circle cx="823.7962962962964" cy="134" r="5" fill="#007665" opacity=".62"><title>Held out theo (-1.6 points)</title></circle>
+<circle cx="863.1481481481482" cy="134" r="5" fill="#007665" opacity=".62"><title>Held out yweweler (+2.3 points)</title></circle>
+<path d="M853.1172839506173,125l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="1051" y="140" text-anchor="end" font-weight="bold" font-size="17" fill="#007665">+1.3</text>
+<path d="M842.3148148148148,178H930.2777777777778" stroke="#007665" opacity=".4" stroke-width="2"/>
+<circle cx="925.6481481481482" cy="178" r="5" fill="#007665" opacity=".62"><title>Held out george (+8.6 points)</title></circle>
+<circle cx="842.3148148148148" cy="178" r="5" fill="#007665" opacity=".62"><title>Held out jackson (+0.2 points)</title></circle>
+<circle cx="907.1296296296296" cy="178" r="5" fill="#007665" opacity=".62"><title>Held out lucas (+6.7 points)</title></circle>
+<circle cx="860.8333333333334" cy="178" r="5" fill="#007665" opacity=".62"><title>Held out nicolas (+2.1 points)</title></circle>
+<circle cx="877.0370370370371" cy="178" r="5" fill="#007665" opacity=".62"><title>Held out theo (+3.7 points)</title></circle>
+<circle cx="930.2777777777778" cy="178" r="5" fill="#007665" opacity=".62"><title>Held out yweweler (+9.0 points)</title></circle>
+<path d="M890.5401234567901,169l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="1051" y="184" text-anchor="end" font-weight="bold" font-size="17" fill="#007665">+5.1</text>
+<path d="M789.074074074074,222H923.3333333333334" stroke="#007665" opacity=".4" stroke-width="2"/>
+<circle cx="923.3333333333334" cy="222" r="5" fill="#007665" opacity=".62"><title>Held out george (+8.3 points)</title></circle>
+<circle cx="789.074074074074" cy="222" r="5" fill="#007665" opacity=".62"><title>Held out jackson (-5.1 points)</title></circle>
+<circle cx="853.8888888888888" cy="222" r="5" fill="#007665" opacity=".62"><title>Held out lucas (+1.4 points)</title></circle>
+<circle cx="840.0" cy="222" r="5" fill="#007665" opacity=".62"><title>Held out nicolas (+0.0 points)</title></circle>
+<circle cx="860.8333333333334" cy="222" r="5" fill="#007665" opacity=".62"><title>Held out theo (+2.1 points)</title></circle>
+<circle cx="881.6666666666666" cy="222" r="5" fill="#007665" opacity=".62"><title>Held out yweweler (+4.2 points)</title></circle>
+<path d="M858.1327160493827,213l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="1051" y="228" text-anchor="end" font-weight="bold" font-size="17" fill="#007665">+1.8</text>
+<path d="M812.2222222222222,266H867.7777777777778" stroke="#007665" opacity=".4" stroke-width="2"/>
+<circle cx="863.1481481481482" cy="266" r="5" fill="#007665" opacity=".62"><title>Held out george (+2.3 points)</title></circle>
+<circle cx="812.2222222222222" cy="266" r="5" fill="#007665" opacity=".62"><title>Held out jackson (-2.8 points)</title></circle>
+<circle cx="867.7777777777777" cy="266" r="5" fill="#007665" opacity=".62"><title>Held out lucas (+2.8 points)</title></circle>
+<circle cx="833.0555555555555" cy="266" r="5" fill="#007665" opacity=".62"><title>Held out nicolas (-0.7 points)</title></circle>
+<circle cx="867.7777777777778" cy="266" r="5" fill="#007665" opacity=".62"><title>Held out theo (+2.8 points)</title></circle>
+<circle cx="846.9444444444445" cy="266" r="5" fill="#007665" opacity=".62"><title>Held out yweweler (+0.7 points)</title></circle>
+<path d="M848.4876543209876,257l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="1051" y="272" text-anchor="end" font-weight="bold" font-size="17" fill="#007665">+0.8</text>
+<path d="M779.8148148148148,310H879.3518518518518" stroke="#007665" opacity=".4" stroke-width="2"/>
+<circle cx="879.3518518518518" cy="310" r="5" fill="#007665" opacity=".62"><title>Held out george (+3.9 points)</title></circle>
+<circle cx="779.8148148148148" cy="310" r="5" fill="#007665" opacity=".62"><title>Held out jackson (-6.0 points)</title></circle>
+<circle cx="835.3703703703702" cy="310" r="5" fill="#007665" opacity=".62"><title>Held out lucas (-0.5 points)</title></circle>
+<circle cx="835.3703703703704" cy="310" r="5" fill="#007665" opacity=".62"><title>Held out nicolas (-0.5 points)</title></circle>
+<circle cx="865.462962962963" cy="310" r="5" fill="#007665" opacity=".62"><title>Held out theo (+2.5 points)</title></circle>
+<circle cx="877.037037037037" cy="310" r="5" fill="#007665" opacity=".62"><title>Held out yweweler (+3.7 points)</title></circle>
+<path d="M845.4012345679013,301l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="1051" y="316" text-anchor="end" font-weight="bold" font-size="17" fill="#007665">+0.5</text>
+<path d="M830.7407407407406,354H962.6851851851851" stroke="#007665" opacity=".4" stroke-width="2"/>
+<circle cx="927.962962962963" cy="354" r="5" fill="#007665" opacity=".62"><title>Held out george (+8.8 points)</title></circle>
+<circle cx="830.7407407407406" cy="354" r="5" fill="#007665" opacity=".62"><title>Held out jackson (-0.9 points)</title></circle>
+<circle cx="962.6851851851851" cy="354" r="5" fill="#007665" opacity=".62"><title>Held out lucas (+12.3 points)</title></circle>
+<circle cx="867.7777777777778" cy="354" r="5" fill="#007665" opacity=".62"><title>Held out nicolas (+2.8 points)</title></circle>
+<circle cx="867.7777777777778" cy="354" r="5" fill="#007665" opacity=".62"><title>Held out theo (+2.8 points)</title></circle>
+<circle cx="944.1666666666666" cy="354" r="5" fill="#007665" opacity=".62"><title>Held out yweweler (+10.4 points)</title></circle>
+<path d="M900.1851851851852,345l9,9 -9,9 -9,-9Z" fill="#18324c" stroke="white" stroke-width="1.6"/>
+<text x="1051" y="360" text-anchor="end" font-weight="bold" font-size="17" fill="#007665">+6.0</text>
+</svg>

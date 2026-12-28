@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Articulate · Inside WavLM</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    :root {
+      --ink: #17223c;
+      --mid: #506078;
+      --line: #d8dfeb;
+      --violet: #5843be;
+      --teal: #06735b;
+      --orange: #b24c21;
+      font:
+        15px/1.5 system-ui,
+        sans-serif;
+      background: #f5f6fa;
+      color: var(--ink);
+    }
+    body {
+      margin: 0;
+    }
+    main {
+      max-width: 1230px;
+      margin: auto;
+      padding: 22px 30px 60px;
+    }
+    h1,
+    h2,
+    p {
+      margin: 0;
+    }
+    h1 {
+      font-size: clamp(27px, 4vw, 42px);
+      letter-spacing: -1.4px;
+      line-height: 1.2;
+      margin: 24px 0 7px;
+    }
+    h2 {
+      font-size: 18px;
+      letter-spacing: -0.4px;
+    }
+    p,
+    small {
+      color: var(--mid);
+    }
+    p {
+      font-size: 14px;
+    }
+    a {
+      color: var(--violet);
+    }
+    header,
+    .row,
+    .tabs,
+    .controls,
+    .legend,
+    .bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    header,
+    .row {
+      justify-content: space-between;
+    }
+    header {
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+      font-weight: 750;
+      font-size: 19px;
+    }
+    header span,
+    .cap {
+      font:
+        600 12px/1.5 ui-monospace,
+        monospace;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--violet);
+    }
+    header b {
+      color: var(--violet);
+      margin-right: 6px;
+    }
+    button,
+    select,
+    input {
+      font: inherit;
+      font-weight: 560;
+      font-size: 14px;
+      color: var(--ink);
+      padding: 9px 13px;
+      border-radius: 9px;
+      border: 1px solid #cbd3e2;
+      background: white;
+      cursor: pointer;
+    }
+    button:hover,
+    select:hover {
+      border-color: var(--violet);
+    }
+    button[aria-pressed="true"],
+    #listen {
+      color: white;
+      background: var(--violet);
+      border-color: var(--violet);
+    }
+    :focus-visible {
+      outline: 3px solid #df9e35;
+      outline-offset: 2px;
+    }
+    input[type="number"] {
+      width: 94px;
+      font-variant-numeric: tabular-nums;
+    }
+    .controls {
+      margin: 22px 0 16px;
+      justify-content: space-between;
+    }
+    .tabs {
+      gap: 6px;
+    }
+    label {
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(290px, 34%) 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 4px 14px #11144405;
+      min-width: 0;
+    }
+    aside p,
+    .card > p {
+      margin-top: 7px;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1/1;
+      cursor: crosshair;
+      touch-action: pan-y;
+      background: #eef1fa;
+      margin: 13px 0 5px;
+    }
+    .legend {
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--mid);
+    }
+    .legend i {
+      flex: 1;
+      height: 9px;
+      background: linear-gradient(90deg, #c25832, #eff2f8, #087461);
+      border-radius: 3px;
+    }
+    #quick {
+      margin-top: 10px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 5px;
+    }
+    #quick button {
+      padding: 6px 0;
+      font:
+        600 13px ui-monospace,
+        monospace;
+    }
+    #readout {
+      font-size: 12px;
+      min-height: 22px;
+      margin-top: 7px;
+    }
+    #dim {
+      font-size: 24px;
+      letter-spacing: -0.7px;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-block: 1px solid var(--line);
+      margin: 13px 0;
+      gap: 10px;
+      padding: 12px 0;
+    }
+    .metrics strong {
+      font:
+        600 21px/1.3 ui-monospace,
+        monospace;
+      display: block;
+    }
+    .metrics small {
+      font-size: 12px;
+    }
+    svg {
+      width: 100%;
+      display: block;
+      font-family: system-ui, sans-serif;
+    }
+    #response {
+      height: 230px;
+    }
+    #time {
+      height: 205px;
+    }
+    svg text {
+      fill: var(--mid);
+      font-size: 12px;
+    }
+    #clips {
+      max-width: 100%;
+    }
+    #level {
+      display: flex;
+      gap: 4px;
+      margin: 12px 0;
+    }
+    #level button {
+      flex: 1;
+      font-size: 13px;
+      padding: 7px 2px;
+      min-width: 0;
+    }
+    #detail {
+      font:
+        13px/1.6 ui-monospace,
+        monospace;
+      margin: 0;
+    }
+    #listen {
+      white-space: nowrap;
+    }
+    #listen:disabled {
+      display: none;
+    }
+    .lower {
+      margin-top: 16px;
+    }
+    .scroll {
+      overflow-x: auto;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 13px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    th,
+    td {
+      text-align: right;
+      padding: 6px 10px;
+      border-bottom: 1px solid #e6eaf1;
+    }
+    th:first-child,
+    td:first-child {
+      text-align: left;
+    }
+    td button {
+      border: 0;
+      padding: 2px 5px;
+      font-size: 13px;
+      color: var(--violet);
+    }
+    tr.active {
+      background: #f0eeff;
+    }
+    details {
+      padding-top: 14px;
+      color: var(--mid);
+    }
+    summary {
+      font-weight: 650;
+      cursor: pointer;
+    }
+    details p {
+      margin-bottom: 10px;
+    }
+    #timebox[hidden] {
+      display: none;
+    }
+    .bar {
+      font-size: 13px;
+      color: var(--mid);
+      gap: 18px;
+    }
+    .bar span:before {
+      content: "";
+      display: inline-block;
+      width: 13px;
+      border-top: 3px solid var(--c);
+      vertical-align: middle;
+      margin-right: 6px;
+    }
+    @media (max-width: 820px) {
+      main {
+        padding: 16px 12px 40px;
+      }
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .card {
+        padding: 15px;
+      }
+      .tabs {
+        width: 100%;
+      }
+      .tabs button {
+        flex: 1;
+        padding: 9px 5px;
+        font-size: 13px;
+      }
+      aside {
+        order: 2;
+      }
+      canvas {
+        max-width: 390px;
+        margin: 12px auto;
+      }
+      .metrics strong {
+        font-size: 17px;
+      }
+      .metrics small {
+        font-size: 11px;
+      }
+      #quick button {
+        padding: 10px 0;
+      }
+      .controls {
+        margin-top: 13px;
+      }
+      .bar {
+        gap: 9px;
+      }
+      header span {
+        font-size: 10px;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <div><b>∿</b>Articulate</div>
+      <span>WavLM Large · Layer 9</span>
+    </header>
+    <h1>Inside the 1,024 speech features</h1>
+    <p>
+      Change one property of the same recording at a time. Choose a feature to see whether its response
+      repeats across voices.
+    </p>
+    <div class="controls">
+      <div class="tabs" role="group" aria-label="Audio change">
+        <button data-j="0">Pitch</button><button data-j="1">Local gain</button
+        ><button data-j="2">Whole-clip gain</button>
+      </div>
+      <div class="row">
+        <label>Feature <input type="number" id="index" min="0" max="1023" /></label
+        ><button id="best">Top candidate</button>
+      </div>
+    </div>
+    <div class="grid">
+      <aside class="card">
+        <h2>All 1,024 features</h2>
+        <p>Each square is one raw component, in index order from 0 to 1023. Select any square.</p>
+        <canvas
+          width="800"
+          height="800"
+          id="map"
+          aria-label="Feature map. Use the feature number field for keyboard selection."
+        ></canvas>
+        <div class="legend">Falls <i></i> Rises</div>
+        <p id="readout"></p>
+        <p>
+          Colour shows the average change from low to high on the first three speakers, in standard
+          deviations. The scale saturates at ±1.
+        </p>
+        <hr style="border: 0; border-top: 1px solid var(--line); margin: 16px 0" />
+        <div class="cap">Explore candidates</div>
+        <div id="quick"></div>
+        <p>
+          Ranked on three speakers by consistency and size of the response. The other three speakers provide a
+          separate check.
+        </p>
+      </aside>
+      <section class="card">
+        <div class="row">
+          <h2 id="dim"></h2>
+          <select id="clips" aria-label="Recording"></select>
+        </div>
+        <p id="what"></p>
+        <div class="metrics">
+          <div><small>Selected clip · r</small><strong id="r"></strong></div>
+          <div><small>Check set · mean r</small><strong id="check"></strong></div>
+          <div><small>Check set · change</small><strong id="effect"></strong></div>
+        </div>
+        <div class="row">
+          <b id="ylabel">Raw feature value</b
+          ><label><input type="checkbox" id="zoom" /> Zoom vertically</label>
+        </div>
+        <svg id="response" role="img" aria-label="Raw value across seven levels"></svg>
+        <div id="level" role="group" aria-label="Select a level"></div>
+        <div class="row">
+          <p id="detail"></p>
+          <button id="listen">▶ Listen</button><audio id="sound" preload="none"></audio>
+        </div>
+        <p id="caution"></p>
+      </section>
+    </div>
+    <section class="card lower" id="timebox">
+      <div class="row">
+        <h2>Frame by frame · “speak”</h2>
+        <div class="bar">
+          <span style="--c: #b24c21" id="lo"></span><span style="--c: #58627a">Baseline</span
+          ><span style="--c: #06735b" id="hi"></span>
+        </div>
+      </div>
+      <svg id="time" role="img" aria-label="Frame values for the two extremes and the middle level"></svg>
+      <p id="window"></p>
+    </section>
+    <section class="card lower">
+      <div class="row">
+        <h2>Does the pattern repeat?</h2>
+        <small>Choose any recording below to inspect its curve.</small>
+      </div>
+      <p id="agreement"></p>
+      <div class="scroll">
+        <table>
+          <thead id="head"></thead>
+          <tbody id="body"></tbody>
+        </table>
+      </div>
+    </section>
+    <details>
+      <summary>How the experiment works · limits and credits</summary>
+      <p>
+        The plots use hidden state 9 of frozen WavLM Large on each whole recording. No PCA or model training.
+        For each original clip, we located the longest voiced run and took four adjacent feature frames near
+        its midpoint. Each column in the table averages the raw values of these four frames. The same frames
+        are used at every setting. The model can use context outside that window.
+      </p>
+      <p>
+        Pitch uses Praat overlap-add resynthesis, including at zero semitones. Duration and whole-clip RMS are
+        held fixed. Resynthesis can alter timbre and short-term energy. The second pitch check adjusts the
+        local gain to keep the ratio of window to whole-clip RMS fixed at the zero-shift value. The other
+        sweeps multiply the original waveform either in the selected 80 ms with 20 ms fades or throughout the
+        clip. Gain is digital amplitude, not a calibrated sound pressure level or a change in vocal effort.
+        WavLM's input processor normalizes each recording separately.
+      </p>
+      <p>
+        Each correlation is Pearson r across seven levels within one recording, using measured pitch in
+        semitones or measured window gain in dB. A high r can occur for a tiny change. The default vertical
+        range includes at least one standard deviation of this component across original discovery frames.
+        Zoom fits just the seven points. Change is high minus low, divided by that same standard deviation.
+        The ranking uses absolute mean correlation times absolute mean slope divided by this standard
+        deviation, balancing speakers. Undefined correlations count as zero in group means.
+      </p>
+      <p>
+        Digits one and two come from the
+        <a href="https://github.com/Jakobovski/free-spoken-digit-dataset/tree/v1.0.10"
+          >Free Spoken Digit Dataset v1.0.10</a
+        >
+        by Jakobovski and contributors (<a href="https://creativecommons.org/licenses/by-sa/4.0/"
+          >CC BY-SA 4.0</a
+        >), takes 0 and 1. Each group has three speakers and twelve clips. The two “speak” examples are
+        separate illustrations. These small, related sweeps are exploratory. A feature can respond to several
+        acoustic changes.
+      </p>
+      <p>
+        Audio controls are available for “speak” only. A uses
+        <a href="https://commons.wikimedia.org/wiki/File:En-us-speak.ogg">Dvortygirl’s recording</a> (public
+        domain). B uses
+        <a href="https://commons.wikimedia.org/wiki/File:En-uk-to_speak.ogg"
+          >Judith Franck and Association Shtooka’s “to speak”</a
+        >
+        (© 2009 Association Shtooka,
+        <a href="https://creativecommons.org/licenses/by/3.0/us/">CC BY 3.0 US</a>). Clips were cropped,
+        filtered, normalized, resampled and edited as described above.
+      </p>
+    </details>
+  </main>
+  <script>
+    "use strict";
+    const data = /*PROBE*/ null;
+    if (data) init(data);
+    function init({ clips, means, sd, audio, traces, lengths, stats }) {
+      const $ = (id) => document.getElementById(id),
+        canvas = $("map"),
+        sound = $("sound");
+      const decode = (s) => new Float32Array(Uint8Array.from(atob(s), (c) => c.charCodeAt(0)).buffer);
+      const values = new Float64Array(decode(means).buffer),
+        frames = traces.map(decode);
+      const steps = [-3, -2, -1, 0, 1, 2, 3];
+      let j = 1,
+        d = 60,
+        c = 24,
+        l = 3;
+      const sign = (x, n = 2) => (x > 0 ? "+" : "") + x.toFixed(n);
+      const unit = () => (j ? "dB" : "st");
+      const level = (i) => sign(steps[i] * (j ? 3 : 1), 0) + " " + unit();
+      const nums = (q) => steps.map((_, i) => values[((q * 3 + j) * 7 + i) * 1024 + d]);
+      const name = (q) =>
+        q >= 24 ? "Speak " + (q === 24 ? "A · US" : "B · UK") : clips[q].name.replaceAll("_", " · ");
+      const group = (q) => ({ find: "Discovery", check: "Check", speak: "Example" })[clips[q].split];
+      function corr(q) {
+        const rec = clips[q],
+          y = nums(q);
+        const x = steps.map((_, i) => (j ? rec.db[j * 7 + i] : Math.log2(rec.hz[i])));
+        if (Math.max(...y) === Math.min(...y)) return "—";
+        const center = (a) => a.map((v) => v - a.reduce((s, b) => s + b, 0) / a.length);
+        const dot = (a, b) => a.reduce((s, v, i) => s + v * b[i], 0);
+        const a = center(x),
+          b = center(y),
+          r = dot(a, b) / Math.sqrt(dot(a, a) * dot(b, b));
+        return isFinite(r) ? sign(r) : "—";
+      }
+      function drawMap() {
+        const ctx = canvas.getContext("2d");
+        ctx.fillStyle = "white";
+        ctx.fillRect(0, 0, 800, 800);
+        stats[j].findDelta.forEach((v, i) => {
+          const col = v < 0 ? [194, 88, 50] : [8, 116, 97],
+            w = Math.min(1, Math.abs(v));
+          ctx.fillStyle =
+            "rgb(" + [239, 242, 248].map((x, k) => Math.round(x + (col[k] - x) * w)).join(",") + ")";
+          ctx.fillRect((i % 32) * 25, Math.floor(i / 32) * 25, 23, 23);
+        });
+        ctx.strokeStyle = "#241751";
+        ctx.lineWidth = 5;
+        ctx.strokeRect((d % 32) * 25 + 2, Math.floor(d / 32) * 25 + 2, 20, 20);
+        tip(d);
+      }
+      function tip(i) {
+        $("readout").textContent = "Feature " + i + " · " + sign(stats[j].findDelta[i], 4) + " SD";
+      }
+      function cell(e) {
+        const box = canvas.getBoundingClientRect(),
+          at = (v) => Math.min(31, Math.max(0, Math.floor(v * 32)));
+        return at((e.clientY - box.top) / box.height) * 32 + at((e.clientX - box.left) / box.width);
+      }
+      canvas.onpointermove = (e) => tip(cell(e));
+      canvas.onpointerleave = () => tip(d);
+      canvas.onclick = (e) => {
+        d = cell(e);
+        draw();
+      };
+      function plot(id, lines, labels, shade) {
+        const svg = $(id),
+          w = svg.clientWidth,
+          h = svg.clientHeight,
+          left = 72,
+          right = w - 22;
+        const all = lines.flatMap((a) => a.y),
+          low = Math.min(...all),
+          high = Math.max(...all);
+        const span = Math.max(1e-7, high - low, id === "response" && !$("zoom").checked ? sd[d] : 0) * 1.2;
+        const x = (i) => left + (i * (right - left)) / (labels.length - 1),
+          y = (v) => 14 + (h - 50) * (0.5 + ((high + low) / 2 - v) / span);
+        let out = shade
+          ? `<rect x="${x(shade - 0.5)}" width="${x(4) - x(0)}" y="7" height="${h - 37}" fill="#ebe8ff"/>`
+          : "";
+        for (let i = -2; i <= 2; i++) {
+          const v = (high + low) / 2 + (i * span) / 4;
+          out += `<path d="M${left} ${y(v)}H${right}" stroke="#dfe3ee"/><text x="${left - 7}" y="${y(v) + 4}" text-anchor="end">${v.toFixed(span < 0.001 ? 6 : 4)}</text>`;
+        }
+        labels.forEach((label, i) => {
+          if (label) out += `<text x="${x(i)}" y="${h - 10}" text-anchor="middle">${label}</text>`;
+        });
+        for (const series of lines) {
+          const coords = series.y.map((v, i) => x(i) + "," + y(v));
+          out += `<polyline points="${coords.join(" ")}" fill="none" stroke="${series.color}" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="${series.dash || ""}"/>`;
+          if (id === "response")
+            series.y.forEach((v, i) => {
+              out += `<circle cx="${x(i)}" cy="${y(v)}" r="${i === l ? 7 : 4.5}" fill="${series.color}" stroke="white" stroke-width="1.5"><title>${level(i)} · ${v.toPrecision(7)}</title></circle>`;
+            });
+        }
+        svg.innerHTML = out;
+        if (id === "response")
+          svg.onclick = (e) => {
+            l = Math.min(
+              6,
+              Math.max(
+                0,
+                Math.round(((e.clientX - svg.getBoundingClientRect().left - left) * 6) / (right - left)),
+              ),
+            );
+            detail();
+          };
+      }
+      function detail() {
+        sound.pause();
+        const o = j * 7 + l,
+          rec = clips[c],
+          v = nums(c)[l];
+        $("level").innerHTML = steps
+          .map((_, i) => `<button aria-pressed="${l === i}" data-l="${i}">${level(i)}</button>`)
+          .join("");
+        $("detail").textContent =
+          v.toPrecision(7) + "  ·  " + rec.hz[o].toFixed(1) + " Hz  ·  " + rec.db[o].toFixed(2) + " dBFS";
+        $("listen").disabled = c < 24;
+        if (c >= 24) sound.src = audio[c - 24][o];
+        plot(
+          "response",
+          [{ y: nums(c), color: "#5843be" }],
+          steps.map((_, i) => sign(steps[i] * (j ? 3 : 1), 0)),
+        );
+      }
+      function draw() {
+        const s = stats[j];
+        $("index").value = d;
+        $("clips").value = c;
+        document
+          .querySelectorAll("[data-j]")
+          .forEach((b) => b.setAttribute("aria-pressed", +b.dataset.j === j));
+        $("dim").textContent = "Feature " + d;
+        $("what").textContent = [
+          "Shift pitch across the whole recording, keeping its duration and overall RMS level fixed.",
+          "Adjust only the 80 ms voiced window, with short fades on either side.",
+          "Multiply every audio sample by the same gain before input normalization.",
+        ][j];
+        $("r").textContent = corr(c);
+        $("check").textContent = sign(s.checkR[d]);
+        $("effect").textContent = sign(s.checkDelta[d], Math.abs(s.checkDelta[d]) < 0.01 ? 5 : 2) + " SD";
+        $("quick").innerHTML = s.order
+          .slice(0, 10)
+          .map((i) => `<button data-d="${i}" aria-pressed="${i === d}">${i}</button>`)
+          .join("");
+        $("caution").textContent = [
+          "Pitch is measured in semitones (st). Even the zero setting passes through resynthesis.",
+          "The rest of the clip keeps its original gain. WavLM normalizes the full recording.",
+          "Normalization removes most overall gain. Check the size of the change before interpreting r.",
+        ][j];
+        if (j === 0)
+          $("caution").textContent +=
+            " Matching the window’s relative level as well gives a check-set mean r of " +
+            sign(s.matchedR[d]) +
+            ".";
+        $("agreement").textContent =
+          s.agree[d] +
+          " of 12 check recordings have the same slope direction as the discovery average. Each row shows the raw feature mean at each level.";
+        $("head").innerHTML =
+          "<tr>" +
+          ["Recording", "Group", ...steps.map((_, i) => level(i)), "r"]
+            .map((t) => "<th>" + t + "</th>")
+            .join("") +
+          "</tr>";
+        $("body").innerHTML = [24, 25, ...Array.from({ length: 24 }, (_, i) => i)]
+          .map(
+            (q) =>
+              `<tr class="${q === c ? "active" : ""}"><td><button data-c="${q}">${name(q)}</button></td><td>${group(q)}</td>${nums(
+                q,
+              )
+                .map((v) => "<td>" + v.toFixed(j === 2 ? 6 : 4) + "</td>")
+                .join("")}<td>${corr(q)}</td></tr>`,
+          )
+          .join("");
+        drawMap();
+        detail();
+        $("timebox").hidden = c < 24;
+        if (c >= 24) {
+          const f = frames[c - 24],
+            n = lengths[c - 24],
+            i = clips[c].first;
+          const at = (k) => Array.from({ length: n }, (_, t) => f[((j * 7 + k) * n + t) * 1024 + d]);
+          $("lo").textContent = level(0);
+          $("hi").textContent = level(6);
+          plot(
+            "time",
+            [
+              { y: at(0), color: "#b24c21" },
+              { y: at(6), color: "#06735b", dash: "7 3" },
+              { y: at(3), color: "#58627a", dash: "2 4" },
+            ],
+            Array.from({ length: n }, (_, t) => (t % 5 === 0 ? Math.round(12.47 + 20 * t) + " ms" : "")),
+            i,
+          );
+          const start = clips[c].start * 1000;
+          $("window").textContent =
+            "The shaded window covers " +
+            start.toFixed(1) +
+            "–" +
+            (start + 80).toFixed(1) +
+            " ms. Its four frames give the averages above. Overlapping lines indicate similar responses.";
+        }
+      }
+      $("clips").innerHTML = clips.map((_, i) => `<option value="${i}">${name(i)}</option>`).join("");
+      $("clips").onchange = (e) => {
+        c = +e.target.value;
+        draw();
+      };
+      $("index").onchange = (e) => {
+        d = Math.min(1023, Math.max(0, Math.round(+e.target.value)));
+        draw();
+      };
+      $("best").onclick = () => {
+        d = stats[j].order[0];
+        draw();
+      };
+      $("zoom").onchange = detail;
+      $("listen").onclick = () => {
+        sound.currentTime = 0;
+        sound.play().catch(() => {
+          $("detail").textContent = "Playback unavailable in this browser.";
+        });
+      };
+      document.addEventListener("click", (e) => {
+        const a = e.target.dataset;
+        if (a.j !== undefined) {
+          j = +a.j;
+          $("zoom").checked = false;
+          draw();
+        }
+        if (a.d !== undefined) {
+          d = +a.d;
+          draw();
+        }
+        if (a.c !== undefined) {
+          c = +a.c;
+          draw();
+          $("dim").scrollIntoView({ block: "center" });
+        }
+        if (a.l !== undefined) {
+          l = +a.l;
+          detail();
+        }
+      });
+      draw();
+      window.addEventListener("resize", draw);
+    }
+  </script>
+</html>

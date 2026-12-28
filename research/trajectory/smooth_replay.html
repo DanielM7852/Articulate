@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speech path comparison</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #172540; background: #f1f4f9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1120px; margin: auto; padding: 30px clamp(16px, 4vw, 42px) 60px; }
+    header { margin-bottom: 22px; }
+    .eyebrow { margin: 0 0 7px; color: #4f3da4; font-size: .76rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.35rem); letter-spacing: -.04em; line-height: 1.1; }
+    .intro { max-width: 760px; margin: 12px 0 0; color: #526178; }
+    .panel { background: white; border: 1px solid #dfe5ee; border-radius: 16px; padding: 18px; box-shadow: 0 3px 16px #1e30520a; }
+    .controls { display: grid; grid-template-columns: minmax(200px, 1fr) minmax(240px, 1.1fr); align-items: end; gap: 18px; }
+    label { display: block; font-weight: 700; font-size: .84rem; margin-bottom: 5px; }
+    select, audio { width: 100%; }
+    select { min-height: 44px; border: 1px solid #b9c5d6; border-radius: 8px; background: white; color: inherit; font: inherit; padding: 7px 10px; }
+    audio { height: 44px; }
+    :focus-visible { outline: 3px solid #ab6e13; outline-offset: 3px; }
+    .detail { color: #526178; font-size: .87rem; margin: 8px 0 0; min-height: 1.4em; }
+    .scrub { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; margin-top: 16px; font-variant-numeric: tabular-nums; font-size: .82rem; color: #526178; }
+    input[type=range] { width: 100%; accent-color: #5b48b4; cursor: pointer; }
+    .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 2px 12px; color: #526178; font-size: .78rem; }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .swatch { display: inline-block; width: 16px; height: 11px; border-radius: 2px; }
+    .hold { background: #d6eee9; } .event { background: #e8a25d; width: 3px; }
+    .colorbar { background: linear-gradient(90deg, #6257be, #e9a052); width: 42px; }
+    .plots { display: grid; gap: 9px; }
+    .plot { background: white; border: 1px solid #dfe5ee; border-radius: 12px; padding: 10px 12px; display: grid; grid-template-columns: 145px minmax(0, 1fr); align-items: center; gap: 10px; }
+    .plot h2 { margin: 0; font-size: .94rem; }
+    .plot p { margin: 3px 0 0; color: #607086; font-size: .75rem; }
+    svg { width: 100%; height: auto; overflow: visible; display: block; }
+    .scale { color: #526178; font-size: .78rem; margin: 14px 2px 0; }
+    .note { color: #526178; font-size: .85rem; max-width: 880px; margin: 19px 2px 0; }
+    @media (max-width: 620px) { main { padding-top: 20px; } .controls { grid-template-columns: 1fr; gap: 12px; } .plot { grid-template-columns: 1fr; gap: 2px; } .plot p { display: inline; margin-left: 6px; } .plot h2 { display: inline; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Articulate · offline study</p>
+    <h1>Compare speech paths</h1>
+    <p class="intro">Play a recording to follow the same moment across five paths. The trace shows height over time. The moving circle also shows radius and colour.</p>
+  </header>
+  <section class="panel controls" aria-label="Recording controls">
+    <div><label for="example">Recording</label><select id="example"></select><p class="detail" id="detail"></p></div>
+    <div><label for="audio">Audio playback</label><audio id="audio" controls preload="metadata"></audio></div>
+  </section>
+  <div class="scrub"><span id="position">0.00 s</span><input id="scrub" type="range" min="0" step="0.001" value="0" aria-label="Scrub recording"><span id="duration">0.00 s</span></div>
+  <div class="legend" aria-label="Plot legend">
+    <span><i class="swatch hold"></i>Stable sound proxy</span>
+    <span><i class="swatch event"></i>Spectral change proxy</span>
+    <span><i class="swatch colorbar"></i>Lower to higher colour value</span>
+    <span>Circle size represents radius</span>
+  </div>
+  <section class="plots" id="plots" aria-label="Synchronized path comparisons"></section>
+  <p class="scale" id="scale"></p>
+  <p class="note">These components come from a fixed PCA projection and do not have established phonetic meanings. Shaded holds and marked changes are acoustic proxies. Sound boundaries have not been verified. Whole-clip processing uses future audio, so this replay does not establish live latency or learner benefit.</p>
+  <details class="note"><summary>Recordings and methods</summary>
+    <p>All five paths use the same three axes from seed 11, fitted on one UCLA training speaker. The UCLA clips are from the other speaker. The two “speak” readings and “seek” are outside the training collection. All model inputs are clean during playback. The green shading and orange markers are derived from the audio independently of each model.</p>
+    <p>Use this replay locally. The UCLA CVC clips are from the UCLA CVC collection. The dictionary recordings were cropped, filtered, resampled, level-normalized and faded. The slowed example also uses FFmpeg at 0.68× speed.</p>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:En-us-speak.ogg">US speak</a> by Dvortygirl, public domain.</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:En-uk-to_speak.ogg">UK to speak</a> by Judith Franck and Association Shtooka, © 2009 Association Shtooka, <a href="https://creativecommons.org/licenses/by/3.0/us/">CC BY 3.0 US</a>.</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:En-us-seek.ogg">US seek</a> by Dvortygirl. This adapted audio remains under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+    </ul>
+  </details>
+</main>
+<script id="replay-data" type="application/json">__REPLAY_DATA__</script>
+<script>
+(() => {
+  "use strict";
+  const data = JSON.parse(document.getElementById("replay-data").textContent);
+  const methods = [
+    ["A", "Ranking"], ["B", "Masked prediction"], ["C", "Hold penalty"],
+    ["D", "Both objectives"], ["A-filter", "Filtered ranking"]
+  ];
+  const select = document.getElementById("example"), audio = document.getElementById("audio");
+  const scrub = document.getElementById("scrub"), position = document.getElementById("position");
+  const duration = document.getElementById("duration"), plots = document.getElementById("plots");
+  const ns = "http://www.w3.org/2000/svg", left = 58, right = 942, top = 14, bottom = 84;
+  const x = sec => left + (right - left) * sec / data.seconds;
+  const y = value => (top + bottom) / 2 - value / data.extent[0] * (bottom - top) / 2;
+  const element = (name, attrs) => {
+    const el = document.createElementNS(ns, name);
+    for (const [key, value] of Object.entries(attrs)) el.setAttribute(key, value);
+    return el;
+  };
+  const color = value => {
+    const t = Math.max(0, Math.min(1, (value / data.extent[2] + 1) / 2));
+    const a = [98, 87, 190], b = [233, 160, 82];
+    return `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * t)).join(",")})`;
+  };
+  const radius = value => 3 + 5 * Math.max(0, Math.min(1, (value / data.extent[1] + 1) / 2));
+  let markers = [], current;
+  data.examples.forEach((example, i) => {
+    const option = document.createElement("option"); option.value = String(i); option.textContent = example.label;
+    select.append(option);
+  });
+  function build() {
+    audio.pause();
+    current = data.examples[Number(select.value)];
+    audio.src = current.audio;
+    scrub.max = current.duration; scrub.value = 0;
+    duration.textContent = `${current.duration.toFixed(2)} s`;
+    document.getElementById("detail").textContent = current.detail;
+    plots.replaceChildren(); markers = [];
+    for (const [method, description] of methods) {
+      const card = document.createElement("article"), heading = document.createElement("div");
+      card.className = "plot";
+      const title = document.createElement("h2"), subtitle = document.createElement("p");
+      title.textContent = method; subtitle.textContent = description;
+      heading.append(title, subtitle); card.append(heading);
+      const svg = element("svg", {viewBox: "0 0 960 107", role: "img", "aria-label": `${method}, height over time`});
+      svg.append(element("rect", {x: left, y: top, width: right - left, height: bottom - top, fill: "#f8f9fc", rx: 3}));
+      for (let i = 0; i < current.stable.length; i++) {
+        if (current.stable[i]) {
+          const begin = Math.max(0, .0125 + .02 * i - .01), end = Math.min(current.duration, .0125 + .02 * i + .01);
+          svg.append(element("rect", {x: x(begin), y: top, width: Math.max(0, x(end) - x(begin)), height: bottom - top, fill: "#d6eee9"}));
+        }
+      }
+      svg.append(element("line", {x1: left, y1: y(0), x2: right, y2: y(0), stroke: "#c7d0dd", "stroke-width": 1}));
+      current.event.forEach((marked, i) => {
+        if (marked) svg.append(element("line", {x1: x(.0125 + .02 * i), x2: x(.0125 + .02 * i), y1: top, y2: bottom, stroke: "#d88a3e", "stroke-width": 2, opacity: .8}));
+      });
+      const path = current.displays[method];
+      const points = path.map((frame, i) => `${x(.0125 + .02 * i)},${y(frame[0])}`).join(" ");
+      svg.append(element("polyline", {points, fill: "none", stroke: "#4b3d98", "stroke-width": 2.5, "stroke-linejoin": "round", "stroke-linecap": "round"}));
+      const cursorLine = element("line", {y1: top, y2: bottom, stroke: "#253652", "stroke-width": 1, "stroke-dasharray": "3 3"});
+      const dot = element("circle", {stroke: "white", "stroke-width": 2}); svg.append(cursorLine, dot);
+      markers.push({path, cursorLine, dot});
+      for (const [px, py, label] of [[left - 6, top + 4, data.extent[0].toFixed(1)], [left - 6, bottom, (-data.extent[0]).toFixed(1)], [left, 102, "0 s"], [right, 102, `${data.seconds.toFixed(2)} s`]]) {
+        const text = element("text", {x: px, y: py, "text-anchor": px === left ? "start" : "end", fill: "#627087", "font-size": 11}); text.textContent = label; svg.append(text);
+      }
+      card.append(svg); plots.append(card);
+    }
+    update();
+  }
+  function update() {
+    if (!current) return;
+    const t = Math.min(Number.isFinite(audio.currentTime) ? audio.currentTime : 0, current.duration);
+    scrub.value = t; position.textContent = `${t.toFixed(2)} s`;
+    for (const {path, cursorLine, dot} of markers) {
+      const frame = path[Math.max(0, Math.min(path.length - 1, Math.round((t - .0125) / .02)))];
+      cursorLine.setAttribute("x1", x(t)); cursorLine.setAttribute("x2", x(t));
+      dot.setAttribute("cx", x(t)); dot.setAttribute("cy", y(frame[0]));
+      dot.setAttribute("r", radius(frame[1])); dot.setAttribute("fill", color(frame[2]));
+    }
+  }
+  let animation = 0;
+  function tick() { update(); if (!audio.paused && !audio.ended) animation = requestAnimationFrame(tick); }
+  audio.addEventListener("play", () => { cancelAnimationFrame(animation); tick(); });
+  audio.addEventListener("pause", update); audio.addEventListener("timeupdate", update); audio.addEventListener("seeked", update);
+  scrub.addEventListener("input", () => { audio.currentTime = Number(scrub.value); update(); });
+  select.addEventListener("change", build);
+  document.getElementById("scale").textContent = `Shared scales across all recordings and methods. Height spans ±${data.extent[0].toFixed(2)}. Radius and colour map ±${data.extent[1].toFixed(2)} and ±${data.extent[2].toFixed(2)}. Horizontal scale runs from 0 to ${data.seconds.toFixed(2)} seconds. Values are standardized display coordinates.`;
+  build();
+})();
+</script>
+</body>
+</html>

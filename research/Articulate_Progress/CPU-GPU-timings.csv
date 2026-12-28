@@ -1,0 +1,13 @@
+device,activation,hidden,optimizer,seed,parameters,warmup_60_steps_measured_s,reconstruction_60_steps_measured_s,ranking_60_steps_measured_s,combined_60_steps_measured_s,all_phases_500_each_est_s,warmup_and_combined_500_each_est_s
+cpu,gelu,16,Adam,0,1220,0.1228,0.1093,1.2235,1.3381,23.28,12.17
+cpu,gelu,16,AdamW,0,1220,0.128,0.1484,1.4017,1.3239,25.02,12.1
+cpu,swiglu,11,Adam,0,1268,0.1306,0.1235,1.2754,1.3299,23.83,12.17
+cpu,swiglu,11,AdamW,0,1268,0.1365,0.134,1.2115,1.4098,24.1,12.89
+cpu,swiglu,16,Adam,0,1828,0.1191,0.1178,1.2243,1.3345,23.3,12.11
+cpu,swiglu,16,AdamW,0,1828,0.1236,0.1186,1.224,1.3284,23.29,12.1
+cuda,gelu,16,Adam,0,1220,0.5057,0.5097,2.8015,2.741,54.65,27.06
+cuda,gelu,16,AdamW,0,1220,0.4763,0.4942,2.7041,3.0653,56.17,29.51
+cuda,swiglu,11,Adam,0,1268,0.5351,0.513,2.5873,3.2004,56.97,31.13
+cuda,swiglu,11,AdamW,0,1268,0.4858,0.4725,2.6847,3.1017,56.21,29.9
+cuda,swiglu,16,Adam,0,1828,0.4802,0.4884,2.6702,3.0917,56.09,29.77
+cuda,swiglu,16,AdamW,0,1828,0.4226,0.4676,2.626,3.0769,54.94,29.16

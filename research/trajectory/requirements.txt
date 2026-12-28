@@ -1,0 +1,8 @@
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+soundfile==0.13.1
+transformers==4.57.1
+torch==2.8.0
+pytest>=8,<10
+numba==0.62.1

@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Articulate · Motion lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#142c37;font:16px/1.5 system-ui,sans-serif}main{max-width:940px;margin:auto;padding:4vw 18px}h1{font:clamp(32px,5vw,50px)/1.08 Georgia,serif;margin:12px 0}p{margin:10px 0 20px;color:#465e66}small{letter-spacing:.13em;color:#006957;font-weight:bold}section{padding:20px;background:white;border:1px solid #d9e0dd;border-radius:14px}header,.metrics{display:flex;gap:16px;flex-wrap:wrap}header>*{flex:1 1 180px}select,audio{display:block;width:100%;height:43px;font:inherit;border-radius:7px}select{padding:4px;border:1px solid #9faeab;color:inherit;background:white}label{font-weight:600;font-size:14px}input{width:100%;accent-color:#007965}.metrics>div{flex:1 1 110px}b{font:30px Georgia;display:block;color:#006957}svg{width:100%;display:block}em{font-style:normal;font-weight:600;color:#007965}footer{font-size:14px;color:#456470;margin-top:22px}.key{font-size:14px;margin:15px 0}#mark{float:right;font-variant-numeric:tabular-nums}h2{font-size:21px;margin:26px 0 0}@media(max-width:540px){section{padding:12px}header{gap:8px}.metrics{font-size:14px}svg{min-height:150px}}
+</style><main><small>ARTICULATE &nbsp; / &nbsp; MOTION LAB</small>
+<h1>Can we steady a hold and keep the release?</h1>
+<p>Compare the original cursor with a second method on the same recording. Try “sig” slow, then “puk” fast. Drag the playhead to inspect a brief change.</p>
+<section><header>
+<label>UCLA recording<select id="clip"></select></label><label>Comparison<select id="arm"></select></label><label>Display channel<select id="channel"><option>Height</option><option>Radius</option><option>Colour</option></select></label></header>
+<div class="key"><span id="mark"></span> <span style="color:#6773ae">━ Ranking alone</span>　<em>━ Comparison</em>　<span style="background:#d9f2e6"> Hold </span>　<span style="color:#b04a1f">│Spectral peak</span></div>
+<svg viewBox="0 0 820 212" preserveAspectRatio="none" role="img" aria-label="Two display paths over elapsed time" id="chart"></svg>
+<input type="range" min="0" step=".001" value="0" id="scrub" aria-label="Playback position"><audio id="audio" controls></audio>
+</section>
+<h2>What changed across speakers?</h2>
+<p>These are averages across three seeds and the speakers in each collection. Higher is better for jitter reduction. For movement and range, 100% means the original magnitude was preserved.</p>
+<section id="numbers"></section>
+<footer>The traces use the same axes for all recordings and methods, in training standard deviations. The 72 UCLA clips come from the held-out female speaker with seed 11. The shading and peaks are acoustic estimates. Playback uses offline representations with future context. Keep this local research replay private.</footer></main>
+<script>
+const data=__DATA__;
+const el=id=>document.getElementById(id),clip=el('clip'),arm=el('arm'),channel=el('channel'),player=el('audio'),slider=el('scrub'),chart=el('chart');
+data.examples.forEach((e,i)=>clip.add(new Option(e.label,i)));
+for(const [k,title] of Object.entries({G50:"Adaptive · up to 50%",G70:"Adaptive · up to 70%",Past50:"Past-only gate · 50%",Fixed12:"Fixed · 12.5%",Fixed50:"Fixed · 50%","S2.5":"Adaptive loss · 2.5%","P2.5":"Loss + motion floor"}))arm.add(new Option(title,k));
+const extent=[0,0,0];let longest=0;
+for(const e of data.examples){longest=Math.max(longest,e.seconds);for(const p of Object.values(e.paths))for(const f of p)f.forEach((v,i)=>extent[i]=Math.max(extent[i],Math.abs(v)))}
+const x=t=>12+t/longest*794;let frame;
+function update(){let t=player.currentTime||0;slider.value=t;el('mark').textContent=Math.round(t*1000)+' ms';el('cursor').setAttribute('transform','translate('+x(t)+' 0)')}
+function draw(){
+ const e=data.examples[clip.value],a=arm.value,c=channel.selectedIndex;
+ let s='<rect x="12" width="794" height="212" fill="#f6f9fa"/>';
+ e.hold.forEach((v,i)=>{let px=x(.0125+.02*i);if(v)s+='<rect x="'+(px-7.94/longest)+'" width="'+15.9/longest+'" height="212" fill="#d9f2e6"/>';if(e.event[i])s+='<path stroke="#df824c" d="M'+px+' 0v212"/>'});
+ s+='<path stroke="#c9d5da" d="M12 106h794"/>';
+ for(const k of ['A',a]){let pts=e.paths[k].map((v,i)=>x(.0125+i*.02)+','+(106-98*v[c]/extent[c])).join(' ');s+='<polyline fill="none" stroke="'+(k=='A'?'#7982ba':'#007965')+'" stroke-width="'+(k=='A'?3.5:2)+'" points="'+pts+'"/>'}
+ chart.innerHTML=s+'<path id="cursor" stroke="#142c37" d="M0 0v212" stroke-dasharray="5 3"/>';update();
+ el('numbers').innerHTML=['extra','cvc'].map(k=>{const r=data.means.find(o=>o.panel===k&&o.arm===a);return '<strong>'+(k==='extra'?'Additional digits · 6 speakers':'UCLA syllables · 2 speakers')+'</strong><div class="metrics">'+[[['jitter_reduction','radius_jitter_reduction','colour_jitter_reduction'][c],'Less '+channel.value.toLowerCase()+' jitter'],['peak_kept','3D movement kept'],['range_kept','Height range kept']].map(([f,label])=>'<div><b>'+(100*r[f]).toFixed(1)+'%</b>'+label+'</div>').join('')+'</div>'}).join('<hr style="border:0;border-top:1px solid #ddd;margin:20px 0">')
+}
+function load(){const e=data.examples[clip.value];player.pause();player.src=e.audio;slider.max=e.seconds;draw()}
+clip.onchange=load;channel.onchange=arm.onchange=draw;slider.oninput=()=>{player.currentTime=+slider.value;update()};player.onseeked=player.ontimeupdate=update;
+player.onplay=()=>{cancelAnimationFrame(frame);function tick(){update();if(!player.paused)frame=requestAnimationFrame(tick)}tick()};load()
+</script></html>

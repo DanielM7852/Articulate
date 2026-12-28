@@ -1,0 +1,18 @@
+{
+  "batches": 30,
+  "triplets_per_batch": 16,
+  "first_compiled_call_s": 0.6468488429964054,
+  "reference_ms": 43.27900799398776,
+  "compiled_ms": 1.459445498767309,
+  "speedup": 29.654418771062364,
+  "training_seconds": {
+    "reference": [
+      47.74263521900866,
+      44.68948106499738
+    ],
+    "compiled": [
+      5.603965262009297,
+      5.767487648990937
+    ]
+  }
+}
